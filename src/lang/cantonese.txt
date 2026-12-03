@@ -662,7 +662,16 @@ STR_GRAPH_TOWN_RANGE_TRANSPORTED                                :運咗
 STR_GRAPH_TOWN_RANGE_TRANSPORTED_TOOLTIP                        :切換睇下由呢個市鎮運輸嘅貨物量圖表
 STR_GRAPH_TOWN_RANGE_DELIVERED                                  :交收咗
 STR_GRAPH_TOWN_RANGE_DELIVERED_TOOLTIP                          :切換睇下運去呢個市鎮嘅貨物量圖表
+
 STR_GRAPH_STATION_CAPTION                                       :{WHITE}{STATION} - 貨物記錄
+STR_GRAPH_STATION_RANGE_ACCEPTED                                :已接收
+STR_GRAPH_STATION_RANGE_ACCEPTED_TOOLTIP                        :切換顯示該車站的貨物交付圖表
+STR_GRAPH_STATION_RANGE_WAITING                                 :庫存
+STR_GRAPH_STATION_RANGE_WAITING_TOOLTIP                         :切換顯示該車站的待運貨物圖表
+STR_GRAPH_STATION_RANGE_SUPPLY                                  :供應
+STR_GRAPH_STATION_RANGE_SUPPLY_TOOLTIP                          :切換顯示該車站的貨物供應圖表
+STR_GRAPH_STATION_RANGE_LOST                                    :流失
+STR_GRAPH_STATION_RANGE_LOST_TOOLTIP                            :切換顯示該車站的貨物流失圖表
 
 STR_GRAPH_PERFORMANCE_DETAIL_TOOLTIP                            :{BLACK}顯示詳細營運評比
 
@@ -3944,6 +3953,9 @@ STR_STATION_VIEW_RATINGS_TOOLTIP                                :{BLACK}顯示�
 STR_STATION_VIEW_SUPPLY_RATINGS_TITLE_MONTH                     :{BLACK}每月供應量和本地評價︰
 STR_STATION_VIEW_SUPPLY_RATINGS_TITLE_MINUTE                    :{BLACK}每分鐘供應量和本地評價︰
 STR_STATION_VIEW_CARGO_SUPPLY_RATING                            :{WHITE}{STRING}: {YELLOW}{COMMA} / {STRING}（{COMMA}%）
+
+STR_STATION_VIEW_GRAPH                                          :圖表
+STR_STATION_VIEW_GRAPH_TOOLTIP                                  :檢視車站貨物記錄圖表
 
 STR_STATION_VIEW_GROUP                                          :{BLACK}組別方式
 STR_STATION_VIEW_WAITING_STATION                                :車站名：等緊
