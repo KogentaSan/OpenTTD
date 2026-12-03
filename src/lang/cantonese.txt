@@ -662,7 +662,7 @@ STR_GRAPH_TOWN_RANGE_TRANSPORTED                                :運咗
 STR_GRAPH_TOWN_RANGE_TRANSPORTED_TOOLTIP                        :切換睇下由呢個市鎮運輸嘅貨物量圖表
 STR_GRAPH_TOWN_RANGE_DELIVERED                                  :交收咗
 STR_GRAPH_TOWN_RANGE_DELIVERED_TOOLTIP                          :切換睇下運去呢個市鎮嘅貨物量圖表
-STR_GRAPH_STATION_CAPTION : {WHITE}{STATION} - 貨物記錄
+STR_GRAPH_STATION_CAPTION :{WHITE}{STATION} - 貨物記錄
 
 STR_GRAPH_PERFORMANCE_DETAIL_TOOLTIP                            :{BLACK}顯示詳細營運評比
 
