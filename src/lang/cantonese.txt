@@ -2688,10 +2688,10 @@ STR_NETWORK_SERVER_MESSAGE                                      :*** {STRING}
 ###length 12
 STR_NETWORK_SERVER_MESSAGE_GAME_PAUSED                          :遊戲暫停緊（{STRING}）
 STR_NETWORK_SERVER_MESSAGE_GAME_STILL_PAUSED_1                  :遊戲暫停緊（{STRING}）
-STR_NETWORK_SERVER_MESSAGE_GAME_STILL_PAUSED_2                  :遊戲暫停緊（{STRING}, {STRING}）
-STR_NETWORK_SERVER_MESSAGE_GAME_STILL_PAUSED_3                  :遊戲暫停緊（{STRING}, {STRING}, {STRING}）
-STR_NETWORK_SERVER_MESSAGE_GAME_STILL_PAUSED_4                  :遊戲暫停緊（{STRING}, {STRING}, {STRING}, {STRING}）
-STR_NETWORK_SERVER_MESSAGE_GAME_STILL_PAUSED_5                  :遊戲暫停緊（{STRING}, {STRING}, {STRING}, {STRING}, {STRING}）
+STR_NETWORK_SERVER_MESSAGE_GAME_STILL_PAUSED_2                  :遊戲暫停緊（{STRING}，{STRING}）
+STR_NETWORK_SERVER_MESSAGE_GAME_STILL_PAUSED_3                  :遊戲暫停緊（{STRING}，{STRING}，{STRING}）
+STR_NETWORK_SERVER_MESSAGE_GAME_STILL_PAUSED_4                  :遊戲暫停緊（{STRING}，{STRING}，{STRING}，{STRING}）
+STR_NETWORK_SERVER_MESSAGE_GAME_STILL_PAUSED_5                  :遊戲暫停緊（{STRING}，{STRING}，{STRING}，{STRING}，{STRING}）
 STR_NETWORK_SERVER_MESSAGE_GAME_UNPAUSED                        :遊戲取消暫停（{STRING}）
 STR_NETWORK_SERVER_MESSAGE_GAME_REASON_NOT_ENOUGH_PLAYERS       :玩家數量
 STR_NETWORK_SERVER_MESSAGE_GAME_REASON_CONNECTING_CLIENTS       :連緊綫去客戶端
@@ -2725,15 +2725,15 @@ STR_CONTENT_NAME_CAPTION                                        :{BLACK}名稱
 STR_CONTENT_NAME_CAPTION_TOOLTIP                                :{BLACK}資料名稱
 STR_CONTENT_MATRIX_TOOLTIP                                      :{BLACK}按一下項目查看詳細資訊{}勾選前面嘅方塊可揀選是否下載
 STR_CONTENT_SELECT_ALL_CAPTION                                  :{BLACK}全選
-STR_CONTENT_SELECT_ALL_CAPTION_TOOLTIP                          :{BLACK}將全部內容標示為要下載
-STR_CONTENT_SELECT_UPDATES_CAPTION                              :{BLACK}揀選升級檔
-STR_CONTENT_SELECT_UPDATES_CAPTION_TOOLTIP                      :{BLACK}將全部已下載項目嘅升級檔標示為要下載
+STR_CONTENT_SELECT_ALL_CAPTION_TOOLTIP                          :{BLACK}將全部內容標記做要下載
+STR_CONTENT_SELECT_UPDATES_CAPTION                              :{BLACK}揀選全部更新
+STR_CONTENT_SELECT_UPDATES_CAPTION_TOOLTIP                      :{BLACK}將全部下載咗嘅項目嘅更新檔標記做要下載
 STR_CONTENT_UNSELECT_ALL_CAPTION                                :{BLACK}取消全選
-STR_CONTENT_UNSELECT_ALL_CAPTION_TOOLTIP                        :{BLACK}將全部內容標示為唔好下載
+STR_CONTENT_UNSELECT_ALL_CAPTION_TOOLTIP                        :{BLACK}將全部內容標記做唔好下載
 STR_CONTENT_SEARCH_EXTERNAL                                     :{BLACK}尋找外面嘅網站
-STR_CONTENT_SEARCH_EXTERNAL_TOOLTIP                             :{BLACK}在與OpenTTD冇聯繫嘅網站搜尋沒有納入OpenTTD內容服務嘅內容
-STR_CONTENT_SEARCH_EXTERNAL_DISCLAIMER_CAPTION                  :{WHITE}你正在離開 OpenTTD!
-STR_CONTENT_SEARCH_EXTERNAL_DISCLAIMER                          :{WHITE}在外部網站下載內容嘅規則及條款可能跟OpenTTD引用嘅規則及條款唔同。{}你需要參照有關網站嚟取得在OpenTTD安裝有關內容嘅資訊。{}你要繼續嗎？
+STR_CONTENT_SEARCH_EXTERNAL_TOOLTIP                             :{BLACK}在與 OpenTTD 冇聯繫嘅網站搜尋沒有納入 OpenTTD 內容服務嘅內容
+STR_CONTENT_SEARCH_EXTERNAL_DISCLAIMER_CAPTION                  :{WHITE}你正離開 OpenTTD!
+STR_CONTENT_SEARCH_EXTERNAL_DISCLAIMER                          :{WHITE}在外部網站下載內容嘅規則及條款可能跟 OpenTTD 引用嘅規則及條款唔同。{}你需要參照有關網站嚟取得在 OpenTTD 安裝有關內容嘅資訊。{}你要繼續嗎？
 STR_CONTENT_FILTER_TITLE                                        :{BLACK}過濾條件（標籤／名稱）：
 STR_CONTENT_OPEN_URL                                            :{BLACK}網站
 STR_CONTENT_OPEN_URL_TOOLTIP                                    :{BLACK}請造訪相關網站嚟取得呢個內容
@@ -2822,9 +2822,9 @@ STR_LINKGRAPH_LEGEND_SATURATED                                  :{TINY_FONT}{BLA
 STR_LINKGRAPH_LEGEND_OVERLOADED                                 :{TINY_FONT}{BLACK}超載
 
 # Linkgraph tooltip
-STR_LINKGRAPH_STATS_TOOLTIP_MONTH                               :{BLACK}每月有 {CARGO_LONG} 需從 {STATION} 運到 {STATION}（可載量之 {COMMA}%）{STRING}
-STR_LINKGRAPH_STATS_TOOLTIP_MINUTE                              :{BLACK}每分鐘有 {CARGO_LONG} 需從 {STATION} 運到 {STATION}（可載量之 {COMMA}%）{STRING}
-STR_LINKGRAPH_STATS_TOOLTIP_RETURN_EXTENSION                    :{}回程則有{CARGO_LONG}(可載量之{COMMA}%)
+STR_LINKGRAPH_STATS_TOOLTIP_MONTH                               :{BLACK}每月有{CARGO_LONG}需從{STATION}運到{STATION}（可載量之 {COMMA}%）{STRING}
+STR_LINKGRAPH_STATS_TOOLTIP_MINUTE                              :{BLACK}每分鐘有{CARGO_LONG}需從{STATION}運到{STATION}（可載量之 {COMMA}%）{STRING}
+STR_LINKGRAPH_STATS_TOOLTIP_RETURN_EXTENSION                    :{}回程則有{CARGO_LONG}（可載量之{COMMA}%）
 STR_LINKGRAPH_STATS_TOOLTIP_TIME_EXTENSION                      :{}平均運輸時間：{UNITS_DAYS_OR_SECONDS}
 
 # Base for station construction window(s)
