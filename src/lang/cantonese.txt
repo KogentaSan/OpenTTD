@@ -732,7 +732,7 @@ STR_MUSIC_JAZZ_JUKEBOX_CAPTION                                  :{WHITE}音樂�
 STR_MUSIC_PLAYLIST_ALL                                          :{TINY_FONT}{BLACK}全部
 STR_MUSIC_PLAYLIST_OLD_STYLE                                    :{TINY_FONT}{BLACK}古典
 STR_MUSIC_PLAYLIST_NEW_STYLE                                    :{TINY_FONT}{BLACK}潮流
-STR_MUSIC_PLAYLIST_EZY_STREET                                   :{TINY_FONT}{BLACK}街頭表演
+STR_MUSIC_PLAYLIST_EZY_STREET                                   :{TINY_FONT}{BLACK}路邊音樂
 STR_MUSIC_PLAYLIST_CUSTOM_1                                     :{TINY_FONT}{BLACK}自訂一
 STR_MUSIC_PLAYLIST_CUSTOM_2                                     :{TINY_FONT}{BLACK}自訂二
 STR_MUSIC_MUSIC_VOLUME                                          :{TINY_FONT}{BLACK}音樂聲量
@@ -794,7 +794,7 @@ STR_SMALLMAP_CAPTION                                            :{WHITE}地圖 -
 STR_SMALLMAP_TYPE_CONTOURS                                      :地形
 STR_SMALLMAP_TYPE_VEHICLES                                      :車輛
 STR_SMALLMAP_TYPE_INDUSTRIES                                    :工業
-STR_SMALLMAP_TYPE_ROUTEMAP                                      :貨物流動
+STR_SMALLMAP_TYPE_ROUTEMAP                                      :貨物流
 STR_SMALLMAP_TYPE_ROUTES                                        :路綫
 STR_SMALLMAP_TYPE_VEGETATION                                    :植被
 STR_SMALLMAP_TYPE_OWNERS                                        :持有人
@@ -895,7 +895,7 @@ STR_NEWS_DISASTER_ZEPPELIN                                      :{BIG_FONT}{BLAC
 STR_NEWS_DISASTER_SMALL_UFO                                     :{BIG_FONT}{BLACK}車輛畀 UFO 擊毀！
 STR_NEWS_DISASTER_AIRPLANE_OIL_REFINERY                         :{BIG_FONT}{BLACK}{TOWN}附近嘅煉油廠發生爆炸！
 STR_NEWS_DISASTER_HELICOPTER_FACTORY                            :{BIG_FONT}{BLACK}{TOWN}附近嘅工廠發生事故被毀！
-STR_NEWS_DISASTER_BIG_UFO                                       :{BIG_FONT}{BLACK}UFO 喺{TOWN}附近著陸！
+STR_NEWS_DISASTER_BIG_UFO                                       :{BIG_FONT}{BLACK}UFO喺{TOWN}附近著陸！
 STR_NEWS_DISASTER_COAL_MINE_SUBSIDENCE                          :{BIG_FONT}{BLACK}{TOWN}附近嘅煤礦發生坍塌而毀！
 STR_NEWS_DISASTER_FLOOD_VEHICLE                                 :{BIG_FONT}{BLACK}洪水淹沒！{}最少有{COMMA}人失蹤，災後據推測凶多吉少！
 
@@ -921,17 +921,17 @@ STR_NEWS_INDUSTRY_CLOSURE_SUPPLY_PROBLEMS                       :{BIG_FONT}{BLAC
 STR_NEWS_INDUSTRY_CLOSURE_LACK_OF_TREES                         :{BIG_FONT}{BLACK}附近缺乏樹木使得{STRING}宣告立即關閉！
 
 STR_NEWS_EURO_INTRODUCTION                                      :{BIG_FONT}{BLACK}歐洲貨幣統一！{}{}你嘅國家用咗歐羅做唯一嘅交易貨幣！
-STR_NEWS_BEGIN_OF_RECESSION                                     :{BIG_FONT}{BLACK}全球景氣低迷！{}{}財務專家對經濟蕭條做咗最壞打算！
-STR_NEWS_END_OF_RECESSION                                       :{BIG_FONT}{BLACK}景氣回升！{}{}湧現嘅訂單讓工業界對經濟活絡充滿信心！
+STR_NEWS_BEGIN_OF_RECESSION                                     :{BIG_FONT}{BLACK}全球經濟大衰退！{}{}財務專家預料全球市面蕭條！
+STR_NEWS_END_OF_RECESSION                                       :{BIG_FONT}{BLACK}經濟環境回升！{}{}湧現嘅訂單畀到工業界對市面活躍充滿信心！
 
-STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_GENERAL                   :{BIG_FONT}{BLACK}{INDUSTRY}提高產量！
-STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_COAL                      :{BIG_FONT}{BLACK}在 {INDUSTRY}發現新嘅煤礦層！{}產量可望加倍！
-STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_OIL                       :{BIG_FONT}{BLACK}在 {INDUSTRY}發現新嘅油料蘊藏！{}產量可望加倍！
-STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_FARM                      :{BIG_FONT}{BLACK}{INDUSTRY}改進耕種方式！產量可望加倍！
-STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_SMOOTH                    :{BIG_FONT}{BLACK}{1:INDUSTRY}嘅{0:STRING}產量上升 {2:COMMA}%！
-STR_NEWS_INDUSTRY_PRODUCTION_DECREASE_GENERAL                   :{BIG_FONT}{BLACK}{INDUSTRY}產量減半
-STR_NEWS_INDUSTRY_PRODUCTION_DECREASE_FARM                      :{BIG_FONT}{BLACK}{INDUSTRY}遇到蟲害！{}產量減半
-STR_NEWS_INDUSTRY_PRODUCTION_DECREASE_SMOOTH                    :{BIG_FONT}{BLACK}{1:INDUSTRY}嘅{0:STRING}產量減少 {2:COMMA}%！
+STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_GENERAL                   :{BIG_FONT}{BLACK}{INDUSTRY}產量提升！
+STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_COAL                      :{BIG_FONT}{BLACK}喺{INDUSTRY}發現新嘅煤礦層！{}產量有望加倍！
+STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_OIL                       :{BIG_FONT}{BLACK}喺{INDUSTRY}發現新嘅石油蘊藏！{}產量有望加倍！
+STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_FARM                      :{BIG_FONT}{BLACK}{INDUSTRY}改良耕種方式！產量有望加倍！
+STR_NEWS_INDUSTRY_PRODUCTION_INCREASE_SMOOTH                    :{BIG_FONT}{BLACK}{1:INDUSTRY}嘅{0:STRING}產量提升 {2:COMMA}%！
+STR_NEWS_INDUSTRY_PRODUCTION_DECREASE_GENERAL                   :{BIG_FONT}{BLACK}{INDUSTRY}產量跌半
+STR_NEWS_INDUSTRY_PRODUCTION_DECREASE_FARM                      :{BIG_FONT}{BLACK}{INDUSTRY}遇到蟲害！{}產量跌半
+STR_NEWS_INDUSTRY_PRODUCTION_DECREASE_SMOOTH                    :{BIG_FONT}{BLACK}{1:INDUSTRY}嘅{0:STRING}產量下跌 {2:COMMA}%！
 
 ###length VEHICLE_TYPES
 STR_NEWS_TRAIN_IS_WAITING                                       :{WHITE}{VEHICLE}喺車廠候命
