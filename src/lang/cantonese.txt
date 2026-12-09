@@ -664,9 +664,9 @@ STR_GRAPH_TOWN_RANGE_DELIVERED                                  :交收咗
 STR_GRAPH_TOWN_RANGE_DELIVERED_TOOLTIP                          :切換睇下運去呢個市鎮嘅貨物量圖表
 
 STR_GRAPH_STATION_CAPTION                                       :{WHITE}{STATION} - 貨物記錄
-STR_GRAPH_STATION_RANGE_ACCEPTED                                :交收咗
+STR_GRAPH_STATION_RANGE_ACCEPTED                                :已交收
 STR_GRAPH_STATION_RANGE_ACCEPTED_TOOLTIP                        :切換睇下呢個車站嘅貨物交收圖表
-STR_GRAPH_STATION_RANGE_WAITING                                 :庫存
+STR_GRAPH_STATION_RANGE_WAITING                                 :存倉量
 STR_GRAPH_STATION_RANGE_WAITING_TOOLTIP                         :切換睇下呢個車站嘅待運貨物圖表
 STR_GRAPH_STATION_RANGE_SUPPLY                                  :供應
 STR_GRAPH_STATION_RANGE_SUPPLY_TOOLTIP                          :切換睇下呢個車站嘅貨物供應圖表
@@ -4154,9 +4154,9 @@ STR_INDUSTRY_VIEW_CARGO_LIST_EXTENSION                          :{STRING}{STRING
 
 STR_INDUSTRY_VIEW_REQUIRES                                      :{BLACK}需要：
 STR_INDUSTRY_VIEW_ACCEPT_CARGO_SUFFIX                           :{YELLOW}{0:STRING}{BLACK}{3:STRING}
-STR_INDUSTRY_VIEW_ACCEPT_CARGO_AMOUNT_SUFFIX                    :{YELLOW}{0:STRING}{BLACK}：庫存 {1:CARGO_SHORT} {3:STRING}
+STR_INDUSTRY_VIEW_ACCEPT_CARGO_AMOUNT_SUFFIX                    :{YELLOW}{0:STRING}{BLACK}：存倉量 {1:CARGO_SHORT} {3:STRING}
 STR_INDUSTRY_VIEW_ACCEPT_CARGO_NOSUFFIX                         :{YELLOW}{0:STRING}
-STR_INDUSTRY_VIEW_ACCEPT_CARGO_AMOUNT_NOSUFFIX                  :{YELLOW}{0:STRING}{BLACK}：庫存 {1:CARGO_SHORT}
+STR_INDUSTRY_VIEW_ACCEPT_CARGO_AMOUNT_NOSUFFIX                  :{YELLOW}{0:STRING}{BLACK}：存倉量 {1:CARGO_SHORT}
 
 STR_CONFIG_GAME_PRODUCTION                                      :{WHITE}修改產量（用 8 為倍數增減，最大為 2040）
 STR_CONFIG_GAME_PRODUCTION_LEVEL                                :{WHITE}修改生產等級（百分比，最高可到 800%）
