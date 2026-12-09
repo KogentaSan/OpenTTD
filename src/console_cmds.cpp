@@ -57,6 +57,7 @@
 
 /* scriptfile handling */
 static uint _script_current_depth; ///< Depth of scripts running (used to abort execution when #ConReturn is encountered).
+static bool ConExec(std::span<std::string_view> argv);
 
 /* Scheduled execution handling. */
 static std::string _scheduled_monthly_script; ///< Script scheduled to execute by the 'schedule' console command (empty if no script is scheduled).
@@ -73,7 +74,8 @@ static const IntervalTimer<TimerGameCalendar> _scheduled_monthly_timer = {{Timer
 	_scheduled_monthly_script.clear();
 
 	IConsolePrint(CC_DEFAULT, "Executing scheduled script file '{}'...", filename);
-	IConsoleCmdExec(fmt::format("exec {}", filename));
+	std::array<std::string_view, 2> args{"exec", filename};
+	ConExec(args);
 }};
 
 /**
@@ -107,13 +109,36 @@ public:
 	/**
 	 * (Re-)validate the file storage cache. Only makes a change if the storage was invalid, or if \a force_reload.
 	 * @param force_reload Always reload the file storage cache.
+	 * @param update_list Add new items to the list, but preserve existing order.
+	 * @return \c true iff the list was updated.
 	 */
-	void ValidateFileList(bool force_reload = false)
+	bool ValidateFileList(bool force_reload = false, bool update_list = false)
 	{
-		if (force_reload || !this->file_list_valid) {
+		if (force_reload || update_list || !this->file_list_valid) {
+			if (!update_list) this->clear();
 			this->BuildFileList(this->abstract_filetype, SaveLoadOperation::Load, this->show_dirs);
 			this->file_list_valid = true;
+			return true;
 		}
+
+		return false;
+	}
+
+	/**
+	 * Find file information of a file by its name from the file list.
+	 * @param file The filename to return information about. Can be the actual name
+	 *             or a numbered entry into the filename list.
+	 * @param rescan_if_not_found Set if the file list should be scanned if the file name was not found.
+	 * @return The information on the file, or \c nullptr if the file is not available.
+	 */
+	const FiosItem *FindItemWithRescan(std::string_view file, bool rescan_if_not_found)
+	{
+		const FiosItem *item = this->FindItem(file);
+		if (item == nullptr && rescan_if_not_found) {
+			this->ValidateFileList(false, true);
+			item = this->FindItem(file);
+		}
+		return item;
 	}
 
 	AbstractFileType abstract_filetype; ///< The abstract file type to list.
@@ -465,8 +490,8 @@ static bool ConLoad(std::span<std::string_view> argv)
 	if (argv.size() != 2) return false;
 
 	std::string_view file = argv[1];
-	_console_file_list_savegame.ValidateFileList();
-	const FiosItem *item = _console_file_list_savegame.FindItem(file);
+	bool updated = _console_file_list_savegame.ValidateFileList();
+	const FiosItem *item = _console_file_list_savegame.FindItemWithRescan(file, !updated);
 	if (item != nullptr) {
 		if (item->type.abstract == AbstractFileType::Savegame) {
 			_switch_mode = SwitchMode::LoadGame;
@@ -492,8 +517,8 @@ static bool ConLoadScenario(std::span<std::string_view> argv)
 	if (argv.size() != 2) return false;
 
 	std::string_view file = argv[1];
-	_console_file_list_scenario.ValidateFileList();
-	const FiosItem *item = _console_file_list_scenario.FindItem(file);
+	bool updated = _console_file_list_scenario.ValidateFileList();
+	const FiosItem *item = _console_file_list_scenario.FindItemWithRescan(file, !updated);
 	if (item != nullptr) {
 		if (item->type.abstract == AbstractFileType::Scenario) {
 			_switch_mode = SwitchMode::LoadGame;
@@ -519,8 +544,8 @@ static bool ConLoadHeightmap(std::span<std::string_view> argv)
 	if (argv.size() != 2) return false;
 
 	std::string_view file = argv[1];
-	_console_file_list_heightmap.ValidateFileList();
-	const FiosItem *item = _console_file_list_heightmap.FindItem(file);
+	bool updated = _console_file_list_heightmap.ValidateFileList();
+	const FiosItem *item = _console_file_list_heightmap.FindItemWithRescan(file, !updated);
 	if (item != nullptr) {
 		if (item->type.abstract == AbstractFileType::Heightmap) {
 			_switch_mode = SwitchMode::StartHeightmap;
@@ -546,8 +571,8 @@ static bool ConRemove(std::span<std::string_view> argv)
 	if (argv.size() != 2) return false;
 
 	std::string_view file = argv[1];
-	_console_file_list_savegame.ValidateFileList();
-	const FiosItem *item = _console_file_list_savegame.FindItem(file);
+	bool updated = _console_file_list_savegame.ValidateFileList();
+	const FiosItem *item = _console_file_list_savegame.FindItemWithRescan(file, !updated);
 	if (item != nullptr) {
 		if (item->type.abstract == AbstractFileType::Savegame) {
 			if (!FioRemove(item->name)) {
