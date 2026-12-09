@@ -1492,10 +1492,10 @@ STR_CONFIG_SETTING_BRIBE                                        :可向市政局
 STR_CONFIG_SETTING_BRIBE_HELPTEXT                               :容許公司嘗試賄賂市政局。如果賄賂行為被廉處探員揭發，公司在今後六個月內聯絡唔到相關嘅市政局。
 STR_CONFIG_SETTING_BRIBE_HELPTEXT_MINUTES                       :容許公司嘗試賄賂市政局。如果賄賂行為被廉處探員揭發，公司將在今後 6 分鐘內聯絡唔到相關嘅市政局。
 
-STR_CONFIG_SETTING_ALLOW_EXCLUSIVE                              :准許購買市鎮嘅專屬營運權：{STRING}
+STR_CONFIG_SETTING_ALLOW_EXCLUSIVE                              :准許購買市鎮嘅專營權：{STRING}
 ###length 2
-STR_CONFIG_SETTING_ALLOW_EXCLUSIVE_HELPTEXT                     :如果一所公司購買了一個市鎮嘅專屬營運權，其他公司在該市鎮嘅車站將在十二個月之內唔會收到任何貨物與乘客
-STR_CONFIG_SETTING_ALLOW_EXCLUSIVE_HELPTEXT_MINUTES             :如果一所公司購買了一個市鎮嘅專屬營運權，其他公司在該市鎮嘅車站將在 12 分鐘之內唔會收到任何貨物與乘客
+STR_CONFIG_SETTING_ALLOW_EXCLUSIVE_HELPTEXT                     :如果間公司買咗個市鎮嘅專營權，其他公司喺呢個市鎮嘅車站將喺十二個月之內唔會收到任何貨物同乘客
+STR_CONFIG_SETTING_ALLOW_EXCLUSIVE_HELPTEXT_MINUTES             :如果間公司買咗個市鎮嘅專營權，其他公司喺呢個市鎮嘅車站將喺 12 分鐘之內唔會收到任何貨物同乘客
 
 STR_CONFIG_SETTING_ALLOW_FUND_BUILDINGS                         :准許資助市鎮建設：{STRING}
 STR_CONFIG_SETTING_ALLOW_FUND_BUILDINGS_HELPTEXT                :准許公司提供資助給市鎮興建新房屋
@@ -3848,9 +3848,9 @@ STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_ROAD_RECONSTRUCTION_MONTHS   :{PUSH_COLOUR}{Y
 STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_ROAD_RECONSTRUCTION_MINUTES  :{PUSH_COLOUR}{YELLOW}贊助市鎮馬路網絡重建。{}這將會使到市鎮嘅交通阻塞 6 分鐘。{}{POP_COLOUR}費用︰{CURRENCY_LONG}
 STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_STATUE_OF_COMPANY            :{PUSH_COLOUR}{YELLOW}建造雕像紀念你嘅公司。{}使市鎮範圍內嘅車站獲得永久嘅評分增益。{}{POP_COLOUR}費用：{CURRENCY_LONG}
 STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_NEW_BUILDINGS                :{PUSH_COLOUR}{YELLOW}出資協助市鎮建造新嘅商業建築。{}使市鎮獲得暫時性嘅成長速度增益。{}{POP_COLOUR}費用：{CURRENCY_LONG}
-STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_EXCLUSIVE_TRANSPORT_MONTHS   :{PUSH_COLOUR}{YELLOW}購買該市鎮 12 個月嘅專營權。{}市政府將唔畀乘客同貨物使用其他公司嘅車站。但如果對手成功賄賂則該合約將被取消。{}{POP_COLOUR}費用：{CURRENCY_LONG}
-STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_EXCLUSIVE_TRANSPORT_MINUTES  :{PUSH_COLOUR}{YELLOW}購買該市鎮 12 分鐘嘅專營權。{}市政府將唔畀乘客同貨物使用其他公司嘅車站。但如果對手成功賄賂則該合約將被取消。{}{POP_COLOUR}費用：{CURRENCY_LONG}
-STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_BRIBE                        :{PUSH_COLOUR}{YELLOW}賄賂市政局嚟提高你嘅評級並終止競爭對手嘅專屬營運權，但如果被發現，將面臨嚴厲處罰嘅風險。{}{POP_COLOUR}費用：{CURRENCY_LONG}
+STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_EXCLUSIVE_TRANSPORT_MONTHS   :{PUSH_COLOUR}{YELLOW}購買該市鎮 12 個月嘅專營權。{}市政府將唔畀乘客同貨物用其他公司嘅車站。但如果對手賄賂成功則呢份合約將被取消。{}{POP_COLOUR}費用：{CURRENCY_LONG}
+STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_EXCLUSIVE_TRANSPORT_MINUTES  :{PUSH_COLOUR}{YELLOW}購買該市鎮 12 分鐘嘅專營權。{}市政府將唔畀乘客同貨物用其他公司嘅車站。但如果對手賄賂成功則呢份合約將被取消。{}{POP_COLOUR}費用：{CURRENCY_LONG}
+STR_LOCAL_AUTHORITY_ACTION_TOOLTIP_BRIBE                        :{PUSH_COLOUR}{YELLOW}賄賂市政局嚟提高你嘅評價並終止競爭對手嘅專營權，但如果被發現，將面臨嚴厲處罰嘅風險。{}{POP_COLOUR}費用：{CURRENCY_LONG}
 
 # Goal window
 STR_GOALS_CAPTION                                               :{WHITE}{COMPANY} 遊戲目標
