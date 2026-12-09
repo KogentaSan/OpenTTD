@@ -664,7 +664,7 @@ STR_GRAPH_TOWN_RANGE_DELIVERED                                  :交收咗
 STR_GRAPH_TOWN_RANGE_DELIVERED_TOOLTIP                          :切換睇下運去呢個市鎮嘅貨物量圖表
 
 STR_GRAPH_STATION_CAPTION                                       :{WHITE}{STATION} - 貨物記錄
-STR_GRAPH_STATION_RANGE_ACCEPTED                                :已交收
+STR_GRAPH_STATION_RANGE_ACCEPTED                                :交收咗
 STR_GRAPH_STATION_RANGE_ACCEPTED_TOOLTIP                        :切換睇下呢個車站嘅貨物交收圖表
 STR_GRAPH_STATION_RANGE_WAITING                                 :存倉量
 STR_GRAPH_STATION_RANGE_WAITING_TOOLTIP                         :切換睇下呢個車站嘅待運貨物圖表
