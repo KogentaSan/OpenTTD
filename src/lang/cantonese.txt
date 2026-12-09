@@ -1950,43 +1950,43 @@ STR_CONFIG_SETTING_NEWS_ARRIVAL_FIRST_VEHICLE_OTHER             :首部車輛抵
 STR_CONFIG_SETTING_NEWS_ARRIVAL_FIRST_VEHICLE_OTHER_HELPTEXT    :當對手設立嘅站點首次有車輛停靠時顯示報紙訊息。
 
 STR_CONFIG_SETTING_NEWS_ACCIDENTS_DISASTERS                     :事故／災難：{STRING}
-STR_CONFIG_SETTING_NEWS_ACCIDENTS_DISASTERS_HELPTEXT            :當事故或災難發生時顯示報紙訊息。
+STR_CONFIG_SETTING_NEWS_ACCIDENTS_DISASTERS_HELPTEXT            :當事故或災難發生時顯示報紙訊息
 
 STR_CONFIG_SETTING_NEWS_ACCIDENT_OTHER                          :競爭對手嘅載具事故：{STRING}
-STR_CONFIG_SETTING_NEWS_ACCIDENT_OTHER_HELPTEXT                 :顯示有關競爭對手車輛事故嘅報紙。
+STR_CONFIG_SETTING_NEWS_ACCIDENT_OTHER_HELPTEXT                 :顯示有關競爭對手車輛事故嘅報紙
 
 STR_CONFIG_SETTING_NEWS_COMPANY_INFORMATION                     :公司資訊：{STRING}
-STR_CONFIG_SETTING_NEWS_COMPANY_INFORMATION_HELPTEXT            :當一所公司開始營業或倒閉破產時顯示報紙訊息。
+STR_CONFIG_SETTING_NEWS_COMPANY_INFORMATION_HELPTEXT            :當一所公司開始營業或倒閉破產時顯示報紙訊息
 
 STR_CONFIG_SETTING_NEWS_INDUSTRY_OPEN                           :工業開業：{STRING}
-STR_CONFIG_SETTING_NEWS_INDUSTRY_OPEN_HELPTEXT                  :當有新工業開張時顯示報紙訊息。
+STR_CONFIG_SETTING_NEWS_INDUSTRY_OPEN_HELPTEXT                  :當有新工業開張時顯示報紙訊息
 
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_COMPANY                  :由自家所服務嘅工業設施關閉：{STRING}
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_COMPANY                  :自家公司服務嘅工業設施關閉：{STRING}
 STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_COMPANY_HELPTEXT         :當自家所服務嘅工業設施關閉嗰陣顯示報紙訊息
 
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_OTHER                    :由對手所服務嘅工業設施關閉：{STRING}
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_OTHER                    :競爭對手服務嘅工業設施關閉：{STRING}
 STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_OTHER_HELPTEXT           :當對手所服務嘅工業設施關閉嗰陣顯示報紙訊息
 
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_UNSERVED                 :由無任何人服務嘅工業設施關閉：{STRING}
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_UNSERVED_HELPTEXT        :當無任何人服務嘅工業設施關閉嗰陣顯示報紙訊息
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_UNSERVED                 :閒置嘅工業設施關閉：{STRING}
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CLOSE_UNSERVED_HELPTEXT        :當閒置嘅工業設施關閉嗰陣顯示報紙訊息
 
-STR_CONFIG_SETTING_NEWS_ECONOMY_CHANGES                         :經濟變動：{STRING}
-STR_CONFIG_SETTING_NEWS_ECONOMY_CHANGES_HELPTEXT                :顯示關於經濟總體變動嘅報紙訊息。
+STR_CONFIG_SETTING_NEWS_ECONOMY_CHANGES                         :經濟改變：{STRING}
+STR_CONFIG_SETTING_NEWS_ECONOMY_CHANGES_HELPTEXT                :顯示關於總體經濟改變嘅報紙訊息
 
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_COMPANY                :由自家公司提供服務嘅工業產量變動：{STRING}
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_COMPANY_HELPTEXT       :當自家所服務的工業設施改變產量時顯示報紙訊息
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_COMPANY                :自家公司服務嘅工業改變產量：{STRING}
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_COMPANY_HELPTEXT       :當自家所服務的工業設施改變產量嗰陣顯示報紙訊息
 
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_OTHER                  :由競爭對手提供服務嘅工業產量變動：{STRING}
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_OTHER_HELPTEXT         :當對手所服務的工業設施改變產量時顯示報紙訊息
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_OTHER                  :競爭對手服務嘅工業改變產量：{STRING}
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_OTHER_HELPTEXT         :當對手所服務的工業設施改變產量嗰陣顯示報紙訊息
 
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_UNSERVED               :其他工業產量更變：{STRING}
-STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_UNSERVED_HELPTEXT      :當無任何人服務的工業設施改變產量時顯示報紙訊息
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_UNSERVED               :其他工業改變產量：{STRING}
+STR_CONFIG_SETTING_NEWS_INDUSTRY_CHANGES_UNSERVED_HELPTEXT      :當閒置嘅工業設施改變產量嗰陣顯示報紙訊息
 
 STR_CONFIG_SETTING_NEWS_ADVICE                                  :有關自家公司車輛嘅建議或資訊：{STRING}
-STR_CONFIG_SETTING_NEWS_ADVICE_HELPTEXT                         :顯示需要注意嘅車輛嘅訊息。
+STR_CONFIG_SETTING_NEWS_ADVICE_HELPTEXT                         :顯示需要注意嘅車輛嘅訊息
 
 STR_CONFIG_SETTING_NEWS_NEW_VEHICLES                            :新車輛：{STRING}
-STR_CONFIG_SETTING_NEWS_NEW_VEHICLES_HELPTEXT                   :當新車輛型號賣街時顯示報紙訊息。
+STR_CONFIG_SETTING_NEWS_NEW_VEHICLES_HELPTEXT                   :當新車輛型號賣街時顯示報紙訊息
 
 STR_CONFIG_SETTING_NEWS_CHANGES_ACCEPTANCE                      :貨物需求狀態變動：{STRING}
 STR_CONFIG_SETTING_NEWS_CHANGES_ACCEPTANCE_HELPTEXT             :顯示相關車站、碼頭或機場改變所需要貨物種類嘅訊息
@@ -1995,14 +1995,14 @@ STR_CONFIG_SETTING_NEWS_SUBSIDIES                               :補助資訊：
 STR_CONFIG_SETTING_NEWS_SUBSIDIES_HELPTEXT                      :顯示補助金相關事件嘅報紙訊息
 
 STR_CONFIG_SETTING_NEWS_GENERAL_INFORMATION                     :一般資訊：{STRING}
-STR_CONFIG_SETTING_NEWS_GENERAL_INFORMATION_HELPTEXT            :顯示關於一般事件嘅報紙，像是專有權嘅收購或是馬路興建投資。
+STR_CONFIG_SETTING_NEWS_GENERAL_INFORMATION_HELPTEXT            :顯示關於一般事件嘅報紙，像是專有權嘅收購或是馬路興建投資
 ###length 3
 STR_CONFIG_SETTING_NEWS_MESSAGES_OFF                            :關閉
 STR_CONFIG_SETTING_NEWS_MESSAGES_SUMMARY                        :摘要
 STR_CONFIG_SETTING_NEWS_MESSAGES_FULL                           :詳細
 
 STR_CONFIG_SETTING_COLOURED_NEWS_YEAR                           :彩色報紙登場年份：{STRING}
-STR_CONFIG_SETTING_COLOURED_NEWS_YEAR_HELPTEXT                  :設定報紙轉用彩色印刷嘅年份。在此之前，全部在報紙上嘅影像皆為黑白。
+STR_CONFIG_SETTING_COLOURED_NEWS_YEAR_HELPTEXT                  :設定報紙轉用彩色印刷嘅年份。在此之前，全部在報紙上嘅影像皆為黑白
 STR_CONFIG_SETTING_STARTING_YEAR                                :開始年份：{STRING}
 
 STR_CONFIG_SETTING_ENDING_YEAR                                  :結束並計分嘅年份：{STRING}
@@ -2022,18 +2022,18 @@ STR_CONFIG_SETTING_ECONOMY_TYPE_SMOOTH                          :平滑
 STR_CONFIG_SETTING_ECONOMY_TYPE_FROZEN                          :凍結
 
 STR_CONFIG_SETTING_FEEDER_PAYMENT_SHARE                         :轉運服務所得嘅收入百分比：{STRING}
-STR_CONFIG_SETTING_FEEDER_PAYMENT_SHARE_HELPTEXT                :設定進行轉運嘅車輛在卸載被轉運嘅貨物時，獲得嘅收入佔貨物總收入嘅百分比。此選項讓玩家更有效地控制收入分配方式。
+STR_CONFIG_SETTING_FEEDER_PAYMENT_SHARE_HELPTEXT                :設定進行轉運嘅車輛在卸載被轉運嘅貨物時，獲得嘅收入佔貨物總收入嘅百分比。此選項讓玩家更有效地控制收入分配方式
 
 STR_CONFIG_SETTING_DRAG_SIGNALS_DENSITY                         :拖拉滑鼠時，每隔 {STRING}設置一個燈號
 STR_CONFIG_SETTING_DRAG_SIGNALS_DENSITY_HELPTEXT                :設定拖拉滑鼠時，每隔多遠建造一個燈號。如果拖拉嘅路綫上遇到別嘅燈號、彎位或道岔，系統只會在直至該障礙物之前嘅路軌上建造燈號。
-STR_CONFIG_SETTING_DRAG_SIGNALS_DENSITY_VALUE                   :{COMMA} 格
+STR_CONFIG_SETTING_DRAG_SIGNALS_DENSITY_VALUE                   :{COMMA}格
 STR_CONFIG_SETTING_DRAG_SIGNALS_FIXED_DISTANCE                  :拖拉滑鼠時設置燈號時，各燈號之間保持相同嘅距離：{STRING}
 STR_CONFIG_SETTING_DRAG_SIGNALS_FIXED_DISTANCE_HELPTEXT         :揀選喺用撳實「Ctrl」掣拖拉嚟整燈號嗰陣嘅操作。停用嗰陣，系統會喺橋或隧道嘅出入口整燈號，嚟避免燈號之間距離太長；生效嗰陣，系統會每隔一段固定距離整燈號，方便對齊路軌上燈號嘅位置
 
 STR_CONFIG_SETTING_SEMAPHORE_BUILD_BEFORE_DATE                  :自動在指定年份前建造懸臂燈號：{STRING}
 STR_CONFIG_SETTING_SEMAPHORE_BUILD_BEFORE_DATE_HELPTEXT         :設定使用電子燈號嘅年份。在遊戲進行到那一年之前，系統會例牌豎立懸臂燈號。（兩者功能相同，但外觀唔同）
 
-STR_CONFIG_SETTING_CYCLE_SIGNAL_TYPES                           :撳實「Ctrl」掣點擊燈號時要切換嘅燈號種類：{STRING}
+STR_CONFIG_SETTING_CYCLE_SIGNAL_TYPES                           :撳實「Ctrl」掣點擊燈號嗰陣要切換嘅燈號種類：{STRING}
 STR_CONFIG_SETTING_CYCLE_SIGNAL_TYPES_HELPTEXT                  :揀選可撳實「Ctrl」掣點擊燈號工具嚟切換嘅燈號類型
 ###length 2
 STR_CONFIG_SETTING_CYCLE_SIGNAL_GROUP                           :僅限目前燈號組別
@@ -3205,9 +3205,9 @@ STR_INDUSTRY_DISPLAY_CHAIN_TOOLTIP                              :顯示貨物嘅
 STR_INDUSTRY_CARGOES_NOTIFY_SMALLMAP                            :喺小地圖睇到
 STR_INDUSTRY_CARGOES_NOTIFY_SMALLMAP_TOOLTIP                    :令呢條產業鍊嘅工業喺小地圖度睇到
 STR_INDUSTRY_CARGOES_SELECT_CARGO                               :揀選貨物
-STR_INDUSTRY_CARGOES_SELECT_CARGO_TOOLTIP                       :揀選需要睇到嘅貨物
+STR_INDUSTRY_CARGOES_SELECT_CARGO_TOOLTIP                       :揀選要睇到嘅貨物
 STR_INDUSTRY_CARGOES_SELECT_INDUSTRY                            :揀選工業
-STR_INDUSTRY_CARGOES_SELECT_INDUSTRY_TOOLTIP                    :揀選需要睇到嘅工業
+STR_INDUSTRY_CARGOES_SELECT_INDUSTRY_TOOLTIP                    :揀選要睇到嘅工業
 
 # Land area window
 STR_LAND_AREA_INFORMATION_CAPTION                               :{WHITE}土地資訊
@@ -4380,10 +4380,10 @@ STR_DEPOT_VEHICLE_TOOLTIP_CHAIN                                 :{BLACK}車輛 {
 STR_DEPOT_VEHICLE_TOOLTIP_CARGO                                 :{}{CARGO_LONG}（{CARGO_SHORT}）
 
 ###length VEHICLE_TYPES
-STR_DEPOT_TRAIN_LIST_TOOLTIP                                    :{BLACK}列車 - 拖放車廂可連接或解除連接，右鍵點擊可顯示詳細資訊。撳實「Ctrl」掣點擊可一併揀選之後嘅車廂。同時撳實「『Ctrl』+『Shift』」掣可覆蓋貨物種類
-STR_DEPOT_ROAD_VEHICLE_LIST_TOOLTIP                             :{BLACK}車輛 - 右鍵點擊可顯示詳細資訊。同時撳實「『Ctrl』+『Shift』」掣可覆蓋貨物種類
-STR_DEPOT_SHIP_LIST_TOOLTIP                                     :{BLACK}船隻 - 右鍵點擊可顯示詳細資訊。同時撳實「『Ctrl』+『Shift』」掣可覆蓋貨物種類
-STR_DEPOT_AIRCRAFT_LIST_TOOLTIP                                 :{BLACK}飛機 - 右鍵點擊可顯示詳細資訊。同時撳實「『Ctrl』+『Shift』」掣可覆蓋貨物種類
+STR_DEPOT_TRAIN_LIST_TOOLTIP                                    :{BLACK}列車 - 拖放車廂可連接或解除連接，右鍵點擊可顯示詳細資訊。撳實「Ctrl」掣點擊可一齊搬走呢個車廂同之後嘅全部車廂。同時撳實「『Ctrl』+『Shift』」掣可睇到貨物種類
+STR_DEPOT_ROAD_VEHICLE_LIST_TOOLTIP                             :{BLACK}車輛 - 右鍵點擊可顯示詳細資訊。同時撳實「『Ctrl』+『Shift』」掣可睇到貨物種類
+STR_DEPOT_SHIP_LIST_TOOLTIP                                     :{BLACK}船隻 - 右鍵點擊可顯示詳細資訊。同時撳實「『Ctrl』+『Shift』」掣可睇到貨物種類
+STR_DEPOT_AIRCRAFT_LIST_TOOLTIP                                 :{BLACK}飛機 - 右鍵點擊可顯示詳細資訊。同時撳實「『Ctrl』+『Shift』」掣可睇到貨物種類
 
 ###length VEHICLE_TYPES
 STR_DEPOT_TRAIN_SELL_TOOLTIP                                    :{BLACK}將列車拖到這裡即可出售
