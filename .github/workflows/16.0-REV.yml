@@ -1,4 +1,4 @@
-name: 16.0-RC3 Windows x64 Build
+name: 16.0-REV Windows x64 Build
 
 on:
   workflow_dispatch:   # 只手動觸發
@@ -6,7 +6,7 @@ on:
 jobs:
   build-windows-x64:
     runs-on: windows-latest
-    name: 16.0-RC3 Windows x64 Build
+    name: 16.0-REV Windows x64 Build
 
     steps:
       - name: Checkout repository
@@ -59,12 +59,12 @@ jobs:
         run: |
           $timestamp = Get-Date -Format "yyyyMMddHHmmss"
           $commit = "${{ github.sha }}".Substring(0,7)
-          $filename = "16.0-RC3_${timestamp}_${commit}.zip"
+          $filename = "16.0-REV_${timestamp}_${commit}.zip"
           Compress-Archive -Path install/* -DestinationPath $filename
           echo "ZIP_FILE=$filename" | Out-File -FilePath $env:GITHUB_ENV -Append
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: 16.0-RC3_windows-x64-build
+          name: 16.0-REV_windows-x64-build
           path: ${{ env.ZIP_FILE }}
