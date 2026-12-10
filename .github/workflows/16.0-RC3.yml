@@ -38,7 +38,7 @@ jobs:
         shell: pwsh
         run: |
           $deps = @(
-            "SDL2.dll",
+            "SDL3.dll",
             "liblzma.dll",
             "libpng16.dll",
             "lzo2.dll",
