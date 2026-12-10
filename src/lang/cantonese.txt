@@ -2110,19 +2110,19 @@ STR_CONFIG_SETTING_ZOOM_MIN_HELPTEXT                            :畫面嘅最高
 STR_CONFIG_SETTING_ZOOM_MAX                                     :最遠縮細倍數：{STRING}
 STR_CONFIG_SETTING_ZOOM_MAX_HELPTEXT                            :畫面嘅最高縮細倍數，過度嘅縮放等級會令遊戲速度變慢
 ###length 6
-STR_CONFIG_SETTING_ZOOM_LVL_MIN                                 :4x
-STR_CONFIG_SETTING_ZOOM_LVL_IN_2X                               :2x
+STR_CONFIG_SETTING_ZOOM_LVL_MIN                                 :4 倍
+STR_CONFIG_SETTING_ZOOM_LVL_IN_2X                               :2 倍
 STR_CONFIG_SETTING_ZOOM_LVL_NORMAL                              :正常
-STR_CONFIG_SETTING_ZOOM_LVL_OUT_2X                              :2x
-STR_CONFIG_SETTING_ZOOM_LVL_OUT_4X                              :4x
-STR_CONFIG_SETTING_ZOOM_LVL_OUT_8X                              :8x
+STR_CONFIG_SETTING_ZOOM_LVL_OUT_2X                              :2 倍
+STR_CONFIG_SETTING_ZOOM_LVL_OUT_4X                              :4 倍
+STR_CONFIG_SETTING_ZOOM_LVL_OUT_8X                              :8 倍
 
 STR_CONFIG_SETTING_SPRITE_ZOOM_MIN                              :貼圖嘅最高解析度：{STRING}
 STR_CONFIG_SETTING_SPRITE_ZOOM_MIN_HELPTEXT                     :設定貼圖嘅最高解析度。即使有更高解析度嘅貼圖可用，系統仍會避免使用這些貼圖。這將有助於混用高低解析度貼圖嘅 GRF 檔案時，保持遊戲畫面嘅一致性
 ###length 3
-STR_CONFIG_SETTING_SPRITE_ZOOM_LVL_MIN                          :4x
-STR_CONFIG_SETTING_SPRITE_ZOOM_LVL_IN_2X                        :2x
-STR_CONFIG_SETTING_SPRITE_ZOOM_LVL_NORMAL                       :1x
+STR_CONFIG_SETTING_SPRITE_ZOOM_LVL_MIN                          :4 倍
+STR_CONFIG_SETTING_SPRITE_ZOOM_LVL_IN_2X                        :2 倍
+STR_CONFIG_SETTING_SPRITE_ZOOM_LVL_NORMAL                       :1 倍
 
 STR_CONFIG_SETTING_TOWN_GROWTH                                  :市鎮成長速度：{STRING}
 STR_CONFIG_SETTING_TOWN_GROWTH_HELPTEXT                         :市鎮成長嘅速度。
