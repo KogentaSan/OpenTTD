@@ -1760,7 +1760,7 @@ STR_CONFIG_SETTING_SCROLLWHEEL_SCROLL                           :捲動地圖
 STR_CONFIG_SETTING_SCROLLWHEEL_OFF                              :關閉
 
 STR_CONFIG_SETTING_OSK_ACTIVATION                               :螢幕鍵盤開啟方式：{STRING}
-STR_CONFIG_SETTING_OSK_ACTIVATION_HELPTEXT                      :揀選開啟螢幕鍵盤嘅方式。螢幕鍵盤方便使用定位裝置輸入文字。此設定專為沒有實體鍵盤嘅裝置而設。
+STR_CONFIG_SETTING_OSK_ACTIVATION_HELPTEXT                      :揀選開啟螢幕鍵盤嘅方式。螢幕鍵盤方便使用定位裝置輸入文字。此設定專為沒有實體鍵盤嘅裝置而設
 ###length 4
 STR_CONFIG_SETTING_OSK_ACTIVATION_DISABLED                      :停用
 STR_CONFIG_SETTING_OSK_ACTIVATION_DOUBLE_CLICK                  :雙撳
@@ -1775,14 +1775,14 @@ STR_CONFIG_SETTING_USE_RELAY_SERVICE_ASK                        :詢問
 STR_CONFIG_SETTING_USE_RELAY_SERVICE_ALLOW                      :准許
 
 STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU                          :右鍵模擬：{STRING}
-STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_HELPTEXT                 :揀選模擬右撳鼠鍵嘅方法。
+STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_HELPTEXT                 :揀選模擬右撳鼠鍵嘅方法
 ###length 3
 STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_COMMAND                  :Command 掣
 STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_CONTROL                  :Control 掣
 STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_OFF                      :冇
 
 STR_CONFIG_SETTING_RIGHT_MOUSE_WND_CLOSE                        :右鍵關閉視窗：{STRING}
-STR_CONFIG_SETTING_RIGHT_MOUSE_WND_CLOSE_HELPTEXT               :在視窗內用右鍵點擊可關閉視窗。可用右鍵關閉工具提示。
+STR_CONFIG_SETTING_RIGHT_MOUSE_WND_CLOSE_HELPTEXT               :在視窗內用右鍵點擊可關閉視窗。可用右鍵關閉工具提示！
 ###length 3
 STR_CONFIG_SETTING_RIGHT_MOUSE_WND_CLOSE_NO                     :否
 STR_CONFIG_SETTING_RIGHT_MOUSE_WND_CLOSE_YES                    :是
@@ -1799,7 +1799,7 @@ STR_CONFIG_SETTING_PAUSE_ON_NEW_GAME                            :自動在開始
 STR_CONFIG_SETTING_PAUSE_ON_NEW_GAME_HELPTEXT                   :如生效此選項，遊戲在開始時會自動暫停，方便玩家詳細觀察地圖
 
 STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL                          :暫停嗰陣准許：{STRING}
-STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_HELPTEXT                 :揀選遊戲暫停時可以進行嘅操作。
+STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_HELPTEXT                 :揀選遊戲暫停時可以進行嘅操作
 ###length 4
 STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_NO_ACTIONS               :冇操作
 STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_ALL_NON_CONSTRUCTION     :全部非建設操作
@@ -1810,7 +1810,7 @@ STR_CONFIG_SETTING_ADVANCED_VEHICLE_LISTS                       :使用進階車
 STR_CONFIG_SETTING_ADVANCED_VEHICLE_LISTS_HELPTEXT              :生效進階車輛清單，以便為車輛分組
 
 STR_CONFIG_SETTING_LOADING_INDICATORS                           :使用裝載進度指示：{STRING}
-STR_CONFIG_SETTING_LOADING_INDICATORS_HELPTEXT                  :揀選是否在車輛裝卸嘅時候顯示裝載狀況。
+STR_CONFIG_SETTING_LOADING_INDICATORS_HELPTEXT                  :揀選是否在車輛裝卸嘅時候顯示裝載狀況
 
 STR_CONFIG_SETTING_TIMETABLE_MODE                               :時間表使用嘅時間單位：{STRING}
 STR_CONFIG_SETTING_TIMETABLE_MODE_HELPTEXT                      :揀選車輛時間表所使用嘅時間單位
@@ -1820,10 +1820,10 @@ STR_CONFIG_SETTING_TIMETABLE_MODE_SECONDS                       :秒
 STR_CONFIG_SETTING_TIMETABLE_MODE_TICKS                         :刻
 
 STR_CONFIG_SETTING_TIMETABLE_SHOW_ARRIVAL_DEPARTURE             :顯示時間表排定嘅到離時間：{STRING}
-STR_CONFIG_SETTING_TIMETABLE_SHOW_ARRIVAL_DEPARTURE_HELPTEXT    :在時間表上顯示預料嘅到站、出發時間。
+STR_CONFIG_SETTING_TIMETABLE_SHOW_ARRIVAL_DEPARTURE_HELPTEXT    :在時間表上顯示預料嘅到站、出發時間
 
 STR_CONFIG_SETTING_QUICKGOTO                                    :快速建立車輛柯打：{STRING}
-STR_CONFIG_SETTING_QUICKGOTO_HELPTEXT                           :設定是否在打開柯打視窗時自動選取「前往」按鈕。
+STR_CONFIG_SETTING_QUICKGOTO_HELPTEXT                           :設定是否在打開柯打視窗時自動選取「前往」按鈕
 
 STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE                       :例牌嘅鐵路、馬路同電車路軌類型（開始新遊戲或載入遊戲後）：{STRING}
 STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE_HELPTEXT              :開始或載入遊戲後揀選鐵路、馬路同電車路軌嘅類型。「最先用得」揀選推出最耐而用得嘅類型，「最新用得」揀選最近推出而用得嘅類型，「最常用」則揀選而家用得最多嘅類型
@@ -1833,10 +1833,10 @@ STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE_LAST                  :最新用得
 STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE_MOST_USED             :最常用
 
 STR_CONFIG_SETTING_SHOW_TRACK_RESERVATION                       :顯示列車預留使用嘅路綫：{STRING}
-STR_CONFIG_SETTING_SHOW_TRACK_RESERVATION_HELPTEXT              :設定是否在有列車預留嘅路軌著色，使玩家更清楚觀察到列車經過路綫燈號時預留嘅路綫。
+STR_CONFIG_SETTING_SHOW_TRACK_RESERVATION_HELPTEXT              :設定是否在有列車預留嘅路軌著色，使玩家更清楚觀察到列車經過路綫燈號時預留嘅路綫
 
 STR_CONFIG_SETTING_PERSISTENT_BUILDINGTOOLS                     :使建設工具在建造後仍保持開啟狀態：{STRING}
-STR_CONFIG_SETTING_PERSISTENT_BUILDINGTOOLS_HELPTEXT            :設定係咪喺起好天橋、隧道或其他基礎建設後保持點擊有關嘅工具按鈕。
+STR_CONFIG_SETTING_PERSISTENT_BUILDINGTOOLS_HELPTEXT            :設定係咪喺起好天橋、隧道或其他基礎建設後保持點擊有關嘅工具按鈕
 
 STR_CONFIG_SETTING_AUTO_REMOVE_SIGNALS                          :在鋪設路軌時自動拆毀燈號：{STRING}
 STR_CONFIG_SETTING_AUTO_REMOVE_SIGNALS_HELPTEXT                 :自動拆毀路軌鋪設路綫上嘅燈號。請注意：本設定有導致火車事故嘅潛在風險
@@ -1848,10 +1848,10 @@ STR_CONFIG_SETTING_FAST_FORWARD_SPEED_LIMIT_VAL                 :{NUM}% 正常�
 STR_CONFIG_SETTING_FAST_FORWARD_SPEED_LIMIT_ZERO                :無限制(用電腦可行嘅最快速度)
 
 STR_CONFIG_SETTING_SOUND_TICKER                                 :新聞提示：{STRING}
-STR_CONFIG_SETTING_SOUND_TICKER_HELPTEXT                        :總結新訊息時播放聲效。
+STR_CONFIG_SETTING_SOUND_TICKER_HELPTEXT                        :總結新訊息時播放聲效
 
 STR_CONFIG_SETTING_SOUND_NEWS                                   :報紙：{STRING}
-STR_CONFIG_SETTING_SOUND_NEWS_HELPTEXT                          :在顯示報紙訊息時播放聲效。
+STR_CONFIG_SETTING_SOUND_NEWS_HELPTEXT                          :在顯示報紙訊息時播放聲效
 
 ###length 2
 STR_CONFIG_SETTING_SOUND_NEW_YEAR                               :年度結束：{STRING}
@@ -1862,49 +1862,49 @@ STR_CONFIG_SETTING_SOUND_NEW_YEAR_HELPTEXT                      :在顯示年終
 STR_CONFIG_SETTING_SOUND_NEW_PERIOD_HELPTEXT                    :在顯示週期終報告時播放聲效
 
 STR_CONFIG_SETTING_SOUND_CONFIRM                                :建造：{STRING}
-STR_CONFIG_SETTING_SOUND_CONFIRM_HELPTEXT                       :在成功建造設施或執行其他操作時播放聲效。
+STR_CONFIG_SETTING_SOUND_CONFIRM_HELPTEXT                       :在成功建造設施或執行其他操作時播放聲效
 
 STR_CONFIG_SETTING_SOUND_CLICK                                  :按鈕點擊：{STRING}
-STR_CONFIG_SETTING_SOUND_CLICK_HELPTEXT                         :按下按鈕時發出嗶聲。
+STR_CONFIG_SETTING_SOUND_CLICK_HELPTEXT                         :按下按鈕時發出嗶聲
 
 STR_CONFIG_SETTING_SOUND_DISASTER                               :事故／災難：{STRING}
-STR_CONFIG_SETTING_SOUND_DISASTER_HELPTEXT                      :播放事故與災難嘅聲效。
+STR_CONFIG_SETTING_SOUND_DISASTER_HELPTEXT                      :播放事故與災難嘅聲效
 
 STR_CONFIG_SETTING_SOUND_VEHICLE                                :車輛：{STRING}
-STR_CONFIG_SETTING_SOUND_VEHICLE_HELPTEXT                       :播放車輛嘅聲效。
+STR_CONFIG_SETTING_SOUND_VEHICLE_HELPTEXT                       :播放車輛嘅聲效
 
 STR_CONFIG_SETTING_SOUND_AMBIENT                                :環境：{STRING}
-STR_CONFIG_SETTING_SOUND_AMBIENT_HELPTEXT                       :播放與地貌、工業設施和市鎮有關嘅環境聲效。
+STR_CONFIG_SETTING_SOUND_AMBIENT_HELPTEXT                       :播放與地貌、工業設施和市鎮有關嘅環境聲效
 
 STR_CONFIG_SETTING_MAX_TRAINS                                   :公司可擁有最大列車數量：{STRING}
-STR_CONFIG_SETTING_MAX_TRAINS_HELPTEXT                          :每所公司擁有嘅列車數量上限。
+STR_CONFIG_SETTING_MAX_TRAINS_HELPTEXT                          :每所公司擁有嘅列車數量上限
 
 STR_CONFIG_SETTING_MAX_ROAD_VEHICLES                            :公司可擁有最大車輛數量：{STRING}
-STR_CONFIG_SETTING_MAX_ROAD_VEHICLES_HELPTEXT                   :每所公司擁有嘅路面車輛（包括電車）數量上限。
+STR_CONFIG_SETTING_MAX_ROAD_VEHICLES_HELPTEXT                   :每所公司擁有嘅路面車輛（包括電車）數量上限
 
 STR_CONFIG_SETTING_MAX_AIRCRAFT                                 :公司可擁有最大飛機數量：{STRING}
-STR_CONFIG_SETTING_MAX_AIRCRAFT_HELPTEXT                        :每所公司擁有嘅飛機數量上限。
+STR_CONFIG_SETTING_MAX_AIRCRAFT_HELPTEXT                        :每所公司擁有嘅飛機數量上限
 
 STR_CONFIG_SETTING_MAX_SHIPS                                    :公司可擁有最大船隻數量：{STRING}
-STR_CONFIG_SETTING_MAX_SHIPS_HELPTEXT                           :每所公司擁有嘅船隻數量上限。
+STR_CONFIG_SETTING_MAX_SHIPS_HELPTEXT                           :每所公司擁有嘅船隻數量上限
 
 STR_CONFIG_SETTING_AI_BUILDS_TRAINS                             :唔准電腦使用鐵路：{STRING}
-STR_CONFIG_SETTING_AI_BUILDS_TRAINS_HELPTEXT                    :如生效此選項，電腦玩家將唔畀用列車。
+STR_CONFIG_SETTING_AI_BUILDS_TRAINS_HELPTEXT                    :如生效此選項，電腦玩家將唔畀用列車
 
 STR_CONFIG_SETTING_AI_BUILDS_ROAD_VEHICLES                      :唔准電腦使用路面車輛：{STRING}
-STR_CONFIG_SETTING_AI_BUILDS_ROAD_VEHICLES_HELPTEXT             :如生效此選項，電腦玩家將唔畀用路面車輛（包括電車）。
+STR_CONFIG_SETTING_AI_BUILDS_ROAD_VEHICLES_HELPTEXT             :如生效此選項，電腦玩家將唔畀用路面車輛（包括電車）
 
 STR_CONFIG_SETTING_AI_BUILDS_AIRCRAFT                           :唔准電腦使用飛機：{STRING}
-STR_CONFIG_SETTING_AI_BUILDS_AIRCRAFT_HELPTEXT                  :如生效此選項，電腦玩家將唔畀用飛機。
+STR_CONFIG_SETTING_AI_BUILDS_AIRCRAFT_HELPTEXT                  :如生效此選項，電腦玩家將唔畀用飛機
 
 STR_CONFIG_SETTING_AI_BUILDS_SHIPS                              :唔准電腦使用船隻：{STRING}
-STR_CONFIG_SETTING_AI_BUILDS_SHIPS_HELPTEXT                     :如生效此選項，電腦玩家將唔畀用船隻。
+STR_CONFIG_SETTING_AI_BUILDS_SHIPS_HELPTEXT                     :如生效此選項，電腦玩家將唔畀用船隻
 
 STR_CONFIG_SETTING_AI_IN_MULTIPLAYER                            :多人遊戲中准許電腦 AI 加入：{STRING}
-STR_CONFIG_SETTING_AI_IN_MULTIPLAYER_HELPTEXT                   :容許 AI 電腦玩家參與多人遊戲。
+STR_CONFIG_SETTING_AI_IN_MULTIPLAYER_HELPTEXT                   :容許 AI 電腦玩家參與多人遊戲
 
 STR_CONFIG_SETTING_SCRIPT_MAX_OPCODES                           :不令腳本代碼停運嘅最大代碼數量：{STRING}
-STR_CONFIG_SETTING_SCRIPT_MAX_OPCODES_HELPTEXT                  :設定每個計算循環之中，每一句代碼最多可進行多少個計算步驟。
+STR_CONFIG_SETTING_SCRIPT_MAX_OPCODES_HELPTEXT                  :設定每個計算循環之中，每一句代碼最多可進行多少個計算步驟
 STR_CONFIG_SETTING_SCRIPT_MAX_MEMORY                            :每個腳本嘅記憶體上限：{STRING}
 STR_CONFIG_SETTING_SCRIPT_MAX_MEMORY_HELPTEXT                   :單一腳本可使用嘅最大記憶體量。在遊玩大型地圖時可能需要增加
 STR_CONFIG_SETTING_SCRIPT_MAX_MEMORY_VALUE                      :{COMMA} MiB
@@ -1913,13 +1913,13 @@ STR_CONFIG_SETTING_SERVINT_ISPERCENT                            :維修間隔用
 STR_CONFIG_SETTING_SERVINT_ISPERCENT_HELPTEXT                   :生效後，當車輛嘅可靠度下降到其最大可靠度嘅一定嘅百分比時，車輛會自動去維修設施去修理。{}{}例如，如果車輛嘅最大可靠度為 90%，維修間隔為 20%，則車輛在達到 72% 可靠度時將去修理
 
 STR_CONFIG_SETTING_SERVINT_TRAINS                               :例牌嘅列車維修工程時距：{STRING}
-STR_CONFIG_SETTING_SERVINT_TRAINS_HELPTEXT                      :設定例牌嘅列車維修工程時距。全部沒有指定維修工程時距嘅列車都會使用這個例牌值。
+STR_CONFIG_SETTING_SERVINT_TRAINS_HELPTEXT                      :設定例牌嘅列車維修工程時距。全部沒有指定維修工程時距嘅列車都會使用這個例牌值
 STR_CONFIG_SETTING_SERVINT_ROAD_VEHICLES                        :例牌嘅路面車輛維修工程時距：{STRING}
-STR_CONFIG_SETTING_SERVINT_ROAD_VEHICLES_HELPTEXT               :設定例牌嘅路面車輛維修工程時距。全部沒有指定維修工程時距嘅路面車輛都會使用這個例牌值。
+STR_CONFIG_SETTING_SERVINT_ROAD_VEHICLES_HELPTEXT               :設定例牌嘅路面車輛維修工程時距。全部沒有指定維修工程時距嘅路面車輛都會使用這個例牌值
 STR_CONFIG_SETTING_SERVINT_AIRCRAFT                             :例牌嘅飛機維修工程時距：{STRING}
-STR_CONFIG_SETTING_SERVINT_AIRCRAFT_HELPTEXT                    :設定例牌嘅飛機維修工程時距。全部沒有指定維修工程時距嘅飛機都會使用這個例牌值。
+STR_CONFIG_SETTING_SERVINT_AIRCRAFT_HELPTEXT                    :設定例牌嘅飛機維修工程時距。全部沒有指定維修工程時距嘅飛機都會使用這個例牌值
 STR_CONFIG_SETTING_SERVINT_SHIPS                                :例牌嘅船隻維修工程時距：{STRING}
-STR_CONFIG_SETTING_SERVINT_SHIPS_HELPTEXT                       :設定例牌嘅船隻維修工程時距。全部沒有指定維修工程時距嘅船隻都會使用這個例牌值。
+STR_CONFIG_SETTING_SERVINT_SHIPS_HELPTEXT                       :設定例牌嘅船隻維修工程時距。全部沒有指定維修工程時距嘅船隻都會使用這個例牌值
 ###length 3
 STR_CONFIG_SETTING_SERVINT_VALUE_DAYS                           :{COMMA}{NBSP}日
 STR_CONFIG_SETTING_SERVINT_VALUE_MINUTES                        :{COMMA}{NBSP}分鐘
@@ -1929,25 +1929,25 @@ STR_CONFIG_SETTING_SERVINT_VALUE_PERCENTAGE                     :{COMMA}{NBSP}%
 STR_CONFIG_SETTING_SERVINT_DISABLED                             :停用
 
 STR_CONFIG_SETTING_NOSERVICE                                    :如果停用死火，車輛唔會去自動維修：{STRING}
-STR_CONFIG_SETTING_NOSERVICE_HELPTEXT                           :如生效此選項，而且車輛設定為唔死火，它們將唔會進入機廠接受維修。
+STR_CONFIG_SETTING_NOSERVICE_HELPTEXT                           :如生效此選項，而且車輛設定為唔死火，它們將唔會進入機廠接受維修
 
 STR_CONFIG_SETTING_STATION_LENGTH_LOADING_PENALTY               :列車超過車站長度嘅裝載懲罰︰{STRING}
 STR_CONFIG_SETTING_STATION_LENGTH_LOADING_PENALTY_HELPTEXT      :生效後，對於列車超出車站嘅長度會使到裝載得變得更慢。此設定唔會影響尋路
 
 STR_CONFIG_SETTING_WAGONSPEEDLIMITS                             :開啟列車車廂速限：{STRING}
-STR_CONFIG_SETTING_WAGONSPEEDLIMITS_HELPTEXT                    :如生效此選項，冇動力車廂嘅限速會影響列車嘅最高速度。
+STR_CONFIG_SETTING_WAGONSPEEDLIMITS_HELPTEXT                    :如生效此選項，冇動力車廂嘅限速會影響列車嘅最高速度
 
 STR_CONFIG_SETTING_AIRCRAFT_RANGE                               :生效飛機最大航程：{STRING}
 STR_CONFIG_SETTING_AIRCRAFT_RANGE_HELPTEXT                      :生效後，NewGRF 將能限制飛機嘅最大航程
 
 STR_CONFIG_SETTING_DISABLE_ELRAILS                              :停用電氣化鐵路：{STRING}
-STR_CONFIG_SETTING_DISABLE_ELRAILS_HELPTEXT                     :如生效此選項，電動列車可於普通路軌上行走，毋須鋪設電氣化路軌。
+STR_CONFIG_SETTING_DISABLE_ELRAILS_HELPTEXT                     :如生效此選項，電動列車可於普通路軌上行走，毋須鋪設電氣化路軌
 
 STR_CONFIG_SETTING_NEWS_ARRIVAL_FIRST_VEHICLE_OWN               :首部車輛抵達玩家嘅車站：{STRING}
-STR_CONFIG_SETTING_NEWS_ARRIVAL_FIRST_VEHICLE_OWN_HELPTEXT      :當玩家設立嘅車站首次有車輛停靠時顯示報紙訊息。
+STR_CONFIG_SETTING_NEWS_ARRIVAL_FIRST_VEHICLE_OWN_HELPTEXT      :當玩家設立嘅車站首次有車輛停靠時顯示報紙訊息
 
 STR_CONFIG_SETTING_NEWS_ARRIVAL_FIRST_VEHICLE_OTHER             :首部車輛抵達對手嘅車站：{STRING}
-STR_CONFIG_SETTING_NEWS_ARRIVAL_FIRST_VEHICLE_OTHER_HELPTEXT    :當對手設立嘅站點首次有車輛停靠時顯示報紙訊息。
+STR_CONFIG_SETTING_NEWS_ARRIVAL_FIRST_VEHICLE_OTHER_HELPTEXT    :當對手設立嘅站點首次有車輛停靠時顯示報紙訊息
 
 STR_CONFIG_SETTING_NEWS_ACCIDENTS_DISASTERS                     :事故／災難：{STRING}
 STR_CONFIG_SETTING_NEWS_ACCIDENTS_DISASTERS_HELPTEXT            :當事故或災難發生時顯示報紙訊息
@@ -2025,13 +2025,13 @@ STR_CONFIG_SETTING_FEEDER_PAYMENT_SHARE                         :轉運服務所
 STR_CONFIG_SETTING_FEEDER_PAYMENT_SHARE_HELPTEXT                :設定進行轉運嘅車輛在卸載被轉運嘅貨物時，獲得嘅收入佔貨物總收入嘅百分比。此選項讓玩家更有效地控制收入分配方式
 
 STR_CONFIG_SETTING_DRAG_SIGNALS_DENSITY                         :拖拉滑鼠時，每隔 {STRING}設置一個燈號
-STR_CONFIG_SETTING_DRAG_SIGNALS_DENSITY_HELPTEXT                :設定拖拉滑鼠時，每隔多遠建造一個燈號。如果拖拉嘅路綫上遇到別嘅燈號、彎位或道岔，系統只會在直至該障礙物之前嘅路軌上建造燈號。
+STR_CONFIG_SETTING_DRAG_SIGNALS_DENSITY_HELPTEXT                :設定拖拉滑鼠時，每隔多遠建造一個燈號。如果拖拉嘅路綫上遇到別嘅燈號、彎位或道岔，系統只會在直至該障礙物之前嘅路軌上建造燈號
 STR_CONFIG_SETTING_DRAG_SIGNALS_DENSITY_VALUE                   :{COMMA}格
 STR_CONFIG_SETTING_DRAG_SIGNALS_FIXED_DISTANCE                  :拖拉滑鼠時設置燈號時，各燈號之間保持相同嘅距離：{STRING}
 STR_CONFIG_SETTING_DRAG_SIGNALS_FIXED_DISTANCE_HELPTEXT         :揀選喺用撳實「Ctrl」掣拖拉嚟整燈號嗰陣嘅操作。停用嗰陣，系統會喺橋或隧道嘅出入口整燈號，嚟避免燈號之間距離太長；生效嗰陣，系統會每隔一段固定距離整燈號，方便對齊路軌上燈號嘅位置
 
 STR_CONFIG_SETTING_SEMAPHORE_BUILD_BEFORE_DATE                  :自動在指定年份前建造懸臂燈號：{STRING}
-STR_CONFIG_SETTING_SEMAPHORE_BUILD_BEFORE_DATE_HELPTEXT         :設定使用電子燈號嘅年份。在遊戲進行到那一年之前，系統會例牌豎立懸臂燈號。（兩者功能相同，但外觀唔同）
+STR_CONFIG_SETTING_SEMAPHORE_BUILD_BEFORE_DATE_HELPTEXT         :設定使用電子燈號嘅年份。在遊戲進行到那一年之前，系統會例牌豎立懸臂燈號（兩者功能相同，但外觀唔同）
 
 STR_CONFIG_SETTING_CYCLE_SIGNAL_TYPES                           :撳實「Ctrl」掣點擊燈號嗰陣要切換嘅燈號種類：{STRING}
 STR_CONFIG_SETTING_CYCLE_SIGNAL_TYPES_HELPTEXT                  :揀選可撳實「Ctrl」掣點擊燈號工具嚟切換嘅燈號類型
@@ -2040,13 +2040,13 @@ STR_CONFIG_SETTING_CYCLE_SIGNAL_GROUP                           :僅限目前燈
 STR_CONFIG_SETTING_CYCLE_SIGNAL_ALL                             :全部可見嘅燈號
 
 STR_CONFIG_SETTING_SIGNAL_GUI_MODE                              :顯示燈號類型：{STRING}
-STR_CONFIG_SETTING_SIGNAL_GUI_MODE_HELPTEXT                     :揀選在燈號工具欄中顯示嘅燈號類型。
+STR_CONFIG_SETTING_SIGNAL_GUI_MODE_HELPTEXT                     :揀選在燈號工具欄中顯示嘅燈號類型
 ###length 2
 STR_CONFIG_SETTING_SIGNAL_GUI_MODE_PATH                         :僅限路綫燈號
 STR_CONFIG_SETTING_SIGNAL_GUI_MODE_ALL_CYCLE_PATH               :全部燈號
 
 STR_CONFIG_SETTING_TOWN_LAYOUT                                  :新市鎮嘅馬路配置：{STRING}
-STR_CONFIG_SETTING_TOWN_LAYOUT_HELPTEXT                         :設定市鎮嘅馬路規劃配置。
+STR_CONFIG_SETTING_TOWN_LAYOUT_HELPTEXT                         :設定市鎮嘅馬路規劃配置
 ###length 5
 STR_CONFIG_SETTING_TOWN_LAYOUT_DEFAULT                          :原版
 STR_CONFIG_SETTING_TOWN_LAYOUT_BETTER_ROADS                     :較佳馬路
@@ -2055,7 +2055,7 @@ STR_CONFIG_SETTING_TOWN_LAYOUT_3X3_GRID                         :3x3 網格
 STR_CONFIG_SETTING_TOWN_LAYOUT_RANDOM                           :求其
 
 STR_CONFIG_SETTING_ALLOW_TOWN_ROADS                             :市鎮可以整馬路：{STRING}
-STR_CONFIG_SETTING_ALLOW_TOWN_ROADS_HELPTEXT                    :此選項決定是否容許市鎮自行整馬路。
+STR_CONFIG_SETTING_ALLOW_TOWN_ROADS_HELPTEXT                    :此選項決定是否容許市鎮自行整馬路
 STR_CONFIG_SETTING_ALLOW_TOWN_LEVEL_CROSSINGS                   :准許市鎮整交匯處：{STRING}
 STR_CONFIG_SETTING_ALLOW_TOWN_LEVEL_CROSSINGS_HELPTEXT          :生效時准許市鎮整交匯處
 
@@ -2083,7 +2083,7 @@ STR_CONFIG_SETTING_TOWN_CARGOGENMODE_ORIGINAL                   :四倍（原版
 STR_CONFIG_SETTING_TOWN_CARGOGENMODE_BITCOUNT                   :綫性
 
 STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT                         :遊戲中生成樹木嘅地點：{STRING}
-STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_HELPTEXT                :控制遊戲內是否隨意種植樹木。此選項可能會影響一些依賴樹木嘅工業（例如熱帶氣候嘅伐木場）。
+STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_HELPTEXT                :控制遊戲內是否隨意種植樹木。此選項可能會影響一些依賴樹木嘅工業（例如熱帶氣候嘅伐木場）
 ###length 4
 STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_NO_SPREAD               :生長但唔擴散{RED}（令伐木場失效）
 STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_SPREAD_RAINFOREST       :僅在雨林生長與擴散
@@ -2091,16 +2091,16 @@ STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_SPREAD_ALL              :在任意地點
 STR_CONFIG_SETTING_EXTRA_TREE_PLACEMENT_NO_GROWTH_NO_SPREAD     :唔生長，亦唔擴散{RED}（令伐木場失效）
 
 STR_CONFIG_SETTING_TOOLBAR_POS                                  :主工具列位置：{STRING}
-STR_CONFIG_SETTING_TOOLBAR_POS_HELPTEXT                         :設定主工具列在螢幕頂部嘅位置。
+STR_CONFIG_SETTING_TOOLBAR_POS_HELPTEXT                         :設定主工具列在螢幕頂部嘅位置
 STR_CONFIG_SETTING_STATUSBAR_POS                                :狀態列顯示位置：{STRING}
-STR_CONFIG_SETTING_STATUSBAR_POS_HELPTEXT                       :設定狀態列在螢幕底部嘅位置。
+STR_CONFIG_SETTING_STATUSBAR_POS_HELPTEXT                       :設定狀態列在螢幕底部嘅位置
 STR_CONFIG_SETTING_SNAP_RADIUS                                  :視窗自動對齊半徑：{STRING}
 STR_CONFIG_SETTING_SNAP_RADIUS_HELPTEXT                         :當一個被移動或縮放嘅視窗與任何視窗嘅距離低於此選項嘅值，被移動或縮放嘅視窗會自動對齊鄰近嘅視窗。
 STR_CONFIG_SETTING_SNAP_RADIUS_VALUE                            :{COMMA} 像素
 ###setting-zero-is-special
 STR_CONFIG_SETTING_SNAP_RADIUS_DISABLED                         :停用
 STR_CONFIG_SETTING_SOFT_LIMIT                                   :一般視窗嘅數量上限：{STRING}
-STR_CONFIG_SETTING_SOFT_LIMIT_HELPTEXT                          :此選項設定在螢幕上同時存在嘅一般視窗數目上限。如螢幕上嘅視窗數目達到此選項嘅設定值，玩家再開啟新視窗時，系統會自動關閉最早開啟嘅視窗。
+STR_CONFIG_SETTING_SOFT_LIMIT_HELPTEXT                          :此選項設定在螢幕上同時存在嘅一般視窗數目上限。如螢幕上嘅視窗數目達到此選項嘅設定值，玩家再開啟新視窗時，系統會自動關閉最早開啟嘅視窗
 STR_CONFIG_SETTING_SOFT_LIMIT_VALUE                             :{COMMA}
 ###setting-zero-is-special
 STR_CONFIG_SETTING_SOFT_LIMIT_DISABLED                          :停用
@@ -2125,7 +2125,7 @@ STR_CONFIG_SETTING_SPRITE_ZOOM_LVL_IN_2X                        :2 倍
 STR_CONFIG_SETTING_SPRITE_ZOOM_LVL_NORMAL                       :1 倍
 
 STR_CONFIG_SETTING_TOWN_GROWTH                                  :市鎮成長速度：{STRING}
-STR_CONFIG_SETTING_TOWN_GROWTH_HELPTEXT                         :市鎮成長嘅速度。
+STR_CONFIG_SETTING_TOWN_GROWTH_HELPTEXT                         :市鎮發展速度
 ###length 5
 STR_CONFIG_SETTING_TOWN_GROWTH_NONE                             :停滯
 STR_CONFIG_SETTING_TOWN_GROWTH_SLOW                             :慢
@@ -2134,12 +2134,12 @@ STR_CONFIG_SETTING_TOWN_GROWTH_FAST                             :快
 STR_CONFIG_SETTING_TOWN_GROWTH_VERY_FAST                        :非常快
 
 STR_CONFIG_SETTING_LARGER_TOWNS                                 :城市佔全部市鎮之比例：{STRING}
-STR_CONFIG_SETTING_LARGER_TOWNS_HELPTEXT                        :設定可以成為城市嘅市鎮數量。城市嘅起始人口和增長速度皆比一般市鎮高。
+STR_CONFIG_SETTING_LARGER_TOWNS_HELPTEXT                        :設定可以成為城市嘅市鎮數量。城市嘅起始人口和增長速度皆比一般市鎮高
 STR_CONFIG_SETTING_LARGER_TOWNS_VALUE                           :每 {COMMA} 座市鎮有 1 座城市
 ###setting-zero-is-special
 STR_CONFIG_SETTING_LARGER_TOWNS_DISABLED                        :冇
 STR_CONFIG_SETTING_CITY_SIZE_MULTIPLIER                         :初期城市規模倍率：{STRING}
-STR_CONFIG_SETTING_CITY_SIZE_MULTIPLIER_HELPTEXT                :設定遊戲開始時城市嘅大細（相對於一般市鎮而言）。
+STR_CONFIG_SETTING_CITY_SIZE_MULTIPLIER_HELPTEXT                :設定遊戲開始時城市嘅大細（相對於一般市鎮而言）
 STR_CONFIG_SETTING_TOWN_MIN_DISTANCE                            :市鎮之間最小距離：{STRING}
 STR_CONFIG_SETTING_TOWN_MIN_DISTANCE_HELPTEXT                   :設定生成地圖與求其建立市鎮時市鎮之間嘅最小距離
 
@@ -2174,7 +2174,7 @@ STR_CONFIG_SETTING_SHORT_PATH_SATURATION_HELPTEXT               :貨物分配功
 
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY                  :速度單位（陸地）：{STRING}
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY_NAUTICAL         :速度單位（航海）：{STRING}
-STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY_HELPTEXT         :在介面上用所揀選嘅單位表示速度。
+STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY_HELPTEXT         :在介面上用所揀選嘅單位表示速度
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY_IMPERIAL         :英制（英里/小時）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY_METRIC           :米制（公里/小時）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY_SI               :國際單位（米/秒）
@@ -2183,35 +2183,35 @@ STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY_GAMEUNITS_SECS   :遊戲單位（
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY_KNOTS            :節
 
 STR_CONFIG_SETTING_LOCALISATION_UNITS_POWER                     :車輛功率單位：{STRING}
-STR_CONFIG_SETTING_LOCALISATION_UNITS_POWER_HELPTEXT            :在介面上用所揀選嘅單位表示車輛嘅功率。
+STR_CONFIG_SETTING_LOCALISATION_UNITS_POWER_HELPTEXT            :在介面上用所揀選嘅單位表示車輛嘅功率
 ###length 3
 STR_CONFIG_SETTING_LOCALISATION_UNITS_POWER_IMPERIAL            :英制（匹）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_POWER_METRIC              :米制（匹）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_POWER_SI                  :國際單位（千瓦）
 
 STR_CONFIG_SETTING_LOCALISATION_UNITS_WEIGHT                    :重量單位：{STRING}
-STR_CONFIG_SETTING_LOCALISATION_UNITS_WEIGHT_HELPTEXT           :在介面上用所揀選嘅單位表示重量。
+STR_CONFIG_SETTING_LOCALISATION_UNITS_WEIGHT_HELPTEXT           :在介面上用所揀選嘅單位表示重量
 ###length 3
 STR_CONFIG_SETTING_LOCALISATION_UNITS_WEIGHT_IMPERIAL           :英制（短噸）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_WEIGHT_METRIC             :米制（公噸）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_WEIGHT_SI                 :國際單位（千克）
 
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VOLUME                    :體積單位：{STRING}
-STR_CONFIG_SETTING_LOCALISATION_UNITS_VOLUME_HELPTEXT           :在介面上用所揀選嘅單位表示體積。
+STR_CONFIG_SETTING_LOCALISATION_UNITS_VOLUME_HELPTEXT           :在介面上用所揀選嘅單位表示體積
 ###length 3
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VOLUME_IMPERIAL           :英制（加侖）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VOLUME_METRIC             :米制（升）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VOLUME_SI                 :國際單位（立方米）
 
 STR_CONFIG_SETTING_LOCALISATION_UNITS_FORCE                     :牽引力單位：{STRING}
-STR_CONFIG_SETTING_LOCALISATION_UNITS_FORCE_HELPTEXT            :在介面上用所揀選嘅單位表示牽引力。
+STR_CONFIG_SETTING_LOCALISATION_UNITS_FORCE_HELPTEXT            :在介面上用所揀選嘅單位表示牽引力
 ###length 3
 STR_CONFIG_SETTING_LOCALISATION_UNITS_FORCE_IMPERIAL            :英制（磅力）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_FORCE_METRIC              :米制（千克力）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_FORCE_SI                  :國際單位（千牛頓）
 
 STR_CONFIG_SETTING_LOCALISATION_UNITS_HEIGHT                    :高度單位：{STRING}
-STR_CONFIG_SETTING_LOCALISATION_UNITS_HEIGHT_HELPTEXT           :在介面上用所揀選嘅單位表示高度。
+STR_CONFIG_SETTING_LOCALISATION_UNITS_HEIGHT_HELPTEXT           :在介面上用所揀選嘅單位表示高度
 ###length 4
 STR_CONFIG_SETTING_LOCALISATION_UNITS_HEIGHT_IMPERIAL           :英制（英呎）
 STR_CONFIG_SETTING_LOCALISATION_UNITS_HEIGHT_METRIC             :米制（米）
