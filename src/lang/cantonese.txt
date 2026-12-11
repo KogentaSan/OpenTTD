@@ -751,7 +751,7 @@ STR_MUSIC_TOOLTIP_SKIP_TO_NEXT_TRACK_IN_SELECTION               :{BLACK}飛去�
 STR_MUSIC_TOOLTIP_STOP_PLAYING_MUSIC                            :{BLACK}唔播音樂
 STR_MUSIC_TOOLTIP_START_PLAYING_MUSIC                           :{BLACK}播放音樂
 STR_MUSIC_TOOLTIP_DRAG_SLIDERS_TO_SET_MUSIC                     :{BLACK}拖拉滑動去設定音樂同聲效嘅聲量
-STR_MUSIC_TOOLTIP_SELECT_ALL_TRACKS_PROGRAM                     :{BLACK}揀選「全部」曲目
+STR_MUSIC_TOOLTIP_SELECT_ALL_TRACKS_PROGRAM                     :{BLACK}揀選「冚唪唥」曲目
 STR_MUSIC_TOOLTIP_SELECT_OLD_STYLE_MUSIC                        :{BLACK}揀選「古典」曲目
 STR_MUSIC_TOOLTIP_SELECT_NEW_STYLE_MUSIC                        :{BLACK}揀選「潮流」曲目
 STR_MUSIC_TOOLTIP_SELECT_EZY_STREET_STYLE                       :{BLACK}揀選「街頭表演」曲目
@@ -5159,7 +5159,7 @@ STR_ERROR_TERRAFORM_LIMIT_REACHED                               :已達地形嘅
 STR_ERROR_CLEARING_LIMIT_REACHED                                :已達區塊清除嘅上限
 STR_ERROR_TREE_PLANT_LIMIT_REACHED                              :已達植樹量嘅上限
 STR_ERROR_NAME_MUST_BE_UNIQUE                                   :名稱必須是唯一嘅
-STR_ERROR_GENERIC_OBJECT_IN_THE_WAY                             :被 {STRING} 擋住
+STR_ERROR_GENERIC_OBJECT_IN_THE_WAY                             :被{STRING}阻住
 STR_ERROR_NOT_ALLOWED_WHILE_PAUSED                              :暫停緊嗰陣唔畀咁做
 
 # Local authority errors
@@ -5242,8 +5242,8 @@ STR_ERROR_CAN_T_BUILD_AIRPORT_HERE                              :呢度整唔到
 
 STR_ERROR_ADJOINS_MORE_THAN_ONE_EXISTING                        :連接多個現有車站或貨車場
 STR_ERROR_STATION_TOO_SPREAD_OUT                                :車站範圍太大
-STR_ERROR_STATION_DISALLOWED_NUMBER_TRACKS                      :軌數唔正確
-STR_ERROR_STATION_DISALLOWED_LENGTH                             :月台長度唔正確
+STR_ERROR_STATION_DISALLOWED_NUMBER_TRACKS                      :軌數唔啱
+STR_ERROR_STATION_DISALLOWED_LENGTH                             :月台長度唔啱
 STR_ERROR_TOO_MANY_STATIONS_LOADING                             :太多車站或貨車場
 STR_ERROR_TOO_MANY_STATION_SPECS                                :太多鐵路站附屬建築物
 STR_ERROR_TOO_MANY_BUS_STOPS                                    :太多巴士站
@@ -5265,7 +5265,7 @@ STR_ERROR_CAN_T_REMOVE_TRUCK_STATION                            :拆唔到貨車
 STR_ERROR_CAN_T_REMOVE_PASSENGER_TRAM_STATION                   :拆唔到載客電車站……
 STR_ERROR_CAN_T_REMOVE_CARGO_TRAM_STATION                       :拆唔到載貨電車站……
 STR_ERROR_MUST_REMOVE_ROAD_STOP_FIRST                           :必須先拆毀巴士站
-STR_ERROR_THERE_IS_NO_STATION                                   :這裡沒有車站
+STR_ERROR_THERE_IS_NO_STATION                                   :呢度冇車站
 
 STR_ERROR_MUST_DEMOLISH_RAILROAD                                :必須先拆毀鐵路站
 STR_ERROR_MUST_DEMOLISH_BUS_STATION_FIRST                       :必須先拆毀巴士站
@@ -5327,14 +5327,14 @@ STR_ERROR_UNBUNCHING_NO_CONDITIONAL                             :唔能夠對擁
 STR_ERROR_UNBUNCHING_NO_UNBUNCHING_CONDITIONAL                  :唔能夠對擁有條件柯打嘅車輛使用自動調節班次
 
 # Autoreplace related errors
-STR_ERROR_TRAIN_TOO_LONG_AFTER_REPLACEMENT                      :{VEHICLE} 將在更換後太長
+STR_ERROR_TRAIN_TOO_LONG_AFTER_REPLACEMENT                      :{VEHICLE}更換後會太長
 STR_ERROR_AUTOREPLACE_NOTHING_TO_DO                             :冇自動更換或翻新嘅規則可套用
-STR_ERROR_AUTOREPLACE_MONEY_LIMIT                               :(金錢限制)
+STR_ERROR_AUTOREPLACE_MONEY_LIMIT                               :（唔夠錢）
 STR_ERROR_AUTOREPLACE_INCOMPATIBLE_CARGO                        :新嘅車輛運輸唔到{STRING}
 STR_ERROR_AUTOREPLACE_INCOMPATIBLE_REFIT                        :新載具喺調度柯打第{NUM}行嗰度改裝唔到
 
 # Rail construction errors
-STR_ERROR_IMPOSSIBLE_TRACK_COMBINATION                          :唔合理嘅路軌組合
+STR_ERROR_IMPOSSIBLE_TRACK_COMBINATION                          :冇可能嘅路軌組合
 STR_ERROR_MUST_REMOVE_SIGNALS_FIRST                             :必須先拆毀燈號
 STR_ERROR_NO_SUITABLE_RAILROAD_TRACK                            :冇啱使嘅路軌
 STR_ERROR_MUST_REMOVE_RAILROAD_TRACK                            :必須先拆毀鐵路
@@ -5378,21 +5378,21 @@ STR_ERROR_MUST_DEMOLISH_CANAL_FIRST                             :必須先拆毀
 STR_ERROR_CAN_T_BUILD_AQUEDUCT_HERE                             :呢度整唔到水道橋……
 
 # Tree related errors
-STR_ERROR_TREE_ALREADY_HERE                                     :這裡已有樹木
+STR_ERROR_TREE_ALREADY_HERE                                     :呢度已經有樹
 STR_ERROR_TREE_WRONG_TERRAIN_FOR_TREE_TYPE                      :樹木種類與該地形不符
-STR_ERROR_CAN_T_PLANT_TREE_HERE                                 :唔能夠係呢度植樹……
+STR_ERROR_CAN_T_PLANT_TREE_HERE                                 :喺度種唔到樹……
 
 # Bridge related errors
 STR_ERROR_CAN_T_BUILD_BRIDGE_HERE                               :呢度起唔到橋……
-STR_ERROR_MUST_DEMOLISH_BRIDGE_FIRST                            :必須先拆毀橋
-STR_ERROR_CAN_T_START_AND_END_ON                                :開始與結束嘅位置必須唔同
-STR_ERROR_BRIDGEHEADS_NOT_SAME_HEIGHT                           :橋嘅兩邊唔喺同一海拔
-STR_ERROR_BRIDGE_TOO_LOW_FOR_TERRAIN                            :橋太接近地面
-STR_ERROR_BRIDGE_TOO_HIGH_FOR_TERRAIN                           :這座橋對這個地形而言太高了
+STR_ERROR_MUST_DEMOLISH_BRIDGE_FIRST                            :必須先拆咗條橋
+STR_ERROR_CAN_T_START_AND_END_ON                                :開頭同結尾嘅位置必須唔同
+STR_ERROR_BRIDGEHEADS_NOT_SAME_HEIGHT                           :橋嘅兩邊唔喺同一水平高度
+STR_ERROR_BRIDGE_TOO_LOW_FOR_TERRAIN                            :條橋太近地面
+STR_ERROR_BRIDGE_TOO_HIGH_FOR_TERRAIN                           :條橋喺呢度起會太高喇
 STR_ERROR_START_AND_END_MUST_BE_IN                              :開始與結束位置必須喺同一直綫上
-STR_ERROR_ENDS_OF_BRIDGE_MUST_BOTH                              :橋嘅兩邊應喺陸地上
+STR_ERROR_ENDS_OF_BRIDGE_MUST_BOTH                              :橋嘅兩邊應喺地上
 STR_ERROR_BRIDGE_TOO_LONG                                       :橋太長
-STR_ERROR_BRIDGE_THROUGH_MAP_BORDER                             :橋嘅終點將會喺地圖外
+STR_ERROR_BRIDGE_THROUGH_MAP_BORDER                             :橋嘅出口會超出版圖
 STR_ERROR_BRIDGE_TOO_LOW_FOR_STATION                            :橋太矮，淨高得 {HEIGHT}，唔夠位整車站
 STR_ERROR_BRIDGE_TOO_LOW_FOR_ROADSTOP                           :橋太矮，淨高得 {HEIGHT}，唔夠位整車站
 STR_ERROR_BRIDGE_TOO_LOW_FOR_DOCK                               :橋太矮，淨高得 {HEIGHT}，唔夠位整碼頭
@@ -5408,19 +5408,19 @@ STR_ERROR_BRIDGE_TOO_LOW_FOR_OBJECT                             :橋太矮，淨
 # Tunnel related errors
 STR_ERROR_CAN_T_BUILD_TUNNEL_HERE                               :呢度掘唔到隧道……
 STR_ERROR_SITE_UNSUITABLE_FOR_TUNNEL                            :隧道入口地點唔適合
-STR_ERROR_MUST_DEMOLISH_TUNNEL_FIRST                            :必先拆毀隧道
+STR_ERROR_MUST_DEMOLISH_TUNNEL_FIRST                            :必先拆咗條隧道
 STR_ERROR_ANOTHER_TUNNEL_IN_THE_WAY                             :畀另一條隧道阻住
-STR_ERROR_TUNNEL_THROUGH_MAP_BORDER                             :隧道出口唔能夠超過地圖邊緣
+STR_ERROR_TUNNEL_THROUGH_MAP_BORDER                             :隧道出口會超出版圖
 STR_ERROR_UNABLE_TO_EXCAVATE_LAND                               :掘唔到隧道出口
 STR_ERROR_TUNNEL_TOO_LONG                                       :隧道太長
 
 # Object related errors
-STR_ERROR_TOO_MANY_OBJECTS                                      :已有太多物件
+STR_ERROR_TOO_MANY_OBJECTS                                      :有太多嘅物件
 STR_ERROR_CAN_T_BUILD_OBJECT                                    :建立唔到物件……
 STR_ERROR_OBJECT_IN_THE_WAY                                     :被東西擋住
-STR_ERROR_COMPANY_HEADQUARTERS_IN                               :被公司總部擋住
+STR_ERROR_COMPANY_HEADQUARTERS_IN                               :畀公司總部阻住
 STR_ERROR_CAN_T_PURCHASE_THIS_LAND                              :買唔到呢塊地……
-STR_ERROR_YOU_ALREADY_OWN_IT                                    :你已擁有呢塊地！
+STR_ERROR_YOU_ALREADY_OWN_IT                                    :呢塊地係你嘅！
 STR_ERROR_BUILD_OBJECT_LIMIT_REACHED                            :已達物件建造嘅上限
 
 # Group related errors
@@ -5545,7 +5545,7 @@ STR_ERROR_CAN_T_SHARE_ORDER_VEHICLE_LIST                        :車輛唔係全
 STR_ERROR_CAN_T_SHARE_ORDER_LIST                                :共享唔到柯打單……
 STR_ERROR_CAN_T_STOP_SHARING_ORDER_LIST                         :停唔到共享柯打單……
 STR_ERROR_CAN_T_COPY_ORDER_LIST                                 :複製唔到柯打單……
-STR_ERROR_TOO_FAR_FROM_PREVIOUS_DESTINATION                     :同上個目的地相隔太遠
+STR_ERROR_TOO_FAR_FROM_PREVIOUS_DESTINATION                     :距離上個目的地太遠
 STR_ERROR_AIRCRAFT_NOT_ENOUGH_RANGE                             :飛機嘅飛行距離唔夠
 
 # Extra messages which go on the third line of errors, explaining why orders failed
@@ -5571,8 +5571,8 @@ STR_ERROR_TIMETABLE_INCOMPLETE                                  :重未完成時
 STR_ERROR_TIMETABLE_NOT_STARTED                                 :重未開始用時間表
 
 # Sign related errors
-STR_ERROR_TOO_MANY_SIGNS                                        :已有太多標誌
-STR_ERROR_CAN_T_PLACE_SIGN_HERE                                 :不能在這邊放置標誌……
+STR_ERROR_TOO_MANY_SIGNS                                        :有太多嘅標誌
+STR_ERROR_CAN_T_PLACE_SIGN_HERE                                 :唔畀係度擺標誌……
 STR_ERROR_CAN_T_CHANGE_SIGN_NAME                                :不能修改標誌名稱……
 STR_ERROR_CAN_T_DELETE_SIGN                                     :刪除唔到標誌……
 
@@ -5988,7 +5988,7 @@ STR_FORMAT_DATE_ISO                                             :{2:NUM}-{1:ZERO
 STR_FORMAT_COMPANY_NUM                                          :（公司 {COMMA}）
 STR_FORMAT_GROUP_NAME                                           :組別 {COMMA}
 STR_FORMAT_GROUP_VEHICLE_NAME                                   :{GROUP} #{COMMA}
-STR_FORMAT_INDUSTRY_NAME                                        :{TOWN} {STRING}
+STR_FORMAT_INDUSTRY_NAME                                        :{TOWN}{STRING}
 
 ###length 2
 STR_FORMAT_BUOY_NAME                                            :{TOWN}浮標
