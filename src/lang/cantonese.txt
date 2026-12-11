@@ -5501,16 +5501,16 @@ STR_ERROR_CAN_T_AUTOREPLACE_ROAD_VEHICLE                        :自動更換唔
 STR_ERROR_CAN_T_AUTOREPLACE_SHIP                                :自動更換唔到船隻……
 STR_ERROR_CAN_T_AUTOREPLACE_AIRCRAFT                            :自動更換唔到飛機……
 
-STR_ERROR_TOO_MANY_VEHICLES_IN_GAME                             :遊戲中已有太多車輛
-STR_ERROR_CAN_T_CHANGE_SERVICING                                :不能修改檢修週期……
+STR_ERROR_TOO_MANY_VEHICLES_IN_GAME                             :遊戲度車輛太多
+STR_ERROR_CAN_T_CHANGE_SERVICING                                :唔畀改修理週期……
 
-STR_ERROR_VEHICLE_IS_DESTROYED                                  :車輛已被撞毀
+STR_ERROR_VEHICLE_IS_DESTROYED                                  :車輛被撞爛咗
 
-STR_ERROR_CAN_T_CLONE_VEHICLE_LIST                              :車輛並非全部相同
+STR_ERROR_CAN_T_CLONE_VEHICLE_LIST                              :車輛並唔係全部一樣
 
-STR_ERROR_NO_VEHICLES_AVAILABLE_AT_ALL                          :沒有可用嘅車輛
-STR_ERROR_NO_VEHICLES_AVAILABLE_AT_ALL_EXPLANATION              :請修改你嘅 NewGRF 設定
-STR_ERROR_NO_VEHICLES_AVAILABLE_YET                             :未有可用嘅車輛
+STR_ERROR_NO_VEHICLES_AVAILABLE_AT_ALL                          :冇用得嘅車輛
+STR_ERROR_NO_VEHICLES_AVAILABLE_AT_ALL_EXPLANATION              :請改你嘅 NewGRF 設定
+STR_ERROR_NO_VEHICLES_AVAILABLE_YET                             :未有用得嘅車輛
 STR_ERROR_NO_VEHICLES_AVAILABLE_YET_EXPLANATION                 :在{DATE_SHORT}後開始新遊戲，或使用提供早期車輛嘅NewGRF
 
 STR_ERROR_NO_TOWN_ROADTYPES_AVAILABLE_AT_ALL                    :冇市鎮可整嘅馬路類型
@@ -5519,23 +5519,23 @@ STR_ERROR_NO_TOWN_ROADTYPES_AVAILABLE_YET                       :而家冇市鎮
 STR_ERROR_NO_TOWN_ROADTYPES_AVAILABLE_YET_EXPLANATION           :喺 {DATE_SHORT} 後開新遊戲，或用一款能夠畀早期市鎮可整馬路類型嘅 NewGRF
 
 # Specific vehicle errors
-STR_ERROR_CAN_T_MAKE_TRAIN_PASS_SIGNAL                          :列車過唔到喺險阻狀況嘅燈號……
+STR_ERROR_CAN_T_MAKE_TRAIN_PASS_SIGNAL                          :唔畀列車過喺危險狀態嘅燈號……
 STR_ERROR_CAN_T_REVERSE_DIRECTION_TRAIN                         :掉轉唔到列車方向……
-STR_ERROR_TRAIN_START_NO_POWER                                  :列車冇動力
+STR_ERROR_TRAIN_START_NO_POWER                                  :列車冇動能
 
 STR_ERROR_CAN_T_MAKE_ROAD_VEHICLE_TURN                          :車輛掉唔到頭……
 
-STR_ERROR_AIRCRAFT_IS_IN_FLIGHT                                 :飛機正在飛行中
+STR_ERROR_AIRCRAFT_IS_IN_FLIGHT                                 :飛機喺度飛緊
 
 # Order related errors
-STR_ERROR_NO_MORE_SPACE_FOR_ORDERS                              :新增唔到柯打
+STR_ERROR_NO_MORE_SPACE_FOR_ORDERS                              :加唔到柯打
 STR_ERROR_TOO_MANY_ORDERS                                       :柯打太多
-STR_ERROR_CAN_T_INSERT_NEW_ORDER                                :插入唔到新柯打……
-STR_ERROR_CAN_T_DELETE_THIS_ORDER                               :刪除唔到這個柯打……
-STR_ERROR_CAN_T_MODIFY_THIS_ORDER                               :改唔到這個柯打……
-STR_ERROR_CAN_T_MOVE_THIS_ORDER                                 :搬唔到這個柯打……
-STR_ERROR_CAN_T_SKIP_ORDER                                      :跳過唔到目前嘅柯打……
-STR_ERROR_CAN_T_SKIP_TO_ORDER                                   :跳過唔到指定嘅柯打……
+STR_ERROR_CAN_T_INSERT_NEW_ORDER                                :插唔到新柯打……
+STR_ERROR_CAN_T_DELETE_THIS_ORDER                               :刪唔到呢個柯打……
+STR_ERROR_CAN_T_MODIFY_THIS_ORDER                               :改唔到呢個柯打……
+STR_ERROR_CAN_T_MOVE_THIS_ORDER                                 :搬唔到呢個柯打……
+STR_ERROR_CAN_T_SKIP_ORDER                                      :飛唔到而家嘅柯打……
+STR_ERROR_CAN_T_SKIP_TO_ORDER                                   :飛唔到揀好嘅柯打……
 STR_ERROR_CAN_T_COPY_SHARE_ORDER                                :車輛去唔到全部車站
 STR_ERROR_CAN_T_ADD_ORDER                                       :車輛去唔到呢個站
 STR_ERROR_CAN_T_ADD_ORDER_SHARED                                :一架共用呢個柯打單嘅車輛去唔到呢個站
@@ -5545,8 +5545,8 @@ STR_ERROR_CAN_T_SHARE_ORDER_VEHICLE_LIST                        :車輛唔係全
 STR_ERROR_CAN_T_SHARE_ORDER_LIST                                :共享唔到柯打單……
 STR_ERROR_CAN_T_STOP_SHARING_ORDER_LIST                         :停唔到共享柯打單……
 STR_ERROR_CAN_T_COPY_ORDER_LIST                                 :複製唔到柯打單……
-STR_ERROR_TOO_FAR_FROM_PREVIOUS_DESTINATION                     :與上個目的地相距太遠
-STR_ERROR_AIRCRAFT_NOT_ENOUGH_RANGE                             :飛機嘅飛行距離不足
+STR_ERROR_TOO_FAR_FROM_PREVIOUS_DESTINATION                     :同上個目的地相隔太遠
+STR_ERROR_AIRCRAFT_NOT_ENOUGH_RANGE                             :飛機嘅飛行距離唔夠
 
 # Extra messages which go on the third line of errors, explaining why orders failed
 STR_ERROR_NO_RAIL_STATION                                       :冇鐵路站
@@ -5582,15 +5582,15 @@ STR_DESKTOP_SHORTCUT_COMMENT                                    :基於《運輸
 
 # Translatable descriptions in media/baseset/*.ob* files
 ###external 10
-STR_BASEGRAPHICS_DOS_DESCRIPTION                                :原版運輸大亨豪華版（DOS）嘅圖像檔。
-STR_BASEGRAPHICS_DOS_DE_DESCRIPTION                             :原版運輸大亨豪華版（DOS）德文版嘅圖像檔。
-STR_BASEGRAPHICS_WIN_DESCRIPTION                                :原版運輸大亨豪華版（Windows）嘅圖像檔。
-STR_BASESOUNDS_DOS_DESCRIPTION                                  :原版運輸大亨豪華版（DOS）嘅聲效。
-STR_BASESOUNDS_WIN_DESCRIPTION                                  :原版運輸大亨豪華版（Windows）嘅聲效。
+STR_BASEGRAPHICS_DOS_DESCRIPTION                                :原版運輸大亨豪華版（DOS 版）嘅圖像檔。
+STR_BASEGRAPHICS_DOS_DE_DESCRIPTION                             :原版運輸大亨豪華版（DOS 版）德文版嘅圖像檔。
+STR_BASEGRAPHICS_WIN_DESCRIPTION                                :原版運輸大亨豪華版（Windows 版）嘅圖像檔。
+STR_BASESOUNDS_DOS_DESCRIPTION                                  :原版運輸大亨豪華版（DOS 版）嘅聲效。
+STR_BASESOUNDS_WIN_DESCRIPTION                                  :原版運輸大亨豪華版（Windows 版）嘅聲效。
 STR_BASESOUNDS_NONE_DESCRIPTION                                 :咩聲效都冇嘅聲效檔。
-STR_BASEMUSIC_WIN_DESCRIPTION                                   :原版運輸大亨豪華版（Windows）嘅音樂。
-STR_BASEMUSIC_DOS_DESCRIPTION                                   :原版運輸大亨豪華版（DOS）嘅音樂。
-STR_BASEMUSIC_TTO_DESCRIPTION                                   :原版運輸大亨（原版或版圖編輯擴充）DOS 版嘅音樂。
+STR_BASEMUSIC_WIN_DESCRIPTION                                   :原版運輸大亨豪華版（Windows 版）嘅音樂。
+STR_BASEMUSIC_DOS_DESCRIPTION                                   :原版運輸大亨豪華版（DOS 版）嘅音樂。
+STR_BASEMUSIC_TTO_DESCRIPTION                                   :原版運輸大亨（DOS 原版或版圖編輯擴充）嘅音樂。
 STR_BASEMUSIC_NONE_DESCRIPTION                                  :咩音樂都冇嘅音樂檔。
 
 ##id 0x2000
@@ -5611,7 +5611,7 @@ STR_TOWN_BUILDING_NAME_MODERN_OFFICE_BUILDING_1                 :現代寫字樓
 STR_TOWN_BUILDING_NAME_WAREHOUSE_1                              :貨倉
 STR_TOWN_BUILDING_NAME_OFFICE_BLOCK_3                           :寫字樓
 STR_TOWN_BUILDING_NAME_STADIUM_1                                :體育館
-STR_TOWN_BUILDING_NAME_OLD_HOUSES_1                             :舊式房屋
+STR_TOWN_BUILDING_NAME_OLD_HOUSES_1                             :舊式住宅
 STR_TOWN_BUILDING_NAME_COTTAGES_1                               :村屋
 STR_TOWN_BUILDING_NAME_HOUSES_1                                 :洋房
 STR_TOWN_BUILDING_NAME_FLATS_1                                  :屋苑大廈
@@ -5625,7 +5625,7 @@ STR_TOWN_BUILDING_NAME_HOUSES_2                                 :洋樓
 STR_TOWN_BUILDING_NAME_CINEMA_1                                 :戲院
 STR_TOWN_BUILDING_NAME_SHOPPING_MALL_1                          :購物商場
 STR_TOWN_BUILDING_NAME_IGLOO_1                                  :圓頂屋
-STR_TOWN_BUILDING_NAME_TEPEES_1                                 :帳篷屋
+STR_TOWN_BUILDING_NAME_TEPEES_1                                 :帳篷
 STR_TOWN_BUILDING_NAME_TEAPOT_HOUSE_1                           :茶壺屋
 STR_TOWN_BUILDING_NAME_PIGGY_BANK_1                             :豬仔銀行
 
