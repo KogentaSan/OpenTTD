@@ -276,8 +276,8 @@ STR_LIST_FILTER_OSKTITLE                                        :{BLACK}輸入�
 STR_LIST_FILTER_TOOLTIP                                         :{BLACK}輸入一個或多個關鍵字詞嚟篩選你想查閱或修改嘅選項
 
 STR_TOOLTIP_GROUP_ORDER                                         :{BLACK}揀選組別次序
-STR_TOOLTIP_SORT_ORDER                                          :{BLACK}揀選排序（逆序／順序）
-STR_TOOLTIP_SORT_CRITERIA                                       :{BLACK}揀選排序項目
+STR_TOOLTIP_SORT_ORDER                                          :{BLACK}揀選排列方式（順序／倒序）
+STR_TOOLTIP_SORT_CRITERIA                                       :{BLACK}揀選排列方式
 STR_TOOLTIP_FILTER_CRITERIA                                     :{BLACK}揀選過濾條件
 STR_BUTTON_SORT_BY                                              :{BLACK}排列
 STR_BUTTON_CATCHMENT                                            :{BLACK}覆蓋範圍
