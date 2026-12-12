@@ -948,15 +948,15 @@ STR_NEWS_VEHICLE_HAS_INVALID_ENTRY                              :{WHITE}{VEHICLE
 STR_NEWS_PLANE_USES_TOO_SHORT_RUNWAY                            :{WHITE}{VEHICLE}嘅柯打度有機場跑道太短升降唔到
 
 STR_NEWS_VEHICLE_IS_GETTING_OLD                                 :{WHITE}{VEHICLE}就嚟退役
-STR_NEWS_VEHICLE_IS_GETTING_VERY_OLD                            :{WHITE}{VEHICLE}應該盡快退役
-STR_NEWS_VEHICLE_IS_GETTING_VERY_OLD_AND                        :{WHITE}{VEHICLE}應盡快退役並更換新車
-STR_NEWS_TRAIN_IS_STUCK                                         :{WHITE}{VEHICLE}搵唔到路綫繼續前行
+STR_NEWS_VEHICLE_IS_GETTING_VERY_OLD                            :{WHITE}{VEHICLE}應該馬上退役
+STR_NEWS_VEHICLE_IS_GETTING_VERY_OLD_AND                        :{WHITE}{VEHICLE}應馬上退役並更換新車
+STR_NEWS_TRAIN_IS_STUCK                                         :{WHITE}{VEHICLE}搵唔到條路去行
 STR_NEWS_VEHICLE_IS_LOST                                        :{WHITE}{VEHICLE}蕩失路喇
 STR_NEWS_VEHICLE_UNPROFITABLE_YEAR                              :{WHITE}{VEHICLE}舊年嘅盈利為{CURRENCY_LONG}
 STR_NEWS_VEHICLE_UNPROFITABLE_PERIOD                            :{WHITE}{VEHICLE}上期嘅盈利為{CURRENCY_LONG}
 STR_NEWS_AIRCRAFT_DEST_TOO_FAR                                  :{WHITE}{VEHICLE}去唔到下個目的地，因為呢個目的地超出咗飛行範圍
 
-STR_NEWS_ORDER_REFIT_FAILED                                     :{WHITE}{VEHICLE}因改裝失敗而終止咗
+STR_NEWS_ORDER_REFIT_FAILED                                     :{WHITE}{VEHICLE}因改裝衰咗而停咗
 STR_NEWS_VEHICLE_AUTORENEW_FAILED                               :{WHITE}自動更新唔到 {VEHICLE}{}{STRING}
 
 STR_NEWS_NEW_VEHICLE_NOW_AVAILABLE                              :{BIG_FONT}{BLACK}全新嘅{STRING}賣街喇！
@@ -1115,7 +1115,7 @@ STR_GAME_OPTIONS_GUI_FONT_AA_TOOLTIP                            :生效後，使
 STR_GAME_OPTIONS_GUI_SCALE_MARK                                 :{DECIMAL}x
 
 STR_GAME_OPTIONS_PARTICIPATE_SURVEY_FRAME                       :遊戲體驗自動調查
-STR_GAME_OPTIONS_PARTICIPATE_SURVEY                             :參與遊戲體驗自動調查
+STR_GAME_OPTIONS_PARTICIPATE_SURVEY                             :參加遊戲體驗自動調查
 STR_GAME_OPTIONS_PARTICIPATE_SURVEY_TOOLTIP                     :生效後，OpenTTD 將喺熄咗遊戲嗰陣傳送體驗調查資料
 STR_GAME_OPTIONS_PARTICIPATE_SURVEY_LINK                        :關於調查和隱私
 STR_GAME_OPTIONS_PARTICIPATE_SURVEY_LINK_TOOLTIP                :開啟瀏覽器嚟睇多啲有關遊戲體驗自動調查嘅資料
@@ -1182,8 +1182,8 @@ STR_CURRENCY_SET_CUSTOM_CURRENCY_SUFFIX_TOOLTIP                 :{BLACK}為你�
 STR_CURRENCY_SWITCH_TO_EURO                                     :{LTBLUE}轉用歐羅：{ORANGE}{NUM}
 STR_CURRENCY_SWITCH_TO_EURO_NEVER                               :{LTBLUE}轉用歐羅：{ORANGE}永不改用
 STR_CURRENCY_SET_CUSTOM_CURRENCY_TO_EURO_TOOLTIP                :{BLACK}設定轉用歐羅嘅年代
-STR_CURRENCY_DECREASE_CUSTOM_CURRENCY_TO_EURO_TOOLTIP           :{BLACK}提早轉用歐羅（ € ）
-STR_CURRENCY_INCREASE_CUSTOM_CURRENCY_TO_EURO_TOOLTIP           :{BLACK}延後轉用歐羅（ € ）
+STR_CURRENCY_DECREASE_CUSTOM_CURRENCY_TO_EURO_TOOLTIP           :{BLACK}早啲轉用歐羅（ € ）
+STR_CURRENCY_INCREASE_CUSTOM_CURRENCY_TO_EURO_TOOLTIP           :{BLACK}褪遲轉用歐羅（ € ）
 
 STR_CURRENCY_PREVIEW                                            :{LTBLUE}預覽：{ORANGE}{CURRENCY_LONG}
 STR_CURRENCY_CUSTOM_CURRENCY_PREVIEW_TOOLTIP                    :{BLACK}將 10000 英鎊（￡）兌換成自訂貨幣金額
