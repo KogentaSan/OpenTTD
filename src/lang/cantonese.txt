@@ -5104,33 +5104,33 @@ STR_GAME_SAVELOAD_ERROR_BROKEN_SAVEGAME                         :損壞嘅存檔
 STR_GAME_SAVELOAD_ERROR_TOO_NEW_SAVEGAME                        :該存檔是由較新版本嘅遊戲所產生
 STR_GAME_SAVELOAD_ERROR_FILE_NOT_READABLE                       :檔案讀取唔到
 STR_GAME_SAVELOAD_ERROR_FILE_NOT_WRITEABLE                      :檔案寫入唔到
-STR_GAME_SAVELOAD_ERROR_DATA_INTEGRITY_CHECK_FAILED             :資料完整性檢查失敗
+STR_GAME_SAVELOAD_ERROR_DATA_INTEGRITY_CHECK_FAILED             :資料齊全度檢驗衰咗
 STR_GAME_SAVELOAD_ERROR_PATCHPACK                               :該存檔是由被修改過嘅遊戲所產生
 STR_GAME_SAVELOAD_NOT_AVAILABLE                                 :<唔用得>
 STR_WARNING_LOADGAME_REMOVED_TRAMS                              :{WHITE}此存檔版本唔支援路面電車，已移除全部路面電車
 
 # Map generation messages
-STR_ERROR_COULD_NOT_CREATE_TOWN                                 :地圖生成失敗……{}{}……冇啱嘅地方去興建市鎮
-STR_ERROR_NO_TOWN_IN_SCENARIO                                   :這個地圖沒有市鎮
+STR_ERROR_COULD_NOT_CREATE_TOWN                                 :地圖生成衰咗……{}{}……冇啱嘅地方去起市鎮
+STR_ERROR_NO_TOWN_IN_SCENARIO                                   :呢個版圖冇市鎮
 
-STR_ERROR_PNGMAP                                                :喺 PNG 檔載入唔到地形……
+STR_ERROR_PNGMAP                                                :喺 PNG 檔度載入唔到地形……
 STR_ERROR_PNGMAP_FILE_NOT_FOUND                                 :搵唔到檔案
-STR_ERROR_PNGMAP_IMAGE_TYPE                                     :轉換唔到影像格式，需要 8 或 24-bit PNG 影像
+STR_ERROR_PNGMAP_IMAGE_TYPE                                     :轉唔到影像格式，要用 8 位元或 24 位元嘅 PNG 影像格式
 STR_ERROR_PNGMAP_MISC                                           :抱歉，出現一點狀況（或許是檔案損毀）
 
-STR_ERROR_BMPMAP                                                :喺 BMP 檔載入唔到地形……
-STR_ERROR_BMPMAP_IMAGE_TYPE                                     :轉換唔到影像格式
+STR_ERROR_BMPMAP                                                :喺 BMP 檔度載入唔到地形……
+STR_ERROR_BMPMAP_IMAGE_TYPE                                     :轉唔到影像格式
 
-STR_ERROR_HEIGHTMAP_TOO_LARGE                                   :影像過大
+STR_ERROR_HEIGHTMAP_TOO_LARGE                                   :影像太大
 
 STR_WARNING_HEIGHTMAP_SCALE_CAPTION                             :{WHITE}縮放警告
-STR_WARNING_HEIGHTMAP_SCALE_MESSAGE                             :{YELLOW}唔建議過度縮放地圖。要繼續生成嗎？
+STR_WARNING_HEIGHTMAP_SCALE_MESSAGE                             :{YELLOW}唔建議過度縮放版圖。係咪要繼續生成？
 
 # Soundset messages
 STR_WARNING_FALLBACK_SOUNDSET                                   :{WHITE}只找到一個後備聲效檔；如果你需要聲效，請透過內容下載系統安裝聲效檔。
 
 # Screenshot related messages
-STR_WARNING_SCREENSHOT_SIZE_CAPTION                             :{WHITE}巨大截圖
+STR_WARNING_SCREENSHOT_SIZE_CAPTION                             :{WHITE}巨型截圖
 STR_WARNING_SCREENSHOT_SIZE_MESSAGE                             :{YELLOW}這幀截圖嘅解像度將是 {COMMA} x {COMMA} 像素。要繪製這幀截圖需要一點時間，你要繼續嗎？
 
 STR_MESSAGE_HEIGHTMAP_SUCCESSFULLY                              :高度圖已被存為「{STRING}」。最高峰高度是 {NUM}
@@ -5142,8 +5142,8 @@ STR_ERROR_MESSAGE_CAPTION                                       :{YELLOW}訊息
 STR_ERROR_MESSAGE_CAPTION_OTHER_COMPANY                         :{YELLOW}嚟自{COMPANY}嘅訊息
 
 # Generic construction errors
-STR_ERROR_OFF_EDGE_OF_MAP                                       :超過地圖邊緣
-STR_ERROR_TOO_CLOSE_TO_EDGE_OF_MAP                              :太接近地圖邊緣
+STR_ERROR_OFF_EDGE_OF_MAP                                       :超越版圖邊界
+STR_ERROR_TOO_CLOSE_TO_EDGE_OF_MAP                              :太接近版圖邊邊位
 STR_ERROR_NOT_ENOUGH_CASH_REQUIRES_CURRENCY                     :唔夠錢 - 需要 {CURRENCY_LONG}
 STR_ERROR_FLAT_LAND_REQUIRED                                    :需要平地
 STR_ERROR_LAND_SLOPED_IN_WRONG_DIRECTION                        :地面斜坡方向唔啱
@@ -5151,14 +5151,14 @@ STR_ERROR_CAN_T_DO_THIS                                         :唔畀咁做…
 STR_ERROR_BUILDING_MUST_BE_DEMOLISHED                           :必須先拆毀建築物
 STR_ERROR_BUILDING_IS_PROTECTED                                 :建築物被保護
 STR_ERROR_CAN_T_CLEAR_THIS_AREA                                 :清除唔到呢個地段……
-STR_ERROR_SITE_UNSUITABLE                                       :地點唔適合
+STR_ERROR_SITE_UNSUITABLE                                       :地點唔係咁啱
 STR_ERROR_ALREADY_BUILT                                         :經已落成
 STR_ERROR_OWNED_BY                                              :由 {STRING} 所擁有
-STR_ERROR_AREA_IS_OWNED_BY_ANOTHER                              :此範圍屬於其他公司持有
-STR_ERROR_TERRAFORM_LIMIT_REACHED                               :已達地形嘅限制
-STR_ERROR_CLEARING_LIMIT_REACHED                                :已達區塊清除嘅上限
-STR_ERROR_TREE_PLANT_LIMIT_REACHED                              :已達植樹量嘅上限
-STR_ERROR_NAME_MUST_BE_UNIQUE                                   :名稱必須是唯一嘅
+STR_ERROR_AREA_IS_OWNED_BY_ANOTHER                              :呢個範圍係其他公司持有嘅
+STR_ERROR_TERRAFORM_LIMIT_REACHED                               :地形到咗限制
+STR_ERROR_CLEARING_LIMIT_REACHED                                :土地清除到咗上限
+STR_ERROR_TREE_PLANT_LIMIT_REACHED                              :種樹量到咗上限
+STR_ERROR_NAME_MUST_BE_UNIQUE                                   :必須係獨一無二嘅名
 STR_ERROR_GENERIC_OBJECT_IN_THE_WAY                             :被{STRING}阻住
 STR_ERROR_NOT_ALLOWED_WHILE_PAUSED                              :暫停緊嗰陣唔畀咁做
 
