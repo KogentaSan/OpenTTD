@@ -1746,8 +1746,8 @@ STR_CONFIG_SETTING_LIVERIES_NONE                                :唔顯示
 STR_CONFIG_SETTING_LIVERIES_OWN                                 :自家公司
 STR_CONFIG_SETTING_LIVERIES_ALL                                 :全部公司
 
-STR_CONFIG_SETTING_PREFER_TEAMCHAT                              :傾向用「Enter」掣開啟小隊交談功能：{STRING}
-STR_CONFIG_SETTING_PREFER_TEAMCHAT_HELPTEXT                     :揀選係咪用「Enter」掣取代「『Ctrl』+『Enter』」掣做切換公眾交談窗與公司內部交談窗之用
+STR_CONFIG_SETTING_PREFER_TEAMCHAT                              :如果得嘅話就唔使撳熱鍵直接開組隊傾計功能：{STRING}
+STR_CONFIG_SETTING_PREFER_TEAMCHAT_HELPTEXT                     :設定撳「傾計」掣嗰陣先開公司內部頻道，而唔係公開頻道（即係唔係觀眾模式，而嗰間公司有多個玩家一齊玩先得）
 
 STR_CONFIG_SETTING_SCROLLWHEEL_MULTIPLIER                       :滾輪地圖捲動速度：{STRING}
 STR_CONFIG_SETTING_SCROLLWHEEL_MULTIPLIER_HELPTEXT              :控制系統偵測滑鼠滾輪捲動嘅靈敏度
@@ -2507,13 +2507,13 @@ STR_NETWORK_START_SERVER_CAPTION                                :{WHITE}開始�
 STR_NETWORK_START_SERVER_NEW_GAME_NAME                          :{BLACK}遊戲名稱：
 STR_NETWORK_START_SERVER_NEW_GAME_NAME_TOOLTIP                  :{BLACK}遊戲名稱會顯示在其他玩家多人遊戲嘅遊戲名單中
 STR_NETWORK_START_SERVER_SET_PASSWORD                           :{BLACK}設定密碼
-STR_NETWORK_START_SERVER_PASSWORD_TOOLTIP                       :{BLACK}如果你唔想讓公眾連綫嘅話，可以用密碼保護遊戲
+STR_NETWORK_START_SERVER_PASSWORD_TOOLTIP                       :{BLACK}如果你唔想畀閒雜人等加入嘅話，可以設定密碼保護
 
 STR_NETWORK_START_SERVER_VISIBILITY_LABEL                       :{BLACK}能見度：
-STR_NETWORK_START_SERVER_VISIBILITY_TOOLTIP                     :{BLACK}其他玩家是否能在公開名單中看到你嘅伺服器
+STR_NETWORK_START_SERVER_VISIBILITY_TOOLTIP                     :{BLACK}其他玩家係咪可喺公開名單度睇到你嘅伺服器
 STR_NETWORK_START_SERVER_CLIENTS_SELECT                         :{BLACK}{NUM} 玩家
 STR_NETWORK_START_SERVER_NUMBER_OF_CLIENTS                      :{BLACK}客戶端上限：
-STR_NETWORK_START_SERVER_NUMBER_OF_CLIENTS_TOOLTIP              :{BLACK}揀選連綫人數上限，但唔係每個名額都要有人連綫
+STR_NETWORK_START_SERVER_NUMBER_OF_CLIENTS_TOOLTIP              :{BLACK}揀選可加入玩家的上限，就算人數唔夠都可以玩得
 STR_NETWORK_START_SERVER_COMPANIES_SELECT                       :{BLACK}{NUM} 公司
 STR_NETWORK_START_SERVER_NUMBER_OF_COMPANIES                    :{BLACK}公司上限：
 STR_NETWORK_START_SERVER_NUMBER_OF_COMPANIES_TOOLTIP            :{BLACK}限制伺服器可以建立嘅公司數量
@@ -2521,21 +2521,21 @@ STR_NETWORK_START_SERVER_NUMBER_OF_COMPANIES_TOOLTIP            :{BLACK}限制�
 STR_NETWORK_START_SERVER_NEW_GAME_NAME_OSKTITLE                 :{BLACK}為連綫遊戲輸入一個名稱
 
 # Network connecting window
-STR_NETWORK_CONNECTING_CAPTION                                  :{WHITE}連綫中……
+STR_NETWORK_CONNECTING_CAPTION                                  :{WHITE}連緊綫……
 
-STR_NETWORK_CONNECTING_WAITING                                  :{BLACK}在你之前有 {NUM} 個客戶端
-STR_NETWORK_CONNECTING_DOWNLOADING_1                            :{BLACK}{BYTES} 目前已下載
-STR_NETWORK_CONNECTING_DOWNLOADING_2                            :{BLACK}{BYTES} / {BYTES} 已下載
+STR_NETWORK_CONNECTING_WAITING                                  :{BLACK}喺你前面重有 {NUM} 個玩家
+STR_NETWORK_CONNECTING_DOWNLOADING_1                            :{BLACK}下載咗 {BYTES}
+STR_NETWORK_CONNECTING_DOWNLOADING_2                            :{BLACK}下載咗 {BYTES} / {BYTES}
 
 ###length 6
-STR_NETWORK_CONNECTING_1                                        :{BLACK}(1/6) 連綫中……
-STR_NETWORK_CONNECTING_2                                        :{BLACK}(2/6) 認證中……
-STR_NETWORK_CONNECTING_3                                        :{BLACK}(3/6) 等待中……
-STR_NETWORK_CONNECTING_4                                        :{BLACK}(4/6) 下載地圖中……
-STR_NETWORK_CONNECTING_5                                        :{BLACK}(5/6) 資料處理中……
-STR_NETWORK_CONNECTING_6                                        :{BLACK}(6/6) 註冊中……
+STR_NETWORK_CONNECTING_1                                        :{BLACK}（1/6）連緊綫……
+STR_NETWORK_CONNECTING_2                                        :{BLACK}（2/6）認證緊……
+STR_NETWORK_CONNECTING_3                                        :{BLACK}（3/6）等緊……
+STR_NETWORK_CONNECTING_4                                        :{BLACK}（4/6）下載緊地圖……
+STR_NETWORK_CONNECTING_5                                        :{BLACK}（5/6）處理緊資料……
+STR_NETWORK_CONNECTING_6                                        :{BLACK}（6/6）註冊緊……
 
-STR_NETWORK_CONNECTION_DISCONNECT                               :{BLACK}斷綫
+STR_NETWORK_CONNECTION_DISCONNECT                               :{BLACK}落綫
 
 STR_NETWORK_NEED_GAME_PASSWORD_CAPTION                          :{WHITE}伺服器受保護，輸入密碼
 
@@ -2551,7 +2551,7 @@ STR_NETWORK_CLIENT_LIST_SERVER_NAME_TOOLTIP                     :{BLACK}你正�
 STR_NETWORK_CLIENT_LIST_SERVER_NAME_EDIT_TOOLTIP                :{BLACK}編輯伺服器名稱
 STR_NETWORK_CLIENT_LIST_SERVER_NAME_QUERY_CAPTION               :伺服器名稱
 STR_NETWORK_CLIENT_LIST_SERVER_VISIBILITY                       :{BLACK}能見度
-STR_NETWORK_CLIENT_LIST_SERVER_VISIBILITY_TOOLTIP               :其他玩家是否能在公開名單中看到你嘅伺服器
+STR_NETWORK_CLIENT_LIST_SERVER_VISIBILITY_TOOLTIP               :{BLACK}其他玩家係咪可喺公開名單度睇到你嘅伺服器
 STR_NETWORK_CLIENT_LIST_SERVER_INVITE_CODE                      :{BLACK}邀請碼
 STR_NETWORK_CLIENT_LIST_SERVER_INVITE_CODE_TOOLTIP              :{BLACK}其他玩家可使用嚟進入伺服器嘅邀請碼
 STR_NETWORK_CLIENT_LIST_SERVER_CONNECTION_TYPE                  :{BLACK}連綫類型
@@ -2570,8 +2570,8 @@ STR_NETWORK_CLIENT_LIST_CHAT_COMPANY_TOOLTIP                    :{BLACK}傳送�
 STR_NETWORK_CLIENT_LIST_CHAT_SPECTATOR_TOOLTIP                  :{BLACK}傳送訊息給全部觀眾
 STR_NETWORK_CLIENT_LIST_SPECTATORS                              :觀眾
 STR_NETWORK_CLIENT_LIST_NEW_COMPANY                             :（新公司）
-STR_NETWORK_CLIENT_LIST_NEW_COMPANY_TOOLTIP                     :{BLACK}創立並加入一個新公司
-STR_NETWORK_CLIENT_LIST_PLAYER_ICON_SELF_TOOLTIP                :{BLACK}這是你
+STR_NETWORK_CLIENT_LIST_NEW_COMPANY_TOOLTIP                     :{BLACK}成立並加入一間新公司
+STR_NETWORK_CLIENT_LIST_PLAYER_ICON_SELF_TOOLTIP                :{BLACK}呢個係你
 STR_NETWORK_CLIENT_LIST_PLAYER_ICON_HOST_TOOLTIP                :{BLACK}這是遊戲嘅主持端
 STR_NETWORK_CLIENT_LIST_CLIENT_COMPANY_COUNT                    :{BLACK}{NUM} 個客戶端 {NUM}/{NUM} 所公司
 STR_NETWORK_CLIENT_LIST_CLIENT_COMPANY_COUNT_TOOLTIP            :{BLACK}目前已連綫客戶端嘅數量、公司數量，以及伺服器管理員所准許嘅最大公司數量
@@ -2616,14 +2616,14 @@ STR_COMPANY_VIEW_JOIN_TOOLTIP                                   :{BLACK}加入�
 
 # Network chat
 STR_NETWORK_CHAT_SEND                                           :{BLACK}發送
-STR_NETWORK_CHAT_COMPANY_CAPTION                                :[隊伍]：
-STR_NETWORK_CHAT_CLIENT_CAPTION                                 :[私人] {STRING}：
-STR_NETWORK_CHAT_ALL_CAPTION                                    :[全體] ：
+STR_NETWORK_CHAT_COMPANY_CAPTION                                :[組隊]：
+STR_NETWORK_CHAT_CLIENT_CAPTION                                 :[密談] {STRING}：
+STR_NETWORK_CHAT_ALL_CAPTION                                    :[全體]：
 
-STR_NETWORK_CHAT_COMPANY                                        :[隊伍] {STRING}：{WHITE}{STRING}
-STR_NETWORK_CHAT_TO_COMPANY                                     :[隊伍] 給 {STRING}：{WHITE}{STRING}
-STR_NETWORK_CHAT_CLIENT                                         :[私人] {STRING}：{WHITE}{STRING}
-STR_NETWORK_CHAT_TO_CLIENT                                      :[私人] 給 {STRING}：{WHITE}{STRING}
+STR_NETWORK_CHAT_COMPANY                                        :[組隊] {STRING}：{WHITE}{STRING}
+STR_NETWORK_CHAT_TO_COMPANY                                     :[組隊] 致 {STRING}：{WHITE}{STRING}
+STR_NETWORK_CHAT_CLIENT                                         :[密談] {STRING}：{WHITE}{STRING}
+STR_NETWORK_CHAT_TO_CLIENT                                      :[密談] 致 {STRING}：{WHITE}{STRING}
 STR_NETWORK_CHAT_ALL                                            :[全體] {STRING}：{WHITE}{STRING}
 STR_NETWORK_CHAT_EXTERNAL                                       :[{STRING}] {STRING}：{WHITE}{STRING}
 STR_NETWORK_CHAT_OSKTITLE                                       :{BLACK}輸入要聊天嘅文字
