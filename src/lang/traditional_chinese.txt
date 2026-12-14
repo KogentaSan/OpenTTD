@@ -276,7 +276,7 @@ STR_LIST_FILTER_OSKTITLE                                        :{BLACK}輸入�
 STR_LIST_FILTER_TOOLTIP                                         :{BLACK}輸入一個或多個關鍵字詞以篩選您想查閱或更改的選項
 
 STR_TOOLTIP_GROUP_ORDER                                         :{BLACK}選擇群組次序
-STR_TOOLTIP_SORT_ORDER                                          :{BLACK}選擇排序 (逆序／順序)
+STR_TOOLTIP_SORT_ORDER                                          :{BLACK}選擇排序方式（順序／逆序）
 STR_TOOLTIP_SORT_CRITERIA                                       :{BLACK}選擇排序項目
 STR_TOOLTIP_FILTER_CRITERIA                                     :{BLACK}選擇過濾條件
 STR_BUTTON_SORT_BY                                              :{BLACK}排序
@@ -545,9 +545,9 @@ STR_ABOUT_MENU_SCREENSHOT                                       :擷取畫面
 STR_ABOUT_MENU_SHOW_FRAMERATE                                   :顯示幀率
 STR_ABOUT_MENU_ABOUT_OPENTTD                                    :關於「OpenTTD」
 STR_ABOUT_MENU_SPRITE_ALIGNER                                   :子畫面定位工具
-STR_ABOUT_MENU_TOGGLE_BOUNDING_BOXES                            :切換邊界框
+STR_ABOUT_MENU_TOGGLE_BOUNDING_BOXES                            :切換邊框
 STR_ABOUT_MENU_TOGGLE_DIRTY_BLOCKS                              :切換骯髒區塊的配色
-STR_ABOUT_MENU_TOGGLE_WIDGET_OUTLINES                           :切換小工具邊界框
+STR_ABOUT_MENU_TOGGLE_WIDGET_OUTLINES                           :切換小工具邊框
 
 ###length 31
 STR_DAY_NUMBER_1ST                                              :1
@@ -934,7 +934,7 @@ STR_NEWS_INDUSTRY_PRODUCTION_DECREASE_FARM                      :{BIG_FONT}{BLAC
 STR_NEWS_INDUSTRY_PRODUCTION_DECREASE_SMOOTH                    :{BIG_FONT}{BLACK}{1:INDUSTRY}的{0:STRING}產量減少 {2:COMMA}%！
 
 ###length VEHICLE_TYPES
-STR_NEWS_TRAIN_IS_WAITING                                       :{WHITE}{VEHICLE}在車廠等待中
+STR_NEWS_TRAIN_IS_WAITING                                       :{WHITE}{VEHICLE}正在車廠待命
 STR_NEWS_ROAD_VEHICLE_IS_WAITING                                :{WHITE}{VEHICLE}正在車廠待命
 STR_NEWS_SHIP_IS_WAITING                                        :{WHITE}{VEHICLE}正在船塢待命
 STR_NEWS_AIRCRAFT_IS_WAITING                                    :{WHITE}{VEHICLE}正在機棚待命
@@ -1182,8 +1182,8 @@ STR_CURRENCY_SET_CUSTOM_CURRENCY_SUFFIX_TOOLTIP                 :{BLACK}為你�
 STR_CURRENCY_SWITCH_TO_EURO                                     :{LTBLUE}改用歐元：{ORANGE}{NUM}
 STR_CURRENCY_SWITCH_TO_EURO_NEVER                               :{LTBLUE}改用歐元：{ORANGE}永不改用
 STR_CURRENCY_SET_CUSTOM_CURRENCY_TO_EURO_TOOLTIP                :{BLACK}設定改用歐元的年代
-STR_CURRENCY_DECREASE_CUSTOM_CURRENCY_TO_EURO_TOOLTIP           :{BLACK}提早改用歐元 (Euro)
-STR_CURRENCY_INCREASE_CUSTOM_CURRENCY_TO_EURO_TOOLTIP           :{BLACK}延後改用歐元 (Euro)
+STR_CURRENCY_DECREASE_CUSTOM_CURRENCY_TO_EURO_TOOLTIP           :{BLACK}提早改用歐元（ € ）
+STR_CURRENCY_INCREASE_CUSTOM_CURRENCY_TO_EURO_TOOLTIP           :{BLACK}延後改用歐元（ € ）
 
 STR_CURRENCY_PREVIEW                                            :{LTBLUE}預覽：{ORANGE}{CURRENCY_LONG}
 STR_CURRENCY_CUSTOM_CURRENCY_PREVIEW_TOOLTIP                    :{BLACK}將10000 Pound (£)換算成你的幣值
@@ -1351,10 +1351,10 @@ STR_CONFIG_SETTING_VEHICLE_BREAKDOWNS_HELPTEXT                  :控制維修不
 STR_CONFIG_SETTING_SUBSIDY_MULTIPLIER                           :補助倍率：{STRING}
 STR_CONFIG_SETTING_SUBSIDY_MULTIPLIER_HELPTEXT                  :設定獲補助服務的總利潤金額相對原有利潤的倍率
 
-STR_CONFIG_SETTING_SUBSIDY_DURATION                             :補助持續時間：{STRING}
+STR_CONFIG_SETTING_SUBSIDY_DURATION                             :補助期限：{STRING}
 ###length 2
-STR_CONFIG_SETTING_SUBSIDY_DURATION_HELPTEXT                    :設定發放財政補助的年數。
-STR_CONFIG_SETTING_SUBSIDY_DURATION_HELPTEXT_PERIODS            :設定發放財政補助的期數。
+STR_CONFIG_SETTING_SUBSIDY_DURATION_HELPTEXT                    :設定發放財政補助的年期
+STR_CONFIG_SETTING_SUBSIDY_DURATION_HELPTEXT_PERIODS            :設定發放財政補助的週期
 
 STR_CONFIG_SETTING_SUBSIDY_DURATION_VALUE                       :{UNITS_YEARS_OR_PERIODS}
 ###setting-zero-is-special
@@ -1746,8 +1746,8 @@ STR_CONFIG_SETTING_LIVERIES_NONE                                :不顯示
 STR_CONFIG_SETTING_LIVERIES_OWN                                 :自家公司
 STR_CONFIG_SETTING_LIVERIES_ALL                                 :所有公司
 
-STR_CONFIG_SETTING_PREFER_TEAMCHAT                              :使用 <Enter> 與隊伍聊天：{STRING}
-STR_CONFIG_SETTING_PREFER_TEAMCHAT_HELPTEXT                     :選擇是否以 <ENTER> 鍵取代 <Ctrl+ENTER> 鍵作切換公眾交談窗與公司內部交談窗之用。
+STR_CONFIG_SETTING_PREFER_TEAMCHAT                              :若情況許可則無需按修飾鍵直接開啟隊伍聊天：{STRING}
+STR_CONFIG_SETTING_PREFER_TEAMCHAT_HELPTEXT                     :設定按「聊天」鍵時優先開啟公司內部聊天，而非公開聊天（僅在非觀眾模式，且該公司有多名玩家操控時生效）
 
 STR_CONFIG_SETTING_SCROLLWHEEL_MULTIPLIER                       :滾輪地圖捲動速度：{STRING}
 STR_CONFIG_SETTING_SCROLLWHEEL_MULTIPLIER_HELPTEXT              :控制系統偵測滑鼠滾輪捲動的靈敏度。
@@ -2513,7 +2513,7 @@ STR_NETWORK_START_SERVER_VISIBILITY_LABEL                       :{BLACK}可見�
 STR_NETWORK_START_SERVER_VISIBILITY_TOOLTIP                     :{BLACK}其他玩家是否能在公開列表中看到你的伺服器
 STR_NETWORK_START_SERVER_CLIENTS_SELECT                         :{BLACK}{NUM} 玩家
 STR_NETWORK_START_SERVER_NUMBER_OF_CLIENTS                      :{BLACK}用戶端上限：
-STR_NETWORK_START_SERVER_NUMBER_OF_CLIENTS_TOOLTIP              :{BLACK}選擇連線人數上限，但不是每個名額都要有人連線
+STR_NETWORK_START_SERVER_NUMBER_OF_CLIENTS_TOOLTIP              :{BLACK}選擇可參加玩家人數上限，即使名額未滿亦能開始遊戲
 STR_NETWORK_START_SERVER_COMPANIES_SELECT                       :{BLACK}{NUM} 公司
 STR_NETWORK_START_SERVER_NUMBER_OF_COMPANIES                    :{BLACK}公司上限：
 STR_NETWORK_START_SERVER_NUMBER_OF_COMPANIES_TOOLTIP            :{BLACK}限制伺服器可以建立的公司數量
@@ -2521,21 +2521,21 @@ STR_NETWORK_START_SERVER_NUMBER_OF_COMPANIES_TOOLTIP            :{BLACK}限制�
 STR_NETWORK_START_SERVER_NEW_GAME_NAME_OSKTITLE                 :{BLACK}為連線遊戲輸入一個名稱
 
 # Network connecting window
-STR_NETWORK_CONNECTING_CAPTION                                  :{WHITE}連線中...
+STR_NETWORK_CONNECTING_CAPTION                                  :{WHITE}連線中……
 
 STR_NETWORK_CONNECTING_WAITING                                  :{BLACK}在您之前有 {NUM} 個用戶端
-STR_NETWORK_CONNECTING_DOWNLOADING_1                            :{BLACK}{BYTES} 目前已下載
-STR_NETWORK_CONNECTING_DOWNLOADING_2                            :{BLACK}{BYTES} / {BYTES} 已下載
+STR_NETWORK_CONNECTING_DOWNLOADING_1                            :{BLACK}目前已下載 {BYTES}
+STR_NETWORK_CONNECTING_DOWNLOADING_2                            :{BLACK}目前已下載 {BYTES} / {BYTES}
 
 ###length 6
-STR_NETWORK_CONNECTING_1                                        :{BLACK}(1/6) 連線中...
-STR_NETWORK_CONNECTING_2                                        :{BLACK}(2/6) 認證中...
-STR_NETWORK_CONNECTING_3                                        :{BLACK}(3/6) 等待中...
-STR_NETWORK_CONNECTING_4                                        :{BLACK}(4/6) 下載地圖中...
-STR_NETWORK_CONNECTING_5                                        :{BLACK}(5/6) 資料處理中...
-STR_NETWORK_CONNECTING_6                                        :{BLACK}(6/6) 註冊中...
+STR_NETWORK_CONNECTING_1                                        :{BLACK}（1/6）連線中……
+STR_NETWORK_CONNECTING_2                                        :{BLACK}（2/6）認證中……
+STR_NETWORK_CONNECTING_3                                        :{BLACK}（3/6）等待中……
+STR_NETWORK_CONNECTING_4                                        :{BLACK}（4/6）下載地圖中……
+STR_NETWORK_CONNECTING_5                                        :{BLACK}（5/6）資料處理中……
+STR_NETWORK_CONNECTING_6                                        :{BLACK}（6/6）註冊中……
 
-STR_NETWORK_CONNECTION_DISCONNECT                               :{BLACK}斷線
+STR_NETWORK_CONNECTION_DISCONNECT                               :{BLACK}下線
 
 STR_NETWORK_NEED_GAME_PASSWORD_CAPTION                          :{WHITE}伺服器受保護，輸入密碼
 
@@ -2551,7 +2551,7 @@ STR_NETWORK_CLIENT_LIST_SERVER_NAME_TOOLTIP                     :{BLACK}你正�
 STR_NETWORK_CLIENT_LIST_SERVER_NAME_EDIT_TOOLTIP                :{BLACK}編輯伺服器名稱
 STR_NETWORK_CLIENT_LIST_SERVER_NAME_QUERY_CAPTION               :伺服器名稱
 STR_NETWORK_CLIENT_LIST_SERVER_VISIBILITY                       :{BLACK}可見性
-STR_NETWORK_CLIENT_LIST_SERVER_VISIBILITY_TOOLTIP               :其他玩家是否能在公開列表中看到你的伺服器
+STR_NETWORK_CLIENT_LIST_SERVER_VISIBILITY_TOOLTIP               :{BLACK}其他玩家是否能在公開列表中看到你的伺服器
 STR_NETWORK_CLIENT_LIST_SERVER_INVITE_CODE                      :{BLACK}邀請碼
 STR_NETWORK_CLIENT_LIST_SERVER_INVITE_CODE_TOOLTIP              :{BLACK}其他玩家可使用以進入伺服器的邀請碼
 STR_NETWORK_CLIENT_LIST_SERVER_CONNECTION_TYPE                  :{BLACK}連線類型
@@ -2616,15 +2616,15 @@ STR_COMPANY_VIEW_JOIN_TOOLTIP                                   :{BLACK}加入�
 
 # Network chat
 STR_NETWORK_CHAT_SEND                                           :{BLACK}傳送
-STR_NETWORK_CHAT_COMPANY_CAPTION                                :[團隊]：
-STR_NETWORK_CHAT_CLIENT_CAPTION                                 :[私人] {STRING}：
-STR_NETWORK_CHAT_ALL_CAPTION                                    :[全員] ：
+STR_NETWORK_CHAT_COMPANY_CAPTION                                :[隊伍]：
+STR_NETWORK_CHAT_CLIENT_CAPTION                                 :[密語] {STRING}：
+STR_NETWORK_CHAT_ALL_CAPTION                                    :[全體]：
 
-STR_NETWORK_CHAT_COMPANY                                        :[團隊] {STRING}：{WHITE}{STRING}
-STR_NETWORK_CHAT_TO_COMPANY                                     :[團隊] 給 {STRING}：{WHITE}{STRING}
-STR_NETWORK_CHAT_CLIENT                                         :[私人] {STRING}：{WHITE}{STRING}
-STR_NETWORK_CHAT_TO_CLIENT                                      :[私人] 給 {STRING}：{WHITE}{STRING}
-STR_NETWORK_CHAT_ALL                                            :[全員] {STRING}：{WHITE}{STRING}
+STR_NETWORK_CHAT_COMPANY                                        :[隊伍] {STRING}：{WHITE}{STRING}
+STR_NETWORK_CHAT_TO_COMPANY                                     :[隊伍] 給 {STRING}：{WHITE}{STRING}
+STR_NETWORK_CHAT_CLIENT                                         :[密語] {STRING}：{WHITE}{STRING}
+STR_NETWORK_CHAT_TO_CLIENT                                      :[密語] 給 {STRING}：{WHITE}{STRING}
+STR_NETWORK_CHAT_ALL                                            :[全體] {STRING}：{WHITE}{STRING}
 STR_NETWORK_CHAT_EXTERNAL                                       :[{STRING}] {STRING}：{WHITE}{STRING}
 STR_NETWORK_CHAT_OSKTITLE                                       :{BLACK}輸入要聊天的文字
 
@@ -5159,7 +5159,7 @@ STR_ERROR_TERRAFORM_LIMIT_REACHED                               :已達地形的
 STR_ERROR_CLEARING_LIMIT_REACHED                                :已達區塊清除的上限
 STR_ERROR_TREE_PLANT_LIMIT_REACHED                              :已達植樹量的上限
 STR_ERROR_NAME_MUST_BE_UNIQUE                                   :名稱必須是唯一的
-STR_ERROR_GENERIC_OBJECT_IN_THE_WAY                             :被 {STRING} 擋住
+STR_ERROR_GENERIC_OBJECT_IN_THE_WAY                             :被{STRING}擋住
 STR_ERROR_NOT_ALLOWED_WHILE_PAUSED                              :暫停時不能進行此操作
 
 # Local authority errors
@@ -5327,9 +5327,9 @@ STR_ERROR_UNBUNCHING_NO_CONDITIONAL                             :不能對有自
 STR_ERROR_UNBUNCHING_NO_UNBUNCHING_CONDITIONAL                  :不能對有條件指令的車輛使用自動調節班次
 
 # Autoreplace related errors
-STR_ERROR_TRAIN_TOO_LONG_AFTER_REPLACEMENT                      :{VEHICLE} 在替換後將會過長
+STR_ERROR_TRAIN_TOO_LONG_AFTER_REPLACEMENT                      :{VEHICLE}在替換後將會過長
 STR_ERROR_AUTOREPLACE_NOTHING_TO_DO                             :目前沒有套用自動替換或翻新的規則
-STR_ERROR_AUTOREPLACE_MONEY_LIMIT                               :(金錢限制)
+STR_ERROR_AUTOREPLACE_MONEY_LIMIT                               :（現金不足）
 STR_ERROR_AUTOREPLACE_INCOMPATIBLE_CARGO                        :新的車輛無法運輸 {STRING}
 STR_ERROR_AUTOREPLACE_INCOMPATIBLE_REFIT                        :新車輛無法在調度指令 {NUM} 時進行改裝
 
