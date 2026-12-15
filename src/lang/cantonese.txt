@@ -1083,8 +1083,8 @@ STR_GAME_OPTIONS_LANGUAGE_PERCENTAGE                            :{STRING}（已�
 STR_GAME_OPTIONS_FULLSCREEN                                     :全螢幕
 STR_GAME_OPTIONS_FULLSCREEN_TOOLTIP                             :生效後，即可在全螢幕下遊玩 OpenTTD
 
-STR_GAME_OPTIONS_RESOLUTION                                     :螢幕解析度
-STR_GAME_OPTIONS_RESOLUTION_TOOLTIP                             :揀選螢幕解析度
+STR_GAME_OPTIONS_RESOLUTION                                     :螢幕解像度
+STR_GAME_OPTIONS_RESOLUTION_TOOLTIP                             :揀選螢幕解像度
 STR_GAME_OPTIONS_RESOLUTION_OTHER                               :其他
 STR_GAME_OPTIONS_RESOLUTION_ITEM                                :{NUM}x{NUM}
 
@@ -1190,7 +1190,7 @@ STR_CURRENCY_CUSTOM_CURRENCY_PREVIEW_TOOLTIP                    :{BLACK}將 1000
 STR_CURRENCY_CHANGE_PARAMETER                                   :{BLACK}修改自訂幣值參數
 
 STR_NONE                                                        :冇
-STR_FUNDING_ONLY                                                :淨投入資金
+STR_FUNDING_ONLY                                                :淨係投資嘅錢
 STR_MINIMAL                                                     :最小
 STR_NUM_VERY_LOW                                                :非常少
 STR_NUM_LOW                                                     :低
@@ -1439,7 +1439,7 @@ STR_CONFIG_SETTING_MAX_BRIDGE_HEIGHT                            :橋嘅高度上
 STR_CONFIG_SETTING_MAX_BRIDGE_HEIGHT_HELPTEXT                   :橋同地面之間嘅最大高度。
 
 STR_CONFIG_SETTING_MAX_TUNNEL_LENGTH                            :隧道長度上限：{STRING}
-STR_CONFIG_SETTING_MAX_TUNNEL_LENGTH_HELPTEXT                   :設定建造隧道長度嘅上限。
+STR_CONFIG_SETTING_MAX_TUNNEL_LENGTH_HELPTEXT                   :設定起隧道嘅最長長度
 
 STR_CONFIG_SETTING_RAW_INDUSTRY_CONSTRUCTION_METHOD             :修改基礎工業嘅建造方式：{STRING}
 STR_CONFIG_SETTING_RAW_INDUSTRY_CONSTRUCTION_METHOD_HELPTEXT    :設定基礎工業嘅建造方式。「唔畀起」指玩家不能手動建造基礎工業；「需勘探」指玩家可以付款讓系統在地圖上隨意尋找建造地點，但系統可能因「勘探失敗」而沒有建造基礎工業；「與其他工業相同」指玩家可以跟建造其他工業一樣地建造基礎工業。
