@@ -1774,11 +1774,11 @@ STR_CONFIG_SETTING_USE_RELAY_SERVICE_NEVER                      :永不
 STR_CONFIG_SETTING_USE_RELAY_SERVICE_ASK                        :詢問
 STR_CONFIG_SETTING_USE_RELAY_SERVICE_ALLOW                      :准許
 
-STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU                          :右鍵模擬：{STRING}
-STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_HELPTEXT                 :揀選模擬右撳鼠鍵嘅方法
+STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU                          :右掣模擬：{STRING}
+STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_HELPTEXT                 :揀選模擬撳滑鼠右掣嘅方法
 ###length 3
-STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_COMMAND                  :Command 掣
-STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_CONTROL                  :Control 掣
+STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_COMMAND                  :撳實「Command」掣點擊
+STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_CONTROL                  :撳實「Ctrl」掣點擊
 STR_CONFIG_SETTING_RIGHT_MOUSE_BTN_EMU_OFF                      :冇
 
 STR_CONFIG_SETTING_RIGHT_MOUSE_WND_CLOSE                        :右鍵關閉視窗：{STRING}
@@ -1828,7 +1828,7 @@ STR_CONFIG_SETTING_QUICKGOTO_HELPTEXT                           :設定是否在
 STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE                       :例牌嘅鐵路、馬路同電車路軌類型（開始新遊戲或載入遊戲後）：{STRING}
 STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE_HELPTEXT              :開始或載入遊戲後揀選鐵路、馬路同電車路軌嘅類型。「最先用得」揀選推出最耐而用得嘅類型，「最新用得」揀選最近推出而用得嘅類型，「最常用」則揀選而家用得最多嘅類型
 ###length 3
-STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE_FIRST                 :最先用得
+STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE_FIRST                 :最初用得
 STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE_LAST                  :最新用得
 STR_CONFIG_SETTING_DEFAULT_RAIL_ROAD_TYPE_MOST_USED             :最常用
 
