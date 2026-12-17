@@ -272,8 +272,8 @@ STR_TRUNCATION_ELLIPSIS                                         :……
 
 # Common window strings
 STR_LIST_FILTER_TITLE                                           :{BLACK}篩選：
-STR_LIST_FILTER_OSKTITLE                                        :{BLACK}輸入一個或多個關鍵字詞嚟篩選此列表
-STR_LIST_FILTER_TOOLTIP                                         :{BLACK}輸入一個或多個關鍵字詞嚟篩選你想查閱或修改嘅選項
+STR_LIST_FILTER_OSKTITLE                                        :{BLACK}輸入篩選字串
+STR_LIST_FILTER_TOOLTIP                                         :{BLACK}輸入一個或多個字串嚟篩選名單去搵你要嘅嘢
 
 STR_TOOLTIP_GROUP_ORDER                                         :{BLACK}揀選組別次序
 STR_TOOLTIP_SORT_ORDER                                          :{BLACK}揀選排列方式（順序／倒序）
@@ -283,11 +283,11 @@ STR_BUTTON_SORT_BY                                              :{BLACK}排列
 STR_BUTTON_CATCHMENT                                            :{BLACK}覆蓋範圍
 STR_TOOLTIP_CATCHMENT                                           :{BLACK}顯示覆蓋範圍
 
-STR_TOOLTIP_CLOSE_WINDOW                                        :{BLACK}關閉視窗
-STR_TOOLTIP_WINDOW_TITLE_DRAG_THIS                              :{BLACK}視窗標題 - 點此拖拉可移動視窗
-STR_TOOLTIP_SHADE                                               :{BLACK}最小化視窗 - 只顯示標題列
-STR_TOOLTIP_DEBUG                                               :{BLACK}顯示 NewGRF 除錯資訊
-STR_TOOLTIP_DEFSIZE                                             :{BLACK}將視窗改回例牌大細。撳實「Ctrl」掣點擊此按鈕可將視窗現時大細設為例牌。撳實「Ctrl」掣雙擊則可重設例牌大細
+STR_TOOLTIP_CLOSE_WINDOW                                        :{BLACK}閂個視窗
+STR_TOOLTIP_WINDOW_TITLE_DRAG_THIS                              :{BLACK}視窗標題 - 撳呢度拖拉嚟搬遷視窗
+STR_TOOLTIP_SHADE                                               :{BLACK}最小化視窗 - 淨睇到標題列
+STR_TOOLTIP_DEBUG                                               :{BLACK}睇下 NewGRF 除錯資料
+STR_TOOLTIP_DEFSIZE                                             :{BLACK}將視窗改返例牌大細。撳實「Ctrl」掣去撳呢個掣就會將而家視窗嘅大細設為例牌。撳實「Ctrl」掣去撳兩下就會重設例牌大細
 STR_TOOLTIP_STICKY                                              :{BLACK}標記此視窗使其唔受「關閉全部視窗」掣影響。撳實「Ctrl」鍵點擊此掣嚟將選項定為常態
 STR_TOOLTIP_RESIZE                                              :{BLACK}點擊並拖拉可縮放視窗大細
 STR_TOOLTIP_TOGGLE_LARGE_SMALL_WINDOW                           :{BLACK}切換視窗大細
