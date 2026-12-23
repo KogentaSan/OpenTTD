@@ -730,9 +730,9 @@ STR_PERFORMANCE_DETAIL_TOTAL_TOOLTIP                            :{BLACK}冚唪�
 # Music window
 STR_MUSIC_JAZZ_JUKEBOX_CAPTION                                  :{WHITE}音樂點唱機
 STR_MUSIC_PLAYLIST_ALL                                          :{BLACK}冚唪唥
-STR_MUSIC_PLAYLIST_OLD_STYLE                                    :{BLACK}古典
-STR_MUSIC_PLAYLIST_NEW_STYLE                                    :{BLACK}潮流
-STR_MUSIC_PLAYLIST_EZY_STREET                                   :{BLACK}路邊音樂
+STR_MUSIC_PLAYLIST_OLD_STYLE                                    :{BLACK}懷舊風
+STR_MUSIC_PLAYLIST_NEW_STYLE                                    :{BLACK}潮流風
+STR_MUSIC_PLAYLIST_EZY_STREET                                   :{BLACK}輕鬆風
 STR_MUSIC_PLAYLIST_CUSTOM_1                                     :{BLACK}自訂一
 STR_MUSIC_PLAYLIST_CUSTOM_2                                     :{BLACK}自訂二
 STR_MUSIC_MUSIC_VOLUME                                          :{BLACK}音樂聲量
@@ -752,9 +752,9 @@ STR_MUSIC_TOOLTIP_STOP_PLAYING_MUSIC                            :{BLACK}唔播�
 STR_MUSIC_TOOLTIP_START_PLAYING_MUSIC                           :{BLACK}播音樂
 STR_MUSIC_TOOLTIP_DRAG_SLIDERS_TO_SET_MUSIC                     :{BLACK}拖拉滑動去設定音樂同聲效嘅聲量
 STR_MUSIC_TOOLTIP_SELECT_ALL_TRACKS_PROGRAM                     :{BLACK}揀選「冚唪唥」曲單
-STR_MUSIC_TOOLTIP_SELECT_OLD_STYLE_MUSIC                        :{BLACK}揀選「古典」曲單
-STR_MUSIC_TOOLTIP_SELECT_NEW_STYLE_MUSIC                        :{BLACK}揀選「潮流」曲單
-STR_MUSIC_TOOLTIP_SELECT_EZY_STREET_STYLE                       :{BLACK}揀選「街頭表演」曲單
+STR_MUSIC_TOOLTIP_SELECT_OLD_STYLE_MUSIC                        :{BLACK}揀選「懷舊風」曲單
+STR_MUSIC_TOOLTIP_SELECT_NEW_STYLE_MUSIC                        :{BLACK}揀選「潮流風」曲單
+STR_MUSIC_TOOLTIP_SELECT_EZY_STREET_STYLE                       :{BLACK}揀選「輕鬆風」曲單
 STR_MUSIC_TOOLTIP_SELECT_CUSTOM_1_USER_DEFINED                  :{BLACK}揀選「自訂一」曲單
 STR_MUSIC_TOOLTIP_SELECT_CUSTOM_2_USER_DEFINED                  :{BLACK}揀選「自訂二」曲單
 STR_MUSIC_TOOLTIP_TOGGLE_PROGRAM_SHUFFLE                        :{BLACK}轉換順序或求其播歌
