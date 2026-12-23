@@ -288,7 +288,7 @@ STR_TOOLTIP_WINDOW_TITLE_DRAG_THIS                              :{BLACK}視窗�
 STR_TOOLTIP_SHADE                                               :{BLACK}最小化視窗 - 淨睇到標題列
 STR_TOOLTIP_DEBUG                                               :{BLACK}睇下 NewGRF 除錯資料
 STR_TOOLTIP_DEFSIZE                                             :{BLACK}將視窗改返例牌大細。撳實「Ctrl」掣去撳呢個掣就會將而家視窗嘅大細設為例牌。撳實「Ctrl」掣去撳兩下就會重設例牌大細
-STR_TOOLTIP_STICKY                                              :{BLACK}標記此視窗使其唔受「關閉全部視窗」掣影響。撳實「Ctrl」鍵點擊此掣嚟將選項定為常態
+STR_TOOLTIP_STICKY                                              :{BLACK}標記此視窗使其唔受「關閉冚唪唥視窗」掣影響。撳實「Ctrl」鍵點擊此掣嚟將選項定為常態
 STR_TOOLTIP_RESIZE                                              :{BLACK}點擊並拖拉可縮放視窗大細
 STR_TOOLTIP_TOGGLE_LARGE_SMALL_WINDOW                           :{BLACK}切換視窗大細
 STR_TOOLTIP_VSCROLL_BAR_SCROLLS_LIST                            :{BLACK}捲軸 - 上下捲動名單
@@ -411,7 +411,7 @@ STR_TOOLBAR_TOOLTIP_BUILD_SHIP_DOCKS                            :{BLACK}興建�
 STR_TOOLBAR_TOOLTIP_BUILD_AIRPORTS                              :{BLACK}興建機場
 STR_TOOLBAR_TOOLTIP_LANDSCAPING                                 :{BLACK}開啟地形選單、植樹選單或放置標誌
 STR_TOOLBAR_TOOLTIP_SHOW_SOUND_MUSIC_WINDOW                     :{BLACK}開啟聲效同音樂設定畫面
-STR_TOOLBAR_TOOLTIP_SHOW_LAST_MESSAGE_NEWS                      :{BLACK}睇翻上次消息、新聞報告、消息記錄或刪除全部訊息
+STR_TOOLBAR_TOOLTIP_SHOW_LAST_MESSAGE_NEWS                      :{BLACK}睇翻上次消息、新聞報告、消息記錄或刪除冚唪唥訊息
 STR_TOOLBAR_TOOLTIP_LAND_BLOCK_INFORMATION                      :{BLACK}開啟土地資訊、截圖、關於 OpenTTD 同開發者工具
 STR_TOOLBAR_TOOLTIP_SWITCH_TOOLBAR                              :{BLACK}切換工具列
 
@@ -533,7 +533,7 @@ STR_TOOLBAR_SOUND_MUSIC                                         :聲效同音樂
 # Message menu
 STR_NEWS_MENU_LAST_MESSAGE_NEWS_REPORT                          :上次訊息／新聞報告
 STR_NEWS_MENU_MESSAGE_HISTORY_MENU                              :訊息記錄
-STR_NEWS_MENU_DELETE_ALL_MESSAGES                               :刪除全部訊息
+STR_NEWS_MENU_DELETE_ALL_MESSAGES                               :刪除冚唪唥訊息
 
 # About menu
 STR_ABOUT_MENU_LAND_BLOCK_INFO                                  :土地資訊
@@ -638,10 +638,10 @@ STR_GRAPH_CARGO_PAYMENT_RATES_CAPTION                           :{WHITE}貨物�
 STR_GRAPH_CARGO_PAYMENT_RATES_DAYS                              :{TINY_FONT}{BLACK}運輸所用日數
 STR_GRAPH_CARGO_PAYMENT_RATES_SECONDS                           :{TINY_FONT}{BLACK}運輸所用秒數
 STR_GRAPH_CARGO_PAYMENT_RATES_TITLE                             :{TINY_FONT}{BLACK}將 10 單位（或 10,000 公升）貨物運送 20 格嘅費用
-STR_GRAPH_CARGO_ENABLE_ALL                                      :{TINY_FONT}{BLACK}全部
+STR_GRAPH_CARGO_ENABLE_ALL                                      :{TINY_FONT}{BLACK}冚唪唥
 STR_GRAPH_CARGO_DISABLE_ALL                                     :{TINY_FONT}{BLACK}冇
-STR_GRAPH_CARGO_TOOLTIP_ENABLE_ALL                              :{BLACK}喺圖表嗰度睇到全部貨物
-STR_GRAPH_CARGO_TOOLTIP_DISABLE_ALL                             :{BLACK}喺圖表嗰度收埋全部貨物
+STR_GRAPH_CARGO_TOOLTIP_ENABLE_ALL                              :{BLACK}喺圖表嗰度睇到冚唪唥貨物
+STR_GRAPH_CARGO_TOOLTIP_DISABLE_ALL                             :{BLACK}喺圖表嗰度收埋冚唪唥貨物
 STR_GRAPH_CARGO_PAYMENT_TOGGLE_CARGO                            :{BLACK}切換顯示貨物
 STR_GRAPH_CARGO_PAYMENT_CARGO                                   :{TINY_FONT}{BLACK}{STRING}
 
@@ -725,47 +725,47 @@ STR_PERFORMANCE_DETAIL_DELIVERED_TOOLTIP                        :{BLACK}前四�
 STR_PERFORMANCE_DETAIL_CARGO_TOOLTIP                            :{BLACK}上一季運送嘅貨物種類
 STR_PERFORMANCE_DETAIL_MONEY_TOOLTIP                            :{BLACK}這間公司嘅銀行存款
 STR_PERFORMANCE_DETAIL_LOAN_TOOLTIP                             :{BLACK}公司嘅貸款金額
-STR_PERFORMANCE_DETAIL_TOTAL_TOOLTIP                            :{BLACK}全部嘅總得分
+STR_PERFORMANCE_DETAIL_TOTAL_TOOLTIP                            :{BLACK}冚唪唥嘅總得分
 
 # Music window
 STR_MUSIC_JAZZ_JUKEBOX_CAPTION                                  :{WHITE}音樂點唱機
-STR_MUSIC_PLAYLIST_ALL                                          :{TINY_FONT}{BLACK}全部
-STR_MUSIC_PLAYLIST_OLD_STYLE                                    :{TINY_FONT}{BLACK}古典
-STR_MUSIC_PLAYLIST_NEW_STYLE                                    :{TINY_FONT}{BLACK}潮流
-STR_MUSIC_PLAYLIST_EZY_STREET                                   :{TINY_FONT}{BLACK}路邊音樂
-STR_MUSIC_PLAYLIST_CUSTOM_1                                     :{TINY_FONT}{BLACK}自訂一
-STR_MUSIC_PLAYLIST_CUSTOM_2                                     :{TINY_FONT}{BLACK}自訂二
-STR_MUSIC_MUSIC_VOLUME                                          :{TINY_FONT}{BLACK}音樂聲量
-STR_MUSIC_EFFECTS_VOLUME                                        :{TINY_FONT}{BLACK}聲效聲量
-STR_MUSIC_TRACK_NONE                                            :{TINY_FONT}{DKGREEN}--
-STR_MUSIC_TRACK_DIGIT                                           :{TINY_FONT}{DKGREEN}{ZEROFILL_NUM}
-STR_MUSIC_TITLE_NONE                                            :{TINY_FONT}{DKGREEN}------
-STR_MUSIC_TITLE_NOMUSIC                                         :{TINY_FONT}{DKGREEN}冇音樂
-STR_MUSIC_TITLE_NAME                                            :{TINY_FONT}{DKGREEN}「{STRING}」
-STR_MUSIC_TRACK                                                 :{TINY_FONT}{BLACK}聲軌
-STR_MUSIC_XTITLE                                                :{TINY_FONT}{BLACK}歌名
-STR_MUSIC_SHUFFLE                                               :{TINY_FONT}{BLACK}求其
-STR_MUSIC_PROGRAM                                               :{TINY_FONT}{BLACK}播放曲目
+STR_MUSIC_PLAYLIST_ALL                                          :{BLACK}冚唪唥
+STR_MUSIC_PLAYLIST_OLD_STYLE                                    :{BLACK}古典
+STR_MUSIC_PLAYLIST_NEW_STYLE                                    :{BLACK}潮流
+STR_MUSIC_PLAYLIST_EZY_STREET                                   :{BLACK}路邊音樂
+STR_MUSIC_PLAYLIST_CUSTOM_1                                     :{BLACK}自訂一
+STR_MUSIC_PLAYLIST_CUSTOM_2                                     :{BLACK}自訂二
+STR_MUSIC_MUSIC_VOLUME                                          :{BLACK}音樂聲量
+STR_MUSIC_EFFECTS_VOLUME                                        :{BLACK}聲效聲量
+STR_MUSIC_TRACK_NONE                                            :{DKGREEN}--
+STR_MUSIC_TRACK_DIGIT                                           :{DKGREEN}{ZEROFILL_NUM}
+STR_MUSIC_TITLE_NONE                                            :{DKGREEN}------
+STR_MUSIC_TITLE_NOMUSIC                                         :{DKGREEN}冇音樂
+STR_MUSIC_TITLE_NAME                                            :{DKGREEN}「{STRING}」
+STR_MUSIC_TRACK                                                 :{BLACK}聲軌
+STR_MUSIC_XTITLE                                                :{BLACK}歌名
+STR_MUSIC_SHUFFLE                                               :{BLACK}求其播
+STR_MUSIC_PROGRAM                                               :{BLACK}播放曲單
 STR_MUSIC_TOOLTIP_SKIP_TO_PREVIOUS_TRACK                        :{BLACK}返去上首音樂
 STR_MUSIC_TOOLTIP_SKIP_TO_NEXT_TRACK_IN_SELECTION               :{BLACK}飛去下首音樂
 STR_MUSIC_TOOLTIP_STOP_PLAYING_MUSIC                            :{BLACK}唔播音樂
-STR_MUSIC_TOOLTIP_START_PLAYING_MUSIC                           :{BLACK}播放音樂
+STR_MUSIC_TOOLTIP_START_PLAYING_MUSIC                           :{BLACK}播音樂
 STR_MUSIC_TOOLTIP_DRAG_SLIDERS_TO_SET_MUSIC                     :{BLACK}拖拉滑動去設定音樂同聲效嘅聲量
-STR_MUSIC_TOOLTIP_SELECT_ALL_TRACKS_PROGRAM                     :{BLACK}揀選「冚唪唥」曲目
-STR_MUSIC_TOOLTIP_SELECT_OLD_STYLE_MUSIC                        :{BLACK}揀選「古典」曲目
-STR_MUSIC_TOOLTIP_SELECT_NEW_STYLE_MUSIC                        :{BLACK}揀選「潮流」曲目
-STR_MUSIC_TOOLTIP_SELECT_EZY_STREET_STYLE                       :{BLACK}揀選「街頭表演」曲目
-STR_MUSIC_TOOLTIP_SELECT_CUSTOM_1_USER_DEFINED                  :{BLACK}揀選「自訂一」曲目
-STR_MUSIC_TOOLTIP_SELECT_CUSTOM_2_USER_DEFINED                  :{BLACK}揀選「自訂二」曲目
-STR_MUSIC_TOOLTIP_TOGGLE_PROGRAM_SHUFFLE                        :{BLACK}轉換順序或求其播放歌曲
+STR_MUSIC_TOOLTIP_SELECT_ALL_TRACKS_PROGRAM                     :{BLACK}揀選「冚唪唥」曲單
+STR_MUSIC_TOOLTIP_SELECT_OLD_STYLE_MUSIC                        :{BLACK}揀選「古典」曲單
+STR_MUSIC_TOOLTIP_SELECT_NEW_STYLE_MUSIC                        :{BLACK}揀選「潮流」曲單
+STR_MUSIC_TOOLTIP_SELECT_EZY_STREET_STYLE                       :{BLACK}揀選「街頭表演」曲單
+STR_MUSIC_TOOLTIP_SELECT_CUSTOM_1_USER_DEFINED                  :{BLACK}揀選「自訂一」曲單
+STR_MUSIC_TOOLTIP_SELECT_CUSTOM_2_USER_DEFINED                  :{BLACK}揀選「自訂二」曲單
+STR_MUSIC_TOOLTIP_TOGGLE_PROGRAM_SHUFFLE                        :{BLACK}轉換順序或求其播歌
 STR_MUSIC_TOOLTIP_SHOW_MUSIC_TRACK_SELECTION                    :{BLACK}開啟曲目揀選畫面
 
 # Playlist window
 STR_PLAYLIST_MUSIC_SELECTION_SETNAME                            :{WHITE}歌曲名單 -「{STRING}」
-STR_PLAYLIST_TRACK_NAME                                         :{TINY_FONT}{LTBLUE}{ZEROFILL_NUM}「{STRING}」
-STR_PLAYLIST_TRACK_INDEX                                        :{TINY_FONT}{BLACK}聲軌索引
-STR_PLAYLIST_PROGRAM                                            :{TINY_FONT}{BLACK}播放曲目 - 「{STRING}」
-STR_PLAYLIST_CLEAR                                              :{TINY_FONT}{BLACK}清除
+STR_PLAYLIST_TRACK_NAME                                         :{LTBLUE}{ZEROFILL_NUM}「{STRING}」
+STR_PLAYLIST_TRACK_INDEX                                        :{BLACK}聲軌索引
+STR_PLAYLIST_PROGRAM                                            :{BLACK}播放曲目 - 「{STRING}」
+STR_PLAYLIST_CLEAR                                              :{BLACK}清除
 STR_PLAYLIST_CHANGE_SET                                         :{BLACK}修改設定
 STR_PLAYLIST_TOOLTIP_CLEAR_CURRENT_PROGRAM_CUSTOM1              :{BLACK}清除而家播放曲目（剩係「自訂一」或「自訂二」）
 STR_PLAYLIST_TOOLTIP_CHANGE_SET                                 :{BLACK}揀選其他裝咗嘅音樂檔
@@ -806,9 +806,9 @@ STR_SMALLMAP_TOOLTIP_SHOW_LINK_STATS_ON_MAP                     :{BLACK}在地�
 STR_SMALLMAP_TOOLTIP_SHOW_TRANSPORT_ROUTES_ON                   :{BLACK}於地圖上顯示運輸路綫
 STR_SMALLMAP_TOOLTIP_SHOW_VEGETATION_ON_MAP                     :{BLACK}於地圖上顯示植被
 STR_SMALLMAP_TOOLTIP_SHOW_LAND_OWNERS_ON_MAP                    :{BLACK}於地圖上顯示土地持有人
-STR_SMALLMAP_TOOLTIP_INDUSTRY_SELECTION                         :{BLACK}點擊工業型態嚟切換顯示。撳實「Ctrl」掣再次點擊嚟生效全部工業型態。
-STR_SMALLMAP_TOOLTIP_COMPANY_SELECTION                          :{BLACK}點擊公司嚟切換顯示公司財產。撳實「Ctrl」掣再點擊嚟生效全部公司。
-STR_SMALLMAP_TOOLTIP_CARGO_SELECTION                            :{BLACK}點擊一種貨物嚟切換係咪顯示其屬性。{}撳實「Ctrl」掣點擊貨物嚟顯示呢樣貨物嘅屬性而收埋其他貨物；再次撳實「Ctrl」掣點擊則顯示全部貨物
+STR_SMALLMAP_TOOLTIP_INDUSTRY_SELECTION                         :{BLACK}點擊工業型態嚟切換顯示。撳實「Ctrl」掣再次點擊嚟生效冚唪唥工業型態。
+STR_SMALLMAP_TOOLTIP_COMPANY_SELECTION                          :{BLACK}點擊公司嚟切換顯示公司財產。撳實「Ctrl」掣再點擊嚟生效冚唪唥公司。
+STR_SMALLMAP_TOOLTIP_CARGO_SELECTION                            :{BLACK}點擊一種貨物嚟切換係咪顯示其屬性。{}撳實「Ctrl」掣點擊貨物嚟顯示呢樣貨物嘅屬性而收埋其他貨物；再次撳實「Ctrl」掣點擊則顯示冚唪唥貨物
 
 STR_SMALLMAP_LEGENDA_ROADS                                      :{TINY_FONT}{BLACK}馬路
 STR_SMALLMAP_LEGENDA_RAILROADS                                  :{TINY_FONT}{BLACK}鐵路
@@ -847,17 +847,17 @@ STR_SMALLMAP_LINKSTATS                                          :{TINY_FONT}{STR
 STR_SMALLMAP_COMPANY                                            :{TINY_FONT}{COMPANY}
 STR_SMALLMAP_TOWN                                               :{TINY_FONT}{WHITE}{TOWN}
 STR_SMALLMAP_DISABLE_ALL                                        :{BLACK}冇
-STR_SMALLMAP_ENABLE_ALL                                         :{BLACK}全部
+STR_SMALLMAP_ENABLE_ALL                                         :{BLACK}冚唪唥
 STR_SMALLMAP_SHOW_HEIGHT                                        :{BLACK}顯示高度
 STR_SMALLMAP_SHOW_INDUSTRY_NAMES                                :{BLACK}顯示工業名稱
 STR_SMALLMAP_TOOLTIP_DISABLE_ALL_INDUSTRIES                     :{BLACK}地圖唔顯示任何工業
-STR_SMALLMAP_TOOLTIP_ENABLE_ALL_INDUSTRIES                      :{BLACK}地圖顯示全部工業
+STR_SMALLMAP_TOOLTIP_ENABLE_ALL_INDUSTRIES                      :{BLACK}地圖顯示冚唪唥工業
 STR_SMALLMAP_TOOLTIP_SHOW_HEIGHT                                :{BLACK}切換高度圖顯示
 STR_SMALLMAP_TOOLTIP_SHOW_INDUSTRY_NAMES                        :{BLACK}切換工業名稱顯示
 STR_SMALLMAP_TOOLTIP_DISABLE_ALL_COMPANIES                      :{BLACK}不要在地圖上顯示公司財產
-STR_SMALLMAP_TOOLTIP_ENABLE_ALL_COMPANIES                       :{BLACK}在地圖上顯示全部公司財產
+STR_SMALLMAP_TOOLTIP_ENABLE_ALL_COMPANIES                       :{BLACK}在地圖上顯示冚唪唥公司財產
 STR_SMALLMAP_TOOLTIP_DISABLE_ALL_CARGOS                         :{BLACK}在地圖上唔顯示任何貨物種類
-STR_SMALLMAP_TOOLTIP_ENABLE_ALL_CARGOS                          :{BLACK}在地圖上顯示全部貨物種類
+STR_SMALLMAP_TOOLTIP_ENABLE_ALL_CARGOS                          :{BLACK}在地圖上顯示冚唪唥貨物種類
 
 # Status bar messages
 STR_STATUSBAR_TOOLTIP_SHOW_LAST_NEWS                            :{BLACK}睇翻上次消息或新聞報告
@@ -904,7 +904,7 @@ STR_NEWS_COMPANY_IN_TROUBLE_DESCRIPTION                         :{BIG_FONT}{BLAC
 STR_NEWS_COMPANY_MERGER_TITLE                                   :{BIG_FONT}{BLACK}運輸公司合併！
 STR_NEWS_COMPANY_MERGER_DESCRIPTION                             :{BIG_FONT}{BLACK}{STRING}被{STRING}用{CURRENCY_LONG}收購！
 STR_NEWS_COMPANY_BANKRUPT_TITLE                                 :{BIG_FONT}{BLACK}破產！
-STR_NEWS_COMPANY_BANKRUPT_DESCRIPTION                           :{BIG_FONT}{BLACK}{STRING}已被出資者關閉，並出售全部資產！
+STR_NEWS_COMPANY_BANKRUPT_DESCRIPTION                           :{BIG_FONT}{BLACK}{STRING}已被出資者關閉，並出售冚唪唥資產！
 STR_NEWS_COMPANY_LAUNCH_TITLE                                   :{BIG_FONT}{BLACK}新運輸公司成立！
 STR_NEWS_COMPANY_LAUNCH_DESCRIPTION                             :{BIG_FONT}{BLACK}{STRING}開始喺{TOWN}附近建造！
 STR_NEWS_MERGER_TAKEOVER_TITLE                                  :{BIG_FONT}{BLACK}{STRING}被{STRING}用未公開嘅價格收購！
@@ -1257,39 +1257,39 @@ STR_TERRAIN_TYPE_CUSTOM_VALUE                                   :自訂高度（
 STR_CITY_APPROVAL_LENIENT                                       :手鬆
 STR_CITY_APPROVAL_TOLERANT                                      :忍讓
 STR_CITY_APPROVAL_HOSTILE                                       :敵視
-STR_CITY_APPROVAL_PERMISSIVE                                    :由佢（全部操作都唔受影響）
+STR_CITY_APPROVAL_PERMISSIVE                                    :由佢（冚唪唥操作都唔受影響）
 
 STR_WARNING_NO_SUITABLE_AI                                      :{WHITE}冇適合嘅 AI 可供使用……{}{}你可以使用「網上擴充內容」功能下載更多嘅 AI
 
 # Settings tree in the Game Options window
 STR_CONFIG_SETTING_FILTER_TITLE                                 :篩選：
-STR_CONFIG_SETTING_EXPAND_ALL                                   :展開全部選項
-STR_CONFIG_SETTING_COLLAPSE_ALL                                 :折疊全部選項
-STR_CONFIG_SETTING_RESET_ALL                                    :重設全部數值
+STR_CONFIG_SETTING_EXPAND_ALL                                   :展開冚唪唥選項
+STR_CONFIG_SETTING_COLLAPSE_ALL                                 :折疊冚唪唥選項
+STR_CONFIG_SETTING_RESET_ALL                                    :重設冚唪唥數值
 STR_CONFIG_SETTING_NO_EXPLANATION_AVAILABLE_HELPTEXT            :（冇解釋）
 STR_CONFIG_SETTING_VALUE                                        :{ORANGE}{STRING}
 STR_CONFIG_SETTING_DEFAULT_VALUE                                :{LTBLUE}例牌值：{ORANGE}{STRING}
 STR_CONFIG_SETTING_TYPE                                         :{LTBLUE}設定種類：{ORANGE}{STRING}
-STR_CONFIG_SETTING_TYPE_CLIENT                                  :客戶端設定（存檔時唔儲存；影響全部遊戲）
+STR_CONFIG_SETTING_TYPE_CLIENT                                  :客戶端設定（存檔時唔儲存；影響冚唪唥遊戲）
 STR_CONFIG_SETTING_TYPE_GAME_MENU                               :遊戲設定（存檔時儲存；僅在往後建立嘅新遊戲生效）
 STR_CONFIG_SETTING_TYPE_GAME_INGAME                             :遊戲設定（存檔時儲存；僅影響現時開啟嘅遊戲）
 STR_CONFIG_SETTING_TYPE_COMPANY_MENU                            :公司設定（存檔時儲存；僅在往後建立嘅新遊戲生效）
 STR_CONFIG_SETTING_TYPE_COMPANY_INGAME                          :公司設定（存檔時儲存；僅影響你正在控制嘅公司）
 STR_CONFIG_SETTING_RESET_ALL_CONFIRMATION_DIALOG_CAPTION        :{WHITE}留意！
-STR_CONFIG_SETTING_RESET_ALL_CONFIRMATION_DIALOG_TEXT           :{WHITE}此操作將會還原全部遊戲設定至例牌狀態{}你確定要進行此操作嗎?
+STR_CONFIG_SETTING_RESET_ALL_CONFIRMATION_DIALOG_TEXT           :{WHITE}此操作將會還原冚唪唥遊戲設定至例牌狀態{}你確定要進行此操作嗎?
 
 STR_CONFIG_SETTING_RESTRICT_CATEGORY                            :篩選設定：
 STR_CONFIG_SETTING_RESTRICT_TYPE                                :適用範圍：
 STR_CONFIG_SETTING_RESTRICT_DROPDOWN_HELPTEXT                   :僅顯示所揀選嘅適用設定
 STR_CONFIG_SETTING_RESTRICT_BASIC                               :基本（僅顯示重要設定）
 STR_CONFIG_SETTING_RESTRICT_ADVANCED                            :進階（顯示大部份設定）
-STR_CONFIG_SETTING_RESTRICT_ALL                                 :專業（顯示全部設定）
+STR_CONFIG_SETTING_RESTRICT_ALL                                 :專業（顯示冚唪唥設定）
 STR_CONFIG_SETTING_RESTRICT_CHANGED_AGAINST_DEFAULT             :與例牌值有所不同嘅設定
 STR_CONFIG_SETTING_RESTRICT_CHANGED_AGAINST_NEW                 :與你開始新遊戲時所揀選嘅值有所不同嘅設定
 
 STR_CONFIG_SETTING_TYPE_DROPDOWN_HELPTEXT                       :{BLACK}限制下方嘅目錄只顯示某些設定。
-STR_CONFIG_SETTING_TYPE_DROPDOWN_ALL                            :全部設定種類
-STR_CONFIG_SETTING_TYPE_DROPDOWN_CLIENT                         :客戶端設定（儲存時唔儲存；影響全部遊戲）
+STR_CONFIG_SETTING_TYPE_DROPDOWN_ALL                            :冚唪唥設定種類
+STR_CONFIG_SETTING_TYPE_DROPDOWN_CLIENT                         :客戶端設定（儲存時唔儲存；影響冚唪唥遊戲）
 STR_CONFIG_SETTING_TYPE_DROPDOWN_GAME_MENU                      :遊戲設定（儲存時儲存；只影響新遊戲）
 STR_CONFIG_SETTING_TYPE_DROPDOWN_GAME_INGAME                    :遊戲設定（儲存時儲存；只影響目前遊戲）
 STR_CONFIG_SETTING_TYPE_DROPDOWN_COMPANY_MENU                   :公司設定（儲存時儲存；只影響新遊戲）
@@ -1297,9 +1297,9 @@ STR_CONFIG_SETTING_TYPE_DROPDOWN_COMPANY_INGAME                 :公司設定（
 
 STR_CONFIG_SETTINGS_NONE                                        :{WHITE}- 冇 -
 ###length 3
-STR_CONFIG_SETTING_CATEGORY_HIDES                               :在{PUSH_COLOUR}{SILVER}篩選設定{POP_COLOUR}欄度揀選{PUSH_COLOUR}{WHITE}{STRING}{POP_COLOUR}嚟顯示全部搜尋結果
-STR_CONFIG_SETTING_TYPE_HIDES                                   :在{PUSH_COLOUR}{SILVER}適用範圍{POP_COLOUR}欄度揀選{PUSH_COLOUR}{WHITE}全部適用範圍{POP_COLOUR}嚟顯示全部搜尋結果
-STR_CONFIG_SETTING_CATEGORY_AND_TYPE_HIDES                      :在{PUSH_COLOUR}{SILVER}篩選設定{POP_COLOUR}欄度揀選{PUSH_COLOUR}{WHITE}{STRING}{POP_COLOUR}並在{PUSH_COLOUR}{SILVER}適用範圍{POP_COLOUR}欄度揀選{PUSH_COLOUR}{WHITE}全部適用範圍{POP_COLOUR}嚟顯示全部搜尋結果
+STR_CONFIG_SETTING_CATEGORY_HIDES                               :在{PUSH_COLOUR}{SILVER}篩選設定{POP_COLOUR}欄度揀選{PUSH_COLOUR}{WHITE}{STRING}{POP_COLOUR}嚟顯示冚唪唥搜尋結果
+STR_CONFIG_SETTING_TYPE_HIDES                                   :在{PUSH_COLOUR}{SILVER}適用範圍{POP_COLOUR}欄度揀選{PUSH_COLOUR}{WHITE}冚唪唥適用範圍{POP_COLOUR}嚟顯示冚唪唥搜尋結果
+STR_CONFIG_SETTING_CATEGORY_AND_TYPE_HIDES                      :在{PUSH_COLOUR}{SILVER}篩選設定{POP_COLOUR}欄度揀選{PUSH_COLOUR}{WHITE}{STRING}{POP_COLOUR}並在{PUSH_COLOUR}{SILVER}適用範圍{POP_COLOUR}欄度揀選{PUSH_COLOUR}{WHITE}冚唪唥適用範圍{POP_COLOUR}嚟顯示冚唪唥搜尋結果
 
 ###length 3
 STR_CONFIG_SETTING_OFF                                          :熄
@@ -1309,7 +1309,7 @@ STR_CONFIG_SETTING_DISABLED                                     :停用
 ###length 3
 STR_CONFIG_SETTING_COMPANIES_OFF                                :冇
 STR_CONFIG_SETTING_COMPANIES_OWN                                :自家公司
-STR_CONFIG_SETTING_COMPANIES_ALL                                :全部公司
+STR_CONFIG_SETTING_COMPANIES_ALL                                :冚唪唥公司
 
 ###length 3
 STR_CONFIG_SETTING_NONE                                         :冇
@@ -1368,13 +1368,13 @@ STR_CONFIG_SETTING_CONSTRUCTION_COSTS_MEDIUM                    :適中
 STR_CONFIG_SETTING_CONSTRUCTION_COSTS_HIGH                      :高
 
 STR_CONFIG_SETTING_RECESSIONS                                   :經濟衰退：{STRING}
-STR_CONFIG_SETTING_RECESSIONS_HELPTEXT                          :如果此選項被生效，經濟衰退將會週期性發生。屆時全部工業生產都會大幅下降，直至衰退結束後回到之前嘅水平
+STR_CONFIG_SETTING_RECESSIONS_HELPTEXT                          :如果此選項被生效，經濟衰退將會週期性發生。屆時冚唪唥工業生產都會大幅下降，直至衰退結束後回到之前嘅水平
 
 STR_CONFIG_SETTING_TRAIN_FLIP_REVERSE                           :准許列車喺後車嗰陣調頭：{STRING}
-STR_CONFIG_SETTING_TRAIN_FLIP_REVERSE_HELPTEXT                  :揀列車畀喺邊啲地方調頭折返。喺揀「全部」嗰陣，列車畀喺任何地方調頭折返。揀「掘頭路」嗰陣，如列車能繼續行前，則列車唔會喺車站裏面調頭折返。揀「冇」嗰陣，列車唔畀調頭折返，需要嗰陣先會後車，但如車尾冇駕駛室，則會慢速行駛
+STR_CONFIG_SETTING_TRAIN_FLIP_REVERSE_HELPTEXT                  :揀列車畀喺邊啲地方調頭折返。喺揀「冚唪唥」嗰陣，列車畀喺任何地方調頭折返。揀「掘頭路」嗰陣，如列車能繼續行前，則列車唔會喺車站裏面調頭折返。揀「冇」嗰陣，列車唔畀調頭折返，需要嗰陣先會後車，但如車尾冇駕駛室，則會慢速行駛
 
 ###length 3
-STR_CONFIG_SETTING_TRAIN_FLIP_REVERSE_ALL                       :全部
+STR_CONFIG_SETTING_TRAIN_FLIP_REVERSE_ALL                       :冚唪唥
 STR_CONFIG_SETTING_TRAIN_FLIP_REVERSE_END_OF_LINE_ONLY          :剩係掘頭路
 STR_CONFIG_SETTING_TRAIN_FLIP_REVERSE_NONE                      :冇
 
@@ -1411,10 +1411,10 @@ STR_CONFIG_SETTING_SMOKE_AMOUNT                                 :列車產生嘅
 STR_CONFIG_SETTING_SMOKE_AMOUNT_HELPTEXT                        :設定車輛可產生多少蒸氣或火花。
 
 STR_CONFIG_SETTING_TRAIN_ACCELERATION_MODEL                     :列車加速演算模型：{STRING}
-STR_CONFIG_SETTING_TRAIN_ACCELERATION_MODEL_HELPTEXT            :揀選列車加速嘅物理模型。「原版」模型對全部在斜坡上嘅列車施加同樣嘅減速量；至於「真實」模型則依照所在斜坡嘅斜度、彎道嘅曲度、列車嘅長度和牽引力等因素決定列車嘅減速量。
+STR_CONFIG_SETTING_TRAIN_ACCELERATION_MODEL_HELPTEXT            :揀選列車加速嘅物理模型。「原版」模型對冚唪唥在斜坡上嘅列車施加同樣嘅減速量；至於「真實」模型則依照所在斜坡嘅斜度、彎道嘅曲度、列車嘅長度和牽引力等因素決定列車嘅減速量。
 
 STR_CONFIG_SETTING_ROAD_VEHICLE_ACCELERATION_MODEL              :車輛加速演算模型：{STRING}
-STR_CONFIG_SETTING_ROAD_VEHICLE_ACCELERATION_MODEL_HELPTEXT     :揀選路面車輛加速嘅物理模型。「原版」模型對全部在斜坡上嘅車輛施加同樣嘅減速量；至於「真實」模型則依照車輛嘅牽引力等因素決定該車輛嘅減速量。
+STR_CONFIG_SETTING_ROAD_VEHICLE_ACCELERATION_MODEL_HELPTEXT     :揀選路面車輛加速嘅物理模型。「原版」模型對冚唪唥在斜坡上嘅車輛施加同樣嘅減速量；至於「真實」模型則依照車輛嘅牽引力等因素決定該車輛嘅減速量。
 
 STR_CONFIG_SETTING_TRAIN_SLOPE_STEEPNESS                        :對列車而言嘅斜坡斜度：{STRING}
 STR_CONFIG_SETTING_TRAIN_SLOPE_STEEPNESS_HELPTEXT               :對列車而言，一格斜坡嘅斜度大細。數值越高，斜坡越陡峭，列車越難攀上斜坡。
@@ -1424,7 +1424,7 @@ STR_CONFIG_SETTING_ROAD_VEHICLE_SLOPE_STEEPNESS                 :對路面車輛
 STR_CONFIG_SETTING_ROAD_VEHICLE_SLOPE_STEEPNESS_HELPTEXT        :對路面車輛而言，一格斜坡嘅斜度大細。數值越高，斜坡越陡峭，車輛越難攀上斜坡。
 
 STR_CONFIG_SETTING_FORBID_90_DEG                                :唔准列車及船隻直角轉向：{STRING}
-STR_CONFIG_SETTING_FORBID_90_DEG_HELPTEXT                       :列車於縱向路軌與橫向路軌交接之處轉向稱為「直角轉向」；列車於其他嘅路軌配置上轉向稱為「45度轉向」。如生效此設定，全部列車皆唔會進行直角轉向
+STR_CONFIG_SETTING_FORBID_90_DEG_HELPTEXT                       :列車於縱向路軌與橫向路軌交接之處轉向稱為「直角轉向」；列車於其他嘅路軌配置上轉向稱為「45度轉向」。如生效此設定，冚唪唥列車皆唔會進行直角轉向
 
 STR_CONFIG_SETTING_DISTANT_JOIN_STATIONS                        :准許將唔相連嘅車站同附近嘅車站結合：{STRING}
 STR_CONFIG_SETTING_DISTANT_JOIN_STATIONS_HELPTEXT               :准許用「CTRL 掣 + 點擊」嘅方式，加入與現有部份唔相連接嘅車站部件
@@ -1470,7 +1470,7 @@ STR_CONFIG_SETTING_SHOWFINANCES_HELPTEXT                        :如生效此選
 STR_CONFIG_SETTING_SHOWFINANCES_HELPTEXT_PERIOD                 :如生效此選項，財務視窗會在每週期終結後出現，讓玩家可輕易查察公司嘅財務狀況。
 
 STR_CONFIG_SETTING_NONSTOP_BY_DEFAULT                           :設定柯打時例牌揀選「直達」柯打：{STRING}
-STR_CONFIG_SETTING_NONSTOP_BY_DEFAULT_HELPTEXT                  :在正常情況下，車輛會停靠沿途全部車站。如生效此選項，車輛只會停靠柯打上嘅目的地而跳過沿途嘅其他車站。請注意：本設定僅改變新柯打嘅產生方式，而且玩家仍可手動修改柯打，使車輛停靠沿途其他車站。
+STR_CONFIG_SETTING_NONSTOP_BY_DEFAULT_HELPTEXT                  :在正常情況下，車輛會停靠沿途冚唪唥車站。如生效此選項，車輛只會停靠柯打上嘅目的地而跳過沿途嘅其他車站。請注意：本設定僅改變新柯打嘅產生方式，而且玩家仍可手動修改柯打，使車輛停靠沿途其他車站。
 
 STR_CONFIG_SETTING_STOP_LOCATION                                :新列車調度計劃中例牌柯打為停靠車站月台 {STRING} 位置
 STR_CONFIG_SETTING_STOP_LOCATION_HELPTEXT                       :列車例牌在車站內停靠嘅位置。「近端」指列車會在接近其進入車站嘅一端停靠；「中間」指列車會在車站中央位置停靠；「遠端」指列車會在遠離其進入車站嘅一端停靠。請注意：本設定僅改變新柯打嘅產生方式，而且玩家仍可手動修改柯打，設定列車在個別車站停靠嘅位置
@@ -1485,7 +1485,7 @@ STR_CONFIG_SETTING_AUTOSCROLL_HELPTEXT                          :生效後，檢
 STR_CONFIG_SETTING_AUTOSCROLL_DISABLED                          :停用
 STR_CONFIG_SETTING_AUTOSCROLL_MAIN_VIEWPORT_FULLSCREEN          :主畫面，僅限全螢幕模式
 STR_CONFIG_SETTING_AUTOSCROLL_MAIN_VIEWPORT                     :主畫面
-STR_CONFIG_SETTING_AUTOSCROLL_EVERY_VIEWPORT                    :全部畫面視窗
+STR_CONFIG_SETTING_AUTOSCROLL_EVERY_VIEWPORT                    :冚唪唥畫面視窗
 
 STR_CONFIG_SETTING_BRIBE                                        :可向市政局行賄：{STRING}
 ###length 2
@@ -1539,7 +1539,7 @@ STR_CONFIG_SETTING_COMPANY_STARTING_COLOUR_SECONDARY            :初期公司副
 STR_CONFIG_SETTING_COMPANY_STARTING_COLOUR_SECONDARY_HELPTEXT   :揀選初期公司副色，需使用支援副色嘅 NewGRF
 
 STR_CONFIG_SETTING_NEVER_EXPIRE_AIRPORTS                        :機場永遠唔過期：{STRING}
-STR_CONFIG_SETTING_NEVER_EXPIRE_AIRPORTS_HELPTEXT               :生效時，全部機場一經面世，即可永久地能夠揀選興建
+STR_CONFIG_SETTING_NEVER_EXPIRE_AIRPORTS_HELPTEXT               :生效時，冚唪唥機場一經面世，即可永久地能夠揀選興建
 
 STR_CONFIG_SETTING_WARN_LOST_VEHICLE                            :當車輛走失時發出警告：{STRING}
 STR_CONFIG_SETTING_WARN_LOST_VEHICLE_HELPTEXT                   :喺車輛去唔到柯打嘅目的地嗰陣發出訊息。
@@ -1549,7 +1549,7 @@ STR_CONFIG_SETTING_ORDER_REVIEW_HELPTEXT                        :如生效此選
 ###length 3
 STR_CONFIG_SETTING_ORDER_REVIEW_OFF                             :否
 STR_CONFIG_SETTING_ORDER_REVIEW_EXDEPOT                         :是（停止嘅車輛除外）
-STR_CONFIG_SETTING_ORDER_REVIEW_ON                              :全部車輛
+STR_CONFIG_SETTING_ORDER_REVIEW_ON                              :冚唪唥車輛
 
 STR_CONFIG_SETTING_WARN_INCOME_LESS                             :當車輛收入為負時發放警告：{STRING}
 ###length 2
@@ -1560,7 +1560,7 @@ STR_CONFIG_SETTING_WARN_OLD_VEHICLE                             :車輛老化時
 STR_CONFIG_SETTING_WARN_OLD_VEHICLE_HELPTEXT                    :如生效此選項，車輛老化嘅時候會顯示訊息
 
 STR_CONFIG_SETTING_NEVER_EXPIRE_VEHICLES                        :車輛永遠唔過期：{STRING}
-STR_CONFIG_SETTING_NEVER_EXPIRE_VEHICLES_HELPTEXT               :如生效此選項，全部車輛一經賣街，就永遠可以揀選購買。
+STR_CONFIG_SETTING_NEVER_EXPIRE_VEHICLES_HELPTEXT               :如生效此選項，冚唪唥車輛一經賣街，就永遠可以揀選購買。
 
 STR_CONFIG_SETTING_TIMEKEEPING_UNITS                            :時間模式︰{STRING}
 STR_CONFIG_SETTING_TIMEKEEPING_UNITS_HELPTEXT                   :揀選遊戲嘅計時模式。請留意呢個選項喺玩緊嗰陣改唔到。{}{}日曆模式是經典嘅 OpenTTD 體驗，在此模式中，一年由 12 個月組成，每個月有 28-31 天。{}{}在牆鐘模式中，車輛移動、貨物生產和財務計算等都用分鐘為單位，一分鐘大約等於日曆模式中嘅一個月，即 30 天。此模式下每 12 分鐘即是日曆模式下嘅一年。{}{}兩種模式都包含一個用來記錄車輛、房屋和其他基礎設施引入日期嘅計時器
@@ -1588,7 +1588,7 @@ STR_CONFIG_SETTING_CARGO_AGING_RATE_VALUE                       :{NUM}%
 STR_CONFIG_SETTING_CARGO_AGING_RATE_ZERO                        :冇衰減
 
 STR_CONFIG_SETTING_AUTORENEW_VEHICLE                            :車輛達到使用年限時自動更新：{STRING}
-STR_CONFIG_SETTING_AUTORENEW_VEHICLE_HELPTEXT                   :如生效此選項，全部在符合更換條件時進入維修設施嘅車輛會被更換。
+STR_CONFIG_SETTING_AUTORENEW_VEHICLE_HELPTEXT                   :如生效此選項，冚唪唥在符合更換條件時進入維修設施嘅車輛會被更換。
 
 STR_CONFIG_SETTING_AUTORENEW_MONTHS                             :自動更換年齡到達使用期限{STRING}嘅車輛。
 STR_CONFIG_SETTING_AUTORENEW_MONTHS_HELPTEXT                    :如車輛距離使用期限嘅時間小於或等於指定值，當它進入了維修設施便會自動更換。
@@ -1600,7 +1600,7 @@ STR_CONFIG_SETTING_AUTORENEW_MONEY                              :自動翻新所
 STR_CONFIG_SETTING_AUTORENEW_MONEY_HELPTEXT                     :如果公司銀行賬戶內嘅存款低於該設定嘅值，系統唔會自動更換車輛。
 
 STR_CONFIG_SETTING_ERRMSG_DURATION                              :錯誤訊息持續時間：{STRING}
-STR_CONFIG_SETTING_ERRMSG_DURATION_HELPTEXT                     :設定全部用紅色對話窗顯示嘅錯誤訊息之持續時間。請注意有些較嚴重嘅錯誤訊息必須手動關閉。
+STR_CONFIG_SETTING_ERRMSG_DURATION_HELPTEXT                     :設定冚唪唥用紅色對話窗顯示嘅錯誤訊息之持續時間。請注意有些較嚴重嘅錯誤訊息必須手動關閉。
 
 STR_CONFIG_SETTING_HOVER_DELAY                                  :顯示工具提示：{STRING}
 STR_CONFIG_SETTING_HOVER_DELAY_HELPTEXT                         :設定游標需在工具按鈕之上停留多久才會顯示工具使用提示。如此選項嘅值為 0，你需在工具按鈕上按滑鼠右鍵嚟顯示工具使用提示
@@ -1681,7 +1681,7 @@ STR_CONFIG_SETTING_TREE_PLACER_ORIGINAL                         :原版
 STR_CONFIG_SETTING_TREE_PLACER_IMPROVED                         :改良版
 
 STR_CONFIG_SETTING_ROAD_SIDE                                    :路面車輛行駛方向：{STRING}
-STR_CONFIG_SETTING_ROAD_SIDE_HELPTEXT                           :揀選路面車輛行駛方向。{}呢樣會影響燈號嘅方向同燈號嘅圖形。{}更變後可能需要重新載入遊戲先至能全部生效
+STR_CONFIG_SETTING_ROAD_SIDE_HELPTEXT                           :揀選路面車輛行駛方向。{}呢樣會影響燈號嘅方向同燈號嘅圖形。{}更變後可能需要重新載入遊戲先至能冚唪唥生效
 
 ###length 2
 STR_CONFIG_SETTING_ROAD_SIDE_LEFT                               :左上右落
@@ -1723,7 +1723,7 @@ STR_CONFIG_SETTING_LINKGRAPH_COLOURS_GREY_TO_RED                :灰色至紅色
 STR_CONFIG_SETTING_LINKGRAPH_COLOURS_GREYSCALE                  :灰階
 
 STR_CONFIG_SETTING_SCROLLMODE                                   :畫面捲動方式：{STRING}
-STR_CONFIG_SETTING_SCROLLMODE_HELPTEXT                          :捲動地圖時嘅行為。「滑鼠位置鎖定」選項唔適用於全部平台系統，例如基於網頁嘅版本、觸控螢幕、帶有 Wayland 嘅 Linux 等
+STR_CONFIG_SETTING_SCROLLMODE_HELPTEXT                          :捲動地圖時嘅行為。「滑鼠位置鎖定」選項唔適用於冚唪唥平台系統，例如基於網頁嘅版本、觸控螢幕、帶有 Wayland 嘅 Linux 等
 ###length 4
 STR_CONFIG_SETTING_SCROLLMODE_DEFAULT                           :使用右鍵移動畫面，固定滑鼠游標嘅位置
 STR_CONFIG_SETTING_SCROLLMODE_RMB_LOCKED                        :使用右鍵移動地圖，固定滑鼠游標嘅位置
@@ -1740,11 +1740,11 @@ STR_CONFIG_SETTING_MEASURE_TOOLTIP                              :使用某些建
 STR_CONFIG_SETTING_MEASURE_TOOLTIP_HELPTEXT                     :喺點擊建造工具後拖拉滑鼠嗰陣，係咪睇到兩邊嘅方格嘅距離同高低差異
 
 STR_CONFIG_SETTING_LIVERIES                                     :顯示運輸公司嘅自訂配色：{STRING}
-STR_CONFIG_SETTING_LIVERIES_HELPTEXT                            :設定是否准許為個別車輛種類指定配色，而非為公司旗下嘅全部車輛指定同一種配色
+STR_CONFIG_SETTING_LIVERIES_HELPTEXT                            :設定是否准許為個別車輛種類指定配色，而非為公司旗下嘅冚唪唥車輛指定同一種配色
 ###length 3
 STR_CONFIG_SETTING_LIVERIES_NONE                                :唔顯示
 STR_CONFIG_SETTING_LIVERIES_OWN                                 :自家公司
-STR_CONFIG_SETTING_LIVERIES_ALL                                 :全部公司
+STR_CONFIG_SETTING_LIVERIES_ALL                                 :冚唪唥公司
 
 STR_CONFIG_SETTING_PREFER_TEAMCHAT                              :如果得嘅話就唔使撳熱鍵直接開組隊傾計功能：{STRING}
 STR_CONFIG_SETTING_PREFER_TEAMCHAT_HELPTEXT                     :設定撳「傾計」掣嗰陣先開公司內部頻道，而唔係公開頻道（即係唔係觀眾模式，而嗰間公司有多個玩家一齊玩先得）
@@ -1802,9 +1802,9 @@ STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL                          :暫停嗰陣准
 STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_HELPTEXT                 :揀選遊戲暫停時可以進行嘅操作
 ###length 4
 STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_NO_ACTIONS               :冇操作
-STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_ALL_NON_CONSTRUCTION     :全部非建設操作
-STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_ALL_NON_LANDSCAPING      :全部，除了版圖更變操作外
-STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_ALL_ACTIONS              :全部操作
+STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_ALL_NON_CONSTRUCTION     :冚唪唥非建設操作
+STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_ALL_NON_LANDSCAPING      :冚唪唥，除了版圖更變操作外
+STR_CONFIG_SETTING_COMMAND_PAUSE_LEVEL_ALL_ACTIONS              :冚唪唥操作
 
 STR_CONFIG_SETTING_ADVANCED_VEHICLE_LISTS                       :使用進階車輛清單：{STRING}
 STR_CONFIG_SETTING_ADVANCED_VEHICLE_LISTS_HELPTEXT              :生效進階車輛清單，以便為車輛分組
@@ -1913,13 +1913,13 @@ STR_CONFIG_SETTING_SERVINT_ISPERCENT                            :維修間隔用
 STR_CONFIG_SETTING_SERVINT_ISPERCENT_HELPTEXT                   :生效後，當車輛嘅可靠度下降到其最大可靠度嘅一定嘅百分比時，車輛會自動去維修設施去修理。{}{}例如，如果車輛嘅最大可靠度為 90%，維修間隔為 20%，則車輛在達到 72% 可靠度時將去修理
 
 STR_CONFIG_SETTING_SERVINT_TRAINS                               :例牌嘅列車維修工程時距：{STRING}
-STR_CONFIG_SETTING_SERVINT_TRAINS_HELPTEXT                      :設定例牌嘅列車維修工程時距。全部沒有指定維修工程時距嘅列車都會使用這個例牌值
+STR_CONFIG_SETTING_SERVINT_TRAINS_HELPTEXT                      :設定例牌嘅列車維修工程時距。冚唪唥沒有指定維修工程時距嘅列車都會使用這個例牌值
 STR_CONFIG_SETTING_SERVINT_ROAD_VEHICLES                        :例牌嘅路面車輛維修工程時距：{STRING}
-STR_CONFIG_SETTING_SERVINT_ROAD_VEHICLES_HELPTEXT               :設定例牌嘅路面車輛維修工程時距。全部沒有指定維修工程時距嘅路面車輛都會使用這個例牌值
+STR_CONFIG_SETTING_SERVINT_ROAD_VEHICLES_HELPTEXT               :設定例牌嘅路面車輛維修工程時距。冚唪唥沒有指定維修工程時距嘅路面車輛都會使用這個例牌值
 STR_CONFIG_SETTING_SERVINT_AIRCRAFT                             :例牌嘅飛機維修工程時距：{STRING}
-STR_CONFIG_SETTING_SERVINT_AIRCRAFT_HELPTEXT                    :設定例牌嘅飛機維修工程時距。全部沒有指定維修工程時距嘅飛機都會使用這個例牌值
+STR_CONFIG_SETTING_SERVINT_AIRCRAFT_HELPTEXT                    :設定例牌嘅飛機維修工程時距。冚唪唥沒有指定維修工程時距嘅飛機都會使用這個例牌值
 STR_CONFIG_SETTING_SERVINT_SHIPS                                :例牌嘅船隻維修工程時距：{STRING}
-STR_CONFIG_SETTING_SERVINT_SHIPS_HELPTEXT                       :設定例牌嘅船隻維修工程時距。全部沒有指定維修工程時距嘅船隻都會使用這個例牌值
+STR_CONFIG_SETTING_SERVINT_SHIPS_HELPTEXT                       :設定例牌嘅船隻維修工程時距。冚唪唥沒有指定維修工程時距嘅船隻都會使用這個例牌值
 ###length 3
 STR_CONFIG_SETTING_SERVINT_VALUE_DAYS                           :{COMMA}{NBSP}日
 STR_CONFIG_SETTING_SERVINT_VALUE_MINUTES                        :{COMMA}{NBSP}分鐘
@@ -2002,7 +2002,7 @@ STR_CONFIG_SETTING_NEWS_MESSAGES_SUMMARY                        :摘要
 STR_CONFIG_SETTING_NEWS_MESSAGES_FULL                           :詳細
 
 STR_CONFIG_SETTING_COLOURED_NEWS_YEAR                           :彩色報紙登場年份：{STRING}
-STR_CONFIG_SETTING_COLOURED_NEWS_YEAR_HELPTEXT                  :設定報紙轉用彩色印刷嘅年份。在此之前，全部在報紙上嘅影像皆為黑白
+STR_CONFIG_SETTING_COLOURED_NEWS_YEAR_HELPTEXT                  :設定報紙轉用彩色印刷嘅年份。在此之前，冚唪唥在報紙上嘅影像皆為黑白
 STR_CONFIG_SETTING_STARTING_YEAR                                :開始年份：{STRING}
 
 STR_CONFIG_SETTING_ENDING_YEAR                                  :結束並計分嘅年份：{STRING}
@@ -2037,13 +2037,13 @@ STR_CONFIG_SETTING_CYCLE_SIGNAL_TYPES                           :撳實「Ctrl�
 STR_CONFIG_SETTING_CYCLE_SIGNAL_TYPES_HELPTEXT                  :揀選可撳實「Ctrl」掣點擊燈號工具嚟切換嘅燈號類型
 ###length 2
 STR_CONFIG_SETTING_CYCLE_SIGNAL_GROUP                           :僅限目前燈號組別
-STR_CONFIG_SETTING_CYCLE_SIGNAL_ALL                             :全部可見嘅燈號
+STR_CONFIG_SETTING_CYCLE_SIGNAL_ALL                             :冚唪唥可見嘅燈號
 
 STR_CONFIG_SETTING_SIGNAL_GUI_MODE                              :顯示燈號類型：{STRING}
 STR_CONFIG_SETTING_SIGNAL_GUI_MODE_HELPTEXT                     :揀選在燈號工具欄中顯示嘅燈號類型
 ###length 2
 STR_CONFIG_SETTING_SIGNAL_GUI_MODE_PATH                         :僅限路綫燈號
-STR_CONFIG_SETTING_SIGNAL_GUI_MODE_ALL_CYCLE_PATH               :全部燈號
+STR_CONFIG_SETTING_SIGNAL_GUI_MODE_ALL_CYCLE_PATH               :冚唪唥燈號
 
 STR_CONFIG_SETTING_TOWN_LAYOUT                                  :新市鎮嘅馬路配置：{STRING}
 STR_CONFIG_SETTING_TOWN_LAYOUT_HELPTEXT                         :設定市鎮嘅馬路規劃配置
@@ -2133,7 +2133,7 @@ STR_CONFIG_SETTING_TOWN_GROWTH_NORMAL                           :正常
 STR_CONFIG_SETTING_TOWN_GROWTH_FAST                             :快
 STR_CONFIG_SETTING_TOWN_GROWTH_VERY_FAST                        :非常快
 
-STR_CONFIG_SETTING_LARGER_TOWNS                                 :城市佔全部市鎮之比例：{STRING}
+STR_CONFIG_SETTING_LARGER_TOWNS                                 :城市佔冚唪唥市鎮嘅比例：{STRING}
 STR_CONFIG_SETTING_LARGER_TOWNS_HELPTEXT                        :設定可以成為城市嘅市鎮數量。城市嘅起始人口和增長速度皆比一般市鎮高
 STR_CONFIG_SETTING_LARGER_TOWNS_VALUE                           :每 {COMMA} 座市鎮有 1 座城市
 ###setting-zero-is-special
@@ -2167,10 +2167,10 @@ STR_CONFIG_SETTING_LINKGRAPH_ACCURACY_HELPTEXT                  :此設定賦值
 STR_CONFIG_SETTING_DEMAND_DISTANCE                              :距離對需求嘅影響：{STRING}
 STR_CONFIG_SETTING_DEMAND_DISTANCE_HELPTEXT                     :如果你對此設定賦大於0嘅值，則出發站與另一站嘅距離會影響該路綫獲分派貨物嘅數量。目的站距離越遠，獲分派嘅貨物越少。此設定嘅賦值越大，越多貨物會被派往較接近嘅站
 STR_CONFIG_SETTING_DEMAND_SIZE                                  :在對稱模式下產生嘅返程貨物比例：{STRING}
-STR_CONFIG_SETTING_DEMAND_SIZE_HELPTEXT                         :如果把此值定於100%以下，到達一站嘅貨物唔會全部被送回始發站。如果此設定嘅值為0%，則「對稱」分配模式嘅表現跟「唔對稱」分配模式完全一樣
+STR_CONFIG_SETTING_DEMAND_SIZE_HELPTEXT                         :如果把此值定於100%以下，到達一站嘅貨物唔會冚唪唥被送回始發站。如果此設定嘅值為0%，則「對稱」分配模式嘅表現跟「唔對稱」分配模式完全一樣
 
 STR_CONFIG_SETTING_SHORT_PATH_SATURATION                        :如果最短路綫嘅飽和度超過 {STRING}，把貨物改派往容量較大嘅路綫
-STR_CONFIG_SETTING_SHORT_PATH_SATURATION_HELPTEXT               :貨物分配功能在派送貨物時，會優先使用最短路綫，至其飽和後改用第二短嘅路綫，如此類推。當全部路綫皆飽和但仍未滿足需求，系統會由容量較大嘅路綫開始繼續加載貨物。由於路綫飽和度難以準確預算，此設定容許你定義一值，使短路綫達至該飽和度後，系統便開始加載容量較大嘅路綫。如果此設定嘅值少於100%，即使系統高估路綫容量，亦唔會使過多嘅貨物滯留車站
+STR_CONFIG_SETTING_SHORT_PATH_SATURATION_HELPTEXT               :貨物分配功能在派送貨物時，會優先使用最短路綫，至其飽和後改用第二短嘅路綫，如此類推。當冚唪唥路綫皆飽和但仍未滿足需求，系統會由容量較大嘅路綫開始繼續加載貨物。由於路綫飽和度難以準確預算，此設定容許你定義一值，使短路綫達至該飽和度後，系統便開始加載容量較大嘅路綫。如果此設定嘅值少於100%，即使系統高估路綫容量，亦唔會使過多嘅貨物滯留車站
 
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY                  :速度單位（陸地）：{STRING}
 STR_CONFIG_SETTING_LOCALISATION_UNITS_VELOCITY_NAUTICAL         :速度單位（航海）：{STRING}
@@ -2363,8 +2363,8 @@ STR_LIVERY_TRAIN_GROUP_TOOLTIP                                  :{BLACK}顯示�
 STR_LIVERY_ROAD_VEHICLE_GROUP_TOOLTIP                           :{BLACK}顯示車輛組別嘅配色
 STR_LIVERY_SHIP_GROUP_TOOLTIP                                   :{BLACK}顯示船隻組別嘅配色
 STR_LIVERY_AIRCRAFT_GROUP_TOOLTIP                               :{BLACK}顯示飛機組別嘅配色
-STR_LIVERY_PRIMARY_TOOLTIP                                      :{BLACK}揀選揀選配色嘅主色。如撳實「Ctrl」掣點擊顏色，則全部配色皆採用此顏色為主色
-STR_LIVERY_SECONDARY_TOOLTIP                                    :{BLACK}揀選揀選配色嘅副色。如撳實「Ctrl」掣點擊顏色，則全部配色皆採用此顏色為副色
+STR_LIVERY_PRIMARY_TOOLTIP                                      :{BLACK}揀選揀選配色嘅主色。如撳實「Ctrl」掣點擊顏色，則冚唪唥配色皆採用此顏色為主色
+STR_LIVERY_SECONDARY_TOOLTIP                                    :{BLACK}揀選揀選配色嘅副色。如撳實「Ctrl」掣點擊顏色，則冚唪唥配色皆採用此顏色為副色
 STR_LIVERY_PANEL_TOOLTIP                                        :{BLACK}揀選要修改嘅配色，撳實「Ctrl」掣點擊可同時揀選多種配色，勾選方框可切換是否使用配色
 STR_LIVERY_TRAIN_GROUP_EMPTY                                    :未有設置任何列車組別
 STR_LIVERY_ROAD_VEHICLE_GROUP_EMPTY                             :未設立路面車輛組別
@@ -2566,8 +2566,8 @@ STR_NETWORK_CLIENT_LIST_ADMIN_COMPANY_TOOLTIP                   :{BLACK}要在�
 STR_NETWORK_CLIENT_LIST_JOIN_TOOLTIP                            :{BLACK}加入此公司
 STR_NETWORK_CLIENT_LIST_COMPANY_AUTHORIZE_TOOLTIP               :{BLACK}授權此客戶端加入你嘅公司
 STR_NETWORK_CLIENT_LIST_CHAT_CLIENT_TOOLTIP                     :{BLACK}傳送訊息給此玩家
-STR_NETWORK_CLIENT_LIST_CHAT_COMPANY_TOOLTIP                    :{BLACK}傳送訊息給公司中嘅全部玩家
-STR_NETWORK_CLIENT_LIST_CHAT_SPECTATOR_TOOLTIP                  :{BLACK}傳送訊息給全部觀眾
+STR_NETWORK_CLIENT_LIST_CHAT_COMPANY_TOOLTIP                    :{BLACK}傳送訊息給公司中嘅冚唪唥玩家
+STR_NETWORK_CLIENT_LIST_CHAT_SPECTATOR_TOOLTIP                  :{BLACK}傳送訊息給冚唪唥觀眾
 STR_NETWORK_CLIENT_LIST_SPECTATORS                              :觀眾
 STR_NETWORK_CLIENT_LIST_NEW_COMPANY                             :（新公司）
 STR_NETWORK_CLIENT_LIST_NEW_COMPANY_TOOLTIP                     :{BLACK}成立並加入一間新公司
@@ -2725,11 +2725,11 @@ STR_CONTENT_NAME_CAPTION                                        :{BLACK}名稱
 STR_CONTENT_NAME_CAPTION_TOOLTIP                                :{BLACK}資料名稱
 STR_CONTENT_MATRIX_TOOLTIP                                      :{BLACK}按一下項目查看詳細資訊{}勾選前面嘅方塊可揀選是否下載
 STR_CONTENT_SELECT_ALL_CAPTION                                  :{BLACK}全選
-STR_CONTENT_SELECT_ALL_CAPTION_TOOLTIP                          :{BLACK}將全部內容標記做要下載
-STR_CONTENT_SELECT_UPDATES_CAPTION                              :{BLACK}揀選全部更新
-STR_CONTENT_SELECT_UPDATES_CAPTION_TOOLTIP                      :{BLACK}將全部下載咗嘅項目嘅更新檔標記做要下載
+STR_CONTENT_SELECT_ALL_CAPTION_TOOLTIP                          :{BLACK}將冚唪唥內容標記做要下載
+STR_CONTENT_SELECT_UPDATES_CAPTION                              :{BLACK}揀選冚唪唥更新
+STR_CONTENT_SELECT_UPDATES_CAPTION_TOOLTIP                      :{BLACK}將冚唪唥下載咗嘅項目嘅更新檔標記做要下載
 STR_CONTENT_UNSELECT_ALL_CAPTION                                :{BLACK}取消全選
-STR_CONTENT_UNSELECT_ALL_CAPTION_TOOLTIP                        :{BLACK}將全部內容標記做唔好下載
+STR_CONTENT_UNSELECT_ALL_CAPTION_TOOLTIP                        :{BLACK}將冚唪唥內容標記做唔好下載
 STR_CONTENT_SEARCH_EXTERNAL                                     :{BLACK}尋找外面嘅網站
 STR_CONTENT_SEARCH_EXTERNAL_TOOLTIP                             :{BLACK}在與 OpenTTD 冇聯繫嘅網站搜尋沒有納入 OpenTTD 內容服務嘅內容
 STR_CONTENT_SEARCH_EXTERNAL_DISCLAIMER_CAPTION                  :{WHITE}你正離開 OpenTTD!
@@ -2811,7 +2811,7 @@ STR_TRANSPARENT_INVISIBLE_TOOLTIP                               :{BLACK}完全�
 
 # Linkgraph legend window
 STR_LINKGRAPH_LEGEND_CAPTION                                    :{BLACK}貨物流程索引
-STR_LINKGRAPH_LEGEND_ALL                                        :{BLACK}全部
+STR_LINKGRAPH_LEGEND_ALL                                        :{BLACK}冚唪唥
 STR_LINKGRAPH_LEGEND_NONE                                       :{BLACK}冇
 STR_LINKGRAPH_LEGEND_SELECT_COMPANIES                           :{BLACK}揀選所顯示嘅公司
 STR_LINKGRAPH_LEGEND_COMPANY_TOOLTIP                            :{BLACK}{STRING}{}{COMPANY}
@@ -2888,8 +2888,8 @@ STR_STATION_BUILD_PLATFORM_LENGTH_TOOLTIP                       :{BLACK}揀選�
 STR_STATION_BUILD_DRAG_DROP                                     :{BLACK}拖放
 STR_STATION_BUILD_DRAG_DROP_TOOLTIP                             :{BLACK}用拖拉方式興建車站
 
-STR_PICKER_MODE_ALL                                             :全部
-STR_PICKER_MODE_ALL_TOOLTIP                                     :切換顯示全部種類嘅項目
+STR_PICKER_MODE_ALL                                             :冚唪唥
+STR_PICKER_MODE_ALL_TOOLTIP                                     :切換顯示冚唪唥種類嘅項目
 STR_PICKER_MODE_USED                                            :已生效
 STR_PICKER_MODE_USED_TOOLTIP                                    :切換僅顯示現有嘅項目
 STR_PICKER_MODE_SAVED                                           :已儲存
@@ -3130,10 +3130,10 @@ STR_TERRAFORM_TOOLTIP_RAISE_A_CORNER_OF_LAND                    :{BLACK}升高�
 STR_TERRAFORM_TOOLTIP_GENERATE_RANDOM_LAND                      :{BLACK}生成求其地形
 STR_TERRAFORM_SE_NEW_WORLD                                      :{BLACK}建立新版圖
 STR_TERRAFORM_RESET_LANDSCAPE                                   :{BLACK}重設地形
-STR_TERRAFORM_RESET_LANDSCAPE_TOOLTIP                           :{BLACK}移除地圖中全部公司名下嘅設施
+STR_TERRAFORM_RESET_LANDSCAPE_TOOLTIP                           :{BLACK}移除地圖中冚唪唥公司名下嘅設施
 
 STR_QUERY_RESET_LANDSCAPE_CAPTION                               :{WHITE}重設地形
-STR_RESET_LANDSCAPE_CONFIRMATION_TEXT                           :{WHITE}你確定要移除全部公司名下嘅設施？
+STR_RESET_LANDSCAPE_CONFIRMATION_TEXT                           :{WHITE}你確定要移除冚唪唥公司名下嘅設施？
 
 # Town generation window (SE)
 STR_FOUND_TOWN_CAPTION                                          :{WHITE}生成市鎮
@@ -3145,8 +3145,8 @@ STR_FOUND_TOWN_MANY_RANDOM_TOWNS                                :{BLACK}好多�
 STR_FOUND_TOWN_RANDOM_TOWNS_TOOLTIP                             :{BLACK}求其喺版圖嘅唔同地方起好多市鎮
 STR_FOUND_TOWN_LOAD_FROM_FILE                                   :{BLACK}喺檔案載入
 STR_FOUND_TOWN_LOAD_FROM_FILE_TOOLTIP                           :{BLACK}喺 JSON 檔案匯入市鎮數據
-STR_FOUND_TOWN_EXPAND_ALL_TOWNS                                 :{BLACK}擴展全部市鎮
-STR_FOUND_TOWN_EXPAND_ALL_TOWNS_TOOLTIP                         :{BLACK}讓全部市鎮略為成長
+STR_FOUND_TOWN_EXPAND_ALL_TOWNS                                 :{BLACK}擴展冚唪唥市鎮
+STR_FOUND_TOWN_EXPAND_ALL_TOWNS_TOOLTIP                         :{BLACK}讓冚唪唥市鎮略為擴展
 
 STR_FOUND_TOWN_NAME_TITLE                                       :{YELLOW}市鎮名：
 STR_FOUND_TOWN_NAME_EDITOR_TITLE                                :{BLACK}輸入市鎮名
@@ -3188,10 +3188,10 @@ STR_FUND_INDUSTRY_INDUSTRY_BUILD_COST                           :{BLACK}費用�
 STR_FUND_INDUSTRY_PROSPECT_NEW_INDUSTRY                         :{BLACK}探勘
 STR_FUND_INDUSTRY_BUILD_NEW_INDUSTRY                            :{BLACK}設立
 STR_FUND_INDUSTRY_FUND_NEW_INDUSTRY                             :{BLACK}設立
-STR_FUND_INDUSTRY_REMOVE_ALL_INDUSTRIES                         :{BLACK}移除全部工業
-STR_FUND_INDUSTRY_REMOVE_ALL_INDUSTRIES_TOOLTIP                 :{BLACK}移除地圖上全部工業
-STR_FUND_INDUSTRY_REMOVE_ALL_INDUSTRIES_CAPTION                 :{WHITE}移除全部工業
-STR_FUND_INDUSTRY_REMOVE_ALL_INDUSTRIES_QUERY                   :{YELLOW}你確定要清除全部工業嗎？
+STR_FUND_INDUSTRY_REMOVE_ALL_INDUSTRIES                         :{BLACK}移除冚唪唥工業
+STR_FUND_INDUSTRY_REMOVE_ALL_INDUSTRIES_TOOLTIP                 :{BLACK}移除地圖上冚唪唥工業
+STR_FUND_INDUSTRY_REMOVE_ALL_INDUSTRIES_CAPTION                 :{WHITE}移除冚唪唥工業
+STR_FUND_INDUSTRY_REMOVE_ALL_INDUSTRIES_QUERY                   :{YELLOW}你確定要清除冚唪唥工業嗎？
 
 # Industry cargoes window
 STR_INDUSTRY_CARGOES_INDUSTRY_CAPTION                           :產業鍊 - {STRING}
@@ -3339,7 +3339,7 @@ STR_LAI_OBJECT_DESCRIPTION_COMPANY_OWNED_LAND                   :公司持有土
 
 # About OpenTTD window
 STR_ABOUT_OPENTTD                                               :{WHITE}關於 OpenTTD
-STR_ABOUT_ORIGINAL_COPYRIGHT                                    :{BLACK}原著作權為 {COPYRIGHT} 1995 Chris Sawyer，保留全部權利
+STR_ABOUT_ORIGINAL_COPYRIGHT                                    :{BLACK}原著作權為 {COPYRIGHT} 1995 Chris Sawyer，保留冚唪唥權利
 STR_ABOUT_VERSION                                               :{BLACK}OpenTTD 版本 {REV}
 STR_ABOUT_COPYRIGHT_OPENTTD                                     :{BLACK}OpenTTD {COPYRIGHT} 2002-{STRING} OpenTTD 開發小組
 
@@ -3640,7 +3640,7 @@ STR_SAVE_PRESET_SAVE_TOOLTIP                                    :{BLACK}儲存�
 STR_BASEGRF_PARAMETERS_CAPTION                                  :{WHITE}修改基本圖像檔參數
 STR_NEWGRF_PARAMETERS_CAPTION                                   :{WHITE}修改 NewGRF 參數
 STR_NEWGRF_PARAMETERS_RESET                                     :{BLACK}重設
-STR_NEWGRF_PARAMETERS_RESET_TOOLTIP                             :{BLACK}將全部參數設為例牌值
+STR_NEWGRF_PARAMETERS_RESET_TOOLTIP                             :{BLACK}將冚唪唥參數設為例牌值
 STR_NEWGRF_PARAMETERS_DEFAULT_NAME                              :參數 {NUM}
 STR_NEWGRF_PARAMETERS_SETTING                                   :{STRING}：{ORANGE}{STRING}
 STR_NEWGRF_PARAMETERS_NUM_PARAM                                 :{LTBLUE}參數數量：{ORANGE}{NUM}
@@ -3706,7 +3706,7 @@ STR_NEWGRF_ERROR_STATIC_GRF_CAUSES_DESYNC                       :在已載入 {2
 STR_NEWGRF_ERROR_UNEXPECTED_SPRITE                              :第 {3:NUM} 個子畫面與預期嘅畫面不符
 STR_NEWGRF_ERROR_UNKNOWN_PROPERTY                               :不明嘅 Action 0 屬性 {4:HEX}（發生於第 {3:NUM} 個子畫面）
 STR_NEWGRF_ERROR_INVALID_ID                                     :子畫面企圖使用冇效嘅識別碼（發生於第 {3:NUM} 個子畫面）
-STR_NEWGRF_ERROR_CORRUPT_SPRITE                                 :{YELLOW}{STRING} 包含了毀損嘅 sprite。全部毀損嘅 sprite 會用紅色問號（？）顯示。
+STR_NEWGRF_ERROR_CORRUPT_SPRITE                                 :{YELLOW}{STRING} 包含了毀損嘅 sprite。冚唪唥毀損嘅 sprite 會用紅色問號（？）顯示。
 STR_NEWGRF_ERROR_MULTIPLE_ACTION_8                              :過多嘅 Action 8 資料（發生於第 {3:NUM} 個子畫面）
 STR_NEWGRF_ERROR_READ_BOUNDS                                    :子畫面資料不足（發生於第 {3:NUM} 個子畫面）
 STR_NEWGRF_ERROR_GRM_FAILED                                     :要求嘅 NewGRF 資料唔存在或讀取唔到（發生於第 {3:NUM} 個子畫面）
@@ -3731,7 +3731,7 @@ STR_NEWGRF_UNPAUSE_WARNING                                      :{WHITE}取消�
 # NewGRF status
 STR_NEWGRF_LIST_NONE                                            :冇
 ###length 3
-STR_NEWGRF_LIST_ALL_FOUND                                       :全部檔案齊備
+STR_NEWGRF_LIST_ALL_FOUND                                       :冚唪唥檔案齊備
 STR_NEWGRF_LIST_COMPATIBLE                                      :{YELLOW}發現相容檔案
 STR_NEWGRF_LIST_MISSING                                         :{RED}缺少檔案
 
@@ -3927,12 +3927,12 @@ STR_STATION_LIST_CAPTION                                        :{WHITE}{COMPANY
 STR_STATION_LIST_STATION                                        :{YELLOW}{STATION} {STATION_FEATURES}
 STR_STATION_LIST_WAYPOINT                                       :{YELLOW}{WAYPOINT}
 STR_STATION_LIST_NONE                                           :{YELLOW}- 冇 -
-STR_STATION_LIST_SELECT_ALL_FACILITIES_TOOLTIP                  :{BLACK}揀選全部設施
-STR_STATION_LIST_CARGO_FILTER_ALL_AND_NO_RATING                 :全部貨物種類和沒有評價
+STR_STATION_LIST_SELECT_ALL_FACILITIES_TOOLTIP                  :{BLACK}揀選冚唪唥設施
+STR_STATION_LIST_CARGO_FILTER_ALL_AND_NO_RATING                 :冚唪唥貨物種類和沒有評價
 STR_STATION_LIST_CARGO_FILTER_MULTIPLE                          :多種貨物類型
 STR_STATION_LIST_CARGO_FILTER_NO_CARGO_TYPES                    :冇貨物種類
 STR_STATION_LIST_CARGO_FILTER_ONLY_NO_RATING                    :冇貨物評價
-STR_STATION_LIST_CARGO_FILTER_SELECT_ALL                        :揀選全部同冇評價
+STR_STATION_LIST_CARGO_FILTER_SELECT_ALL                        :揀選冚唪唥同冇評價
 STR_STATION_LIST_CARGO_FILTER_NO_RATING                         :冇貨物評價
 STR_STATION_LIST_CARGO_FILTER_EXPAND                            :顯示更多……
 
@@ -3993,10 +3993,10 @@ STR_CARGO_RATING_OUTSTANDING                                    :正到爆
 STR_STATION_VIEW_CENTER_TOOLTIP                                 :{BLACK}將車站置於畫面正中央。撳實「Ctrl」掣點擊可於車站位置開啟新檢視視窗
 STR_STATION_VIEW_EDIT_TOOLTIP                                   :{BLACK}重新命名車站或移動車站標誌
 
-STR_STATION_VIEW_SCHEDULED_TRAINS_TOOLTIP                       :{BLACK}顯示全部柯打內包含這個車站嘅列車
-STR_STATION_VIEW_SCHEDULED_ROAD_VEHICLES_TOOLTIP                :{BLACK}顯示全部柯打內包含這個車站嘅車輛
-STR_STATION_VIEW_SCHEDULED_AIRCRAFT_TOOLTIP                     :{BLACK}顯示全部柯打內包含這座機場嘅飛機
-STR_STATION_VIEW_SCHEDULED_SHIPS_TOOLTIP                        :{BLACK}顯示全部柯打內包含這個碼頭嘅船隻
+STR_STATION_VIEW_SCHEDULED_TRAINS_TOOLTIP                       :{BLACK}顯示冚唪唥柯打內包含這個車站嘅列車
+STR_STATION_VIEW_SCHEDULED_ROAD_VEHICLES_TOOLTIP                :{BLACK}顯示冚唪唥柯打內包含這個車站嘅車輛
+STR_STATION_VIEW_SCHEDULED_AIRCRAFT_TOOLTIP                     :{BLACK}顯示冚唪唥柯打內包含這座機場嘅飛機
+STR_STATION_VIEW_SCHEDULED_SHIPS_TOOLTIP                        :{BLACK}顯示冚唪唥柯打內包含這個碼頭嘅船隻
 
 STR_STATION_VIEW_EDIT_STATION_SIGN                              :{WHITE}編輯車站標誌
 
@@ -4106,7 +4106,7 @@ STR_COMPANY_VIEW_PRESIDENT_S_NAME_QUERY_CAPTION                 :總經理姓名
 STR_COMPANY_VIEW_GIVE_MONEY_QUERY_CAPTION                       :輸入你要給予嘅金額
 
 STR_BUY_COMPANY_MESSAGE                                         :{WHITE}我們正在找一間運輸公司收購我們嘅公司。{}{}你想購買 {COMPANY} 付出 {CURRENCY_LONG} 嗎？
-STR_BUY_COMPANY_HOSTILE_TAKEOVER                                :{WHITE}在對 {COMPANY} 敵意收購時，你將會購買其全部嘅資產，償還其全部嘅貸款，並且支付其兩年嘅利潤。{}{}總額預計為 {CURRENCY_LONG}。{}{}你想繼續此項收購嗎？
+STR_BUY_COMPANY_HOSTILE_TAKEOVER                                :{WHITE}在對 {COMPANY} 敵意收購時，你將會購買其冚唪唥嘅資產，償還其冚唪唥嘅貸款，並且支付其兩年嘅利潤。{}{}總額預計為 {CURRENCY_LONG}。{}{}你想繼續此項收購嗎？
 
 # Company infrastructure window
 STR_COMPANY_INFRASTRUCTURE_VIEW_CAPTION                         :{WHITE}{COMPANY} 嘅基礎建設
@@ -4134,7 +4134,7 @@ STR_INDUSTRY_DIRECTORY_ITEM_PRODMORE                            :{ORANGE}{INDUST
 STR_INDUSTRY_DIRECTORY_LIST_TOOLTIP                             :{BLACK}工業名稱 - 點擊名稱可將工業置於畫面正中央。撳實「Ctrl」掣點擊可於工業位置開啟新檢視視窗
 STR_INDUSTRY_DIRECTORY_ACCEPTED_CARGO_FILTER                    :{BLACK}需要貨物：{SILVER}{STRING}
 STR_INDUSTRY_DIRECTORY_PRODUCED_CARGO_FILTER                    :{BLACK}供應貨物：{SILVER}{STRING}
-STR_INDUSTRY_DIRECTORY_FILTER_ALL_TYPES                         :全部貨物種類
+STR_INDUSTRY_DIRECTORY_FILTER_ALL_TYPES                         :冚唪唥貨物種類
 STR_INDUSTRY_DIRECTORY_FILTER_NONE                              :冇
 
 # Industry view
@@ -4181,7 +4181,7 @@ STR_VEHICLE_LIST_AVAILABLE_SHIPS                                :可用船隻
 STR_VEHICLE_LIST_AVAILABLE_AIRCRAFT                             :可用飛機
 
 STR_VEHICLE_LIST_MANAGE_LIST                                    :{BLACK}管理名單
-STR_VEHICLE_LIST_MANAGE_LIST_TOOLTIP                            :{BLACK}向名單全部車輛發出指示
+STR_VEHICLE_LIST_MANAGE_LIST_TOOLTIP                            :{BLACK}向名單冚唪唥車輛發出指示
 STR_VEHICLE_LIST_REPLACE_VEHICLES                               :更換車輛
 STR_VEHICLE_LIST_SEND_FOR_SERVICING                             :送去維修
 STR_VEHICLE_LIST_CREATE_GROUP                                   :建立組別
@@ -4195,18 +4195,18 @@ STR_VEHICLE_LIST_SEND_ROAD_VEHICLE_TO_DEPOT                     :送到車廠
 STR_VEHICLE_LIST_SEND_SHIP_TO_DEPOT                             :送到船塢
 STR_VEHICLE_LIST_SEND_AIRCRAFT_TO_HANGAR                        :送到機棚
 
-STR_VEHICLE_LIST_MASS_STOP_LIST_TOOLTIP                         :{BLACK}點擊此按鈕嚟停止名單上嘅全部車輛
-STR_VEHICLE_LIST_MASS_START_LIST_TOOLTIP                        :{BLACK}點擊此按鈕嚟開動名單上嘅全部車輛
-STR_VEHICLE_LIST_AVAILABLE_ENGINES_TOOLTIP                      :{BLACK}顯示此車輛類別全部可用嘅引擎設計
+STR_VEHICLE_LIST_MASS_STOP_LIST_TOOLTIP                         :{BLACK}點擊此按鈕嚟停止名單上嘅冚唪唥車輛
+STR_VEHICLE_LIST_MASS_START_LIST_TOOLTIP                        :{BLACK}點擊此按鈕嚟開動名單上嘅冚唪唥車輛
+STR_VEHICLE_LIST_AVAILABLE_ENGINES_TOOLTIP                      :{BLACK}顯示此車輛類別冚唪唥可用嘅引擎設計
 
 STR_VEHICLE_LIST_SHARED_ORDERS_LIST_CAPTION                     :{WHITE}由 {COMMA} 部車輛共用嘅柯打單
 
 # Group window
 ###length VEHICLE_TYPES
-STR_GROUP_ALL_TRAINS                                            :全部列車
-STR_GROUP_ALL_ROAD_VEHICLES                                     :全部車輛
-STR_GROUP_ALL_SHIPS                                             :全部船隻
-STR_GROUP_ALL_AIRCRAFTS                                         :全部飛機
+STR_GROUP_ALL_TRAINS                                            :冚唪唥列車
+STR_GROUP_ALL_ROAD_VEHICLES                                     :冚唪唥車輛
+STR_GROUP_ALL_SHIPS                                             :冚唪唥船隻
+STR_GROUP_ALL_AIRCRAFTS                                         :冚唪唥飛機
 
 ###length VEHICLE_TYPES
 STR_GROUP_DEFAULT_TRAINS                                        :未分組嘅列車
@@ -4221,13 +4221,13 @@ STR_GROUP_CREATE_TOOLTIP                                        :{BLACK}點擊�
 STR_GROUP_DELETE_TOOLTIP                                        :{BLACK}移除揀選組別
 STR_GROUP_RENAME_TOOLTIP                                        :{BLACK}重新命名組別
 STR_GROUP_LIVERY_TOOLTIP                                        :{BLACK}改變揀選組別嘅配色
-STR_GROUP_REPLACE_PROTECTION_TOOLTIP                            :{BLACK}點擊可保護此組別排除在全域自動更換設定之外。撳實「Ctrl」掣點擊可套用至全部子組別
+STR_GROUP_REPLACE_PROTECTION_TOOLTIP                            :{BLACK}點擊可保護此組別排除在全域自動更換設定之外。撳實「Ctrl」掣點擊可套用至冚唪唥子組別
 
 STR_QUERY_GROUP_DELETE_CAPTION                                  :{WHITE}刪除組別
-STR_GROUP_DELETE_QUERY_TEXT                                     :{WHITE}你是否決定刪除此組別及其全部子組別？
+STR_GROUP_DELETE_QUERY_TEXT                                     :{WHITE}你是否決定刪除此組別及其冚唪唥子組別？
 
 STR_GROUP_ADD_SHARED_VEHICLE                                    :加入共享柯打嘅車輛
-STR_GROUP_REMOVE_ALL_VEHICLES                                   :移去全部車輛
+STR_GROUP_REMOVE_ALL_VEHICLES                                   :移去冚唪唥車輛
 
 STR_GROUP_RENAME_CAPTION                                        :{BLACK}重新命名組別
 
@@ -4275,10 +4275,10 @@ STR_PURCHASE_INFO_COST_REFIT_SPEED                              :{BLACK}費用�
 STR_PURCHASE_INFO_AIRCRAFT_CAPACITY                             :{BLACK}容量：{GOLD}{CARGO_LONG}、{CARGO_LONG}
 STR_PURCHASE_INFO_PWAGPOWER_PWAGWEIGHT                          :{BLACK}動力車廂：{GOLD}+{POWER}{BLACK}　載重：{GOLD}+{WEIGHT_SHORT}
 STR_PURCHASE_INFO_REFITTABLE_TO                                 :{BLACK}畀改裝做：{GOLD}{STRING}
-STR_PURCHASE_INFO_ALL_TYPES                                     :全部貨物種類
+STR_PURCHASE_INFO_ALL_TYPES                                     :冚唪唥貨物種類
 STR_PURCHASE_INFO_NONE                                          :冇
 STR_PURCHASE_INFO_ENGINES_ONLY                                  :僅機車頭
-STR_PURCHASE_INFO_ALL_BUT                                       :全部貨物（{CARGO_LIST}除外）
+STR_PURCHASE_INFO_ALL_BUT                                       :冚唪唥貨物（{CARGO_LIST}除外）
 STR_PURCHASE_INFO_MAX_TE                                        :{BLACK}最大牽引力：{GOLD}{FORCE}
 STR_PURCHASE_INFO_AIRCRAFT_RANGE                                :{BLACK}範圍：{GOLD}{COMMA}格
 STR_PURCHASE_INFO_AIRCRAFT_TYPE                                 :{BLACK}飛機類型：{GOLD}{STRING}
@@ -4298,7 +4298,7 @@ STR_PURCHASE_SORT_DETAILS_AIRCRAFT_RANGE                        :{COMMA}格
 STR_PURCHASE_SORT_DETAILS_CAPACITY                              :{COMMA}
 
 ###length 3
-STR_CARGO_TYPE_FILTER_ALL                                       :全部貨物種類
+STR_CARGO_TYPE_FILTER_ALL                                       :冚唪唥貨物種類
 STR_CARGO_TYPE_FILTER_FREIGHT                                   :貨運
 STR_CARGO_TYPE_FILTER_NONE                                      :冇
 
@@ -4380,7 +4380,7 @@ STR_DEPOT_VEHICLE_TOOLTIP_CHAIN                                 :{BLACK}車輛 {
 STR_DEPOT_VEHICLE_TOOLTIP_CARGO                                 :{}{CARGO_LONG}（{CARGO_SHORT}）
 
 ###length VEHICLE_TYPES
-STR_DEPOT_TRAIN_LIST_TOOLTIP                                    :{BLACK}列車 - 拖放車廂可連接或解除連接，右鍵點擊可顯示詳細資訊。撳實「Ctrl」掣點擊可一齊搬走呢個車廂同之後嘅全部車廂。同時撳實「『Ctrl』+『Shift』」掣可睇到貨物種類
+STR_DEPOT_TRAIN_LIST_TOOLTIP                                    :{BLACK}列車 - 拖放車廂可連接或解除連接，右鍵點擊可顯示詳細資訊。撳實「Ctrl」掣點擊可一齊搬走呢個車廂同之後嘅冚唪唥車廂。同時撳實「『Ctrl』+『Shift』」掣可睇到貨物種類
 STR_DEPOT_ROAD_VEHICLE_LIST_TOOLTIP                             :{BLACK}車輛 - 右鍵點擊可顯示詳細資訊。同時撳實「『Ctrl』+『Shift』」掣可睇到貨物種類
 STR_DEPOT_SHIP_LIST_TOOLTIP                                     :{BLACK}船隻 - 右鍵點擊可顯示詳細資訊。同時撳實「『Ctrl』+『Shift』」掣可睇到貨物種類
 STR_DEPOT_AIRCRAFT_LIST_TOOLTIP                                 :{BLACK}飛機 - 右鍵點擊可顯示詳細資訊。同時撳實「『Ctrl』+『Shift』」掣可睇到貨物種類
@@ -4392,16 +4392,16 @@ STR_DEPOT_SHIP_SELL_TOOLTIP                                     :{BLACK}將船�
 STR_DEPOT_AIRCRAFT_SELL_TOOLTIP                                 :{BLACK}將飛機拖到這裡即可出售
 
 ###length VEHICLE_TYPES
-STR_DEPOT_SELL_ALL_BUTTON_TRAIN_TOOLTIP                         :{BLACK}出售機廠內嘅全部列車
-STR_DEPOT_SELL_ALL_BUTTON_ROAD_VEHICLE_TOOLTIP                  :{BLACK}出售車廠內嘅全部車輛
-STR_DEPOT_SELL_ALL_BUTTON_SHIP_TOOLTIP                          :{BLACK}出售船塢內嘅全部船隻
-STR_DEPOT_SELL_ALL_BUTTON_AIRCRAFT_TOOLTIP                      :{BLACK}出售機棚內嘅全部飛機
+STR_DEPOT_SELL_ALL_BUTTON_TRAIN_TOOLTIP                         :{BLACK}出售機廠內嘅冚唪唥列車
+STR_DEPOT_SELL_ALL_BUTTON_ROAD_VEHICLE_TOOLTIP                  :{BLACK}出售車廠內嘅冚唪唥車輛
+STR_DEPOT_SELL_ALL_BUTTON_SHIP_TOOLTIP                          :{BLACK}出售船塢內嘅冚唪唥船隻
+STR_DEPOT_SELL_ALL_BUTTON_AIRCRAFT_TOOLTIP                      :{BLACK}出售機棚內嘅冚唪唥飛機
 
 ###length VEHICLE_TYPES
-STR_DEPOT_AUTOREPLACE_TRAIN_TOOLTIP                             :{BLACK}自動更換機廠內嘅全部列車
-STR_DEPOT_AUTOREPLACE_ROAD_VEHICLE_TOOLTIP                      :{BLACK}自動更換車廠內嘅全部車輛
-STR_DEPOT_AUTOREPLACE_SHIP_TOOLTIP                              :{BLACK}自動更換船塢內嘅全部船隻
-STR_DEPOT_AUTOREPLACE_AIRCRAFT_TOOLTIP                          :{BLACK}自動更換機棚內嘅全部飛機
+STR_DEPOT_AUTOREPLACE_TRAIN_TOOLTIP                             :{BLACK}自動更換機廠內嘅冚唪唥列車
+STR_DEPOT_AUTOREPLACE_ROAD_VEHICLE_TOOLTIP                      :{BLACK}自動更換車廠內嘅冚唪唥車輛
+STR_DEPOT_AUTOREPLACE_SHIP_TOOLTIP                              :{BLACK}自動更換船塢內嘅冚唪唥船隻
+STR_DEPOT_AUTOREPLACE_AIRCRAFT_TOOLTIP                          :{BLACK}自動更換機棚內嘅冚唪唥飛機
 
 ###length VEHICLE_TYPES
 STR_DEPOT_TRAIN_NEW_VEHICLES_BUTTON                             :{BLACK}購買列車
@@ -4422,7 +4422,7 @@ STR_DEPOT_CLONE_SHIP                                            :{BLACK}複製�
 STR_DEPOT_CLONE_AIRCRAFT                                        :{BLACK}複製飛機
 
 ###length VEHICLE_TYPES
-STR_DEPOT_CLONE_TRAIN_DEPOT_TOOLTIP                             :{BLACK}購買一列相同嘅列車，包含全部車廂。按下按鈕之後再點擊機廠內或外嘅列車。撳實「Ctrl」掣點擊可共享柯打。撳實「Shift」掣則可睇下預算成本
+STR_DEPOT_CLONE_TRAIN_DEPOT_TOOLTIP                             :{BLACK}購買一列相同嘅列車，包含冚唪唥車廂。按下按鈕之後再點擊機廠內或外嘅列車。撳實「Ctrl」掣點擊可共享柯打。撳實「Shift」掣則可睇下預算成本
 STR_DEPOT_CLONE_ROAD_VEHICLE_DEPOT_TOOLTIP                      :{BLACK}購買一部相同嘅車輛。按下此鈕之後再點擊車廠內或外嘅車輛。撳實「Ctrl」掣點擊可共享柯打。撳實「Shift」掣則可睇下預算成本
 STR_DEPOT_CLONE_SHIP_DEPOT_TOOLTIP                              :{BLACK}購買一艘相同嘅船隻。按下按鈕之後再點擊船塢內或外嘅船隻。撳實「Ctrl」掣點擊可共享柯打。撳實「Shift」掣則可睇下預算成本
 STR_DEPOT_CLONE_AIRCRAFT_HANGAR_TOOLTIP                         :{BLACK}購買一架相同嘅飛機。按下此鈕之後再點擊機棚內或外嘅飛機。撳實「Ctrl」掣點擊可共享柯打。撳實「Shift」掣則可睇下預算成本
@@ -4434,25 +4434,25 @@ STR_DEPOT_SHIP_LOCATION_TOOLTIP                                 :{BLACK}將船�
 STR_DEPOT_AIRCRAFT_LOCATION_TOOLTIP                             :{BLACK}將機棚置於畫面正中央。撳實「Ctrl」掣點擊可於機棚位置開啟新檢視視窗
 
 ###length VEHICLE_TYPES
-STR_DEPOT_VEHICLE_ORDER_LIST_TRAIN_TOOLTIP                      :{BLACK}取得全部柯打內有這個機廠嘅列車
-STR_DEPOT_VEHICLE_ORDER_LIST_ROAD_VEHICLE_TOOLTIP               :{BLACK}取得全部柯打內有這個車廠嘅車輛
-STR_DEPOT_VEHICLE_ORDER_LIST_SHIP_TOOLTIP                       :{BLACK}取得全部柯打內有這個船塢嘅船隻
-STR_DEPOT_VEHICLE_ORDER_LIST_AIRCRAFT_TOOLTIP                   :{BLACK}取得全部柯打內有這個機場機棚嘅飛機
+STR_DEPOT_VEHICLE_ORDER_LIST_TRAIN_TOOLTIP                      :{BLACK}取得冚唪唥柯打內有這個機廠嘅列車
+STR_DEPOT_VEHICLE_ORDER_LIST_ROAD_VEHICLE_TOOLTIP               :{BLACK}取得冚唪唥柯打內有這個車廠嘅車輛
+STR_DEPOT_VEHICLE_ORDER_LIST_SHIP_TOOLTIP                       :{BLACK}取得冚唪唥柯打內有這個船塢嘅船隻
+STR_DEPOT_VEHICLE_ORDER_LIST_AIRCRAFT_TOOLTIP                   :{BLACK}取得冚唪唥柯打內有這個機場機棚嘅飛機
 
 ###length VEHICLE_TYPES
-STR_DEPOT_MASS_STOP_DEPOT_TRAIN_TOOLTIP                         :{BLACK}點擊可停止機廠內嘅全部列車
-STR_DEPOT_MASS_STOP_DEPOT_ROAD_VEHICLE_TOOLTIP                  :{BLACK}點擊可停止車廠內嘅全部車輛
-STR_DEPOT_MASS_STOP_DEPOT_SHIP_TOOLTIP                          :{BLACK}點擊可停止船塢內嘅全部船隻
-STR_DEPOT_MASS_STOP_HANGAR_TOOLTIP                              :{BLACK}點擊可停止機棚內嘅全部飛機
+STR_DEPOT_MASS_STOP_DEPOT_TRAIN_TOOLTIP                         :{BLACK}點擊可停止機廠內嘅冚唪唥列車
+STR_DEPOT_MASS_STOP_DEPOT_ROAD_VEHICLE_TOOLTIP                  :{BLACK}點擊可停止車廠內嘅冚唪唥車輛
+STR_DEPOT_MASS_STOP_DEPOT_SHIP_TOOLTIP                          :{BLACK}點擊可停止船塢內嘅冚唪唥船隻
+STR_DEPOT_MASS_STOP_HANGAR_TOOLTIP                              :{BLACK}點擊可停止機棚內嘅冚唪唥飛機
 
 ###length VEHICLE_TYPES
-STR_DEPOT_MASS_START_DEPOT_TRAIN_TOOLTIP                        :{BLACK}點擊可開動機廠內嘅全部列車
-STR_DEPOT_MASS_START_DEPOT_ROAD_VEHICLE_TOOLTIP                 :{BLACK}點擊可開動車廠內嘅全部車輛
-STR_DEPOT_MASS_START_DEPOT_SHIP_TOOLTIP                         :{BLACK}點擊可開動船塢內嘅全部船隻
-STR_DEPOT_MASS_START_HANGAR_TOOLTIP                             :{BLACK}點擊可開動機棚內嘅全部飛機
+STR_DEPOT_MASS_START_DEPOT_TRAIN_TOOLTIP                        :{BLACK}點擊可開動機廠內嘅冚唪唥列車
+STR_DEPOT_MASS_START_DEPOT_ROAD_VEHICLE_TOOLTIP                 :{BLACK}點擊可開動車廠內嘅冚唪唥車輛
+STR_DEPOT_MASS_START_DEPOT_SHIP_TOOLTIP                         :{BLACK}點擊可開動船塢內嘅冚唪唥船隻
+STR_DEPOT_MASS_START_HANGAR_TOOLTIP                             :{BLACK}點擊可開動機棚內嘅冚唪唥飛機
 
 STR_DEPOT_DRAG_WHOLE_TRAIN_TO_SELL_TOOLTIP                      :{BLACK}將車頭拖至此即可出售整列車
-STR_DEPOT_SELL_CONFIRMATION_TEXT                                :{YELLOW}你正準備出售車廠內嘅全部車輛。確定嗎？
+STR_DEPOT_SELL_CONFIRMATION_TEXT                                :{YELLOW}你正準備出售車廠內嘅冚唪唥車輛。確定嗎？
 
 # Engine preview window
 STR_ENGINE_PREVIEW_CAPTION                                      :{WHITE}車輛製造商嘅訊息
@@ -4507,7 +4507,7 @@ STR_REPLACE_LEFT_ARRAY_TOOLTIP                                  :{BLACK}揀選�
 STR_REPLACE_RIGHT_ARRAY_TOOLTIP                                 :{BLACK}揀選你想更換左方揀選車頭嘅新車頭種類
 
 STR_REPLACE_VEHICLES_START                                      :{BLACK}開始更換車輛
-STR_REPLACE_VEHICLES_NOW                                        :立刻更換全部車輛
+STR_REPLACE_VEHICLES_NOW                                        :立刻更換冚唪唥車輛
 STR_REPLACE_VEHICLES_WHEN_OLD                                   :剩係更換老化嘅車輛
 STR_REPLACE_START_BUTTON_TOOLTIP                                :{BLACK}按下之後就會開始將左方揀選嘅車頭更換成右方指定嘅車頭
 STR_REPLACE_NOT_REPLACING                                       :{BLACK}唔更換
@@ -4519,8 +4519,8 @@ STR_REPLACE_STOP_BUTTON_TOOLTIP                                 :{BLACK}按下�
 STR_REPLACE_ENGINE_WAGON_SELECT_TOOLTIP                         :{BLACK}在車頭及車廂更換畫面間切換。
 STR_REPLACE_ENGINES                                             :車頭
 STR_REPLACE_WAGONS                                              :車廂
-STR_REPLACE_ALL_RAILTYPE                                        :全部鐵路車輛
-STR_REPLACE_ALL_ROADTYPE                                        :全部路面車輛
+STR_REPLACE_ALL_RAILTYPE                                        :冚唪唥鐵路車輛
+STR_REPLACE_ALL_ROADTYPE                                        :冚唪唥路面車輛
 
 ###length 2
 STR_REPLACE_RAILTYPE_TOOLTIP                                    :{BLACK}揀選你要更換機車頭嘅路軌種類
@@ -4538,7 +4538,7 @@ STR_REPLACE_TRAM_VEHICLES                                       :電車車輛
 
 STR_REPLACE_REMOVE_WAGON                                        :{BLACK}移除車廂（{STRING}）：{ORANGE}{STRING}
 STR_REPLACE_REMOVE_WAGON_TOOLTIP                                :{BLACK}如果更換後嘅車廂較長嘅話，讓自動更換功能移除多餘嘅車廂（從頭開始）以便維持列車長度
-STR_REPLACE_REMOVE_WAGON_GROUP_HELP                             :{STRING}。撳實「Ctrl」掣並點擊嚟套用到全部子組別
+STR_REPLACE_REMOVE_WAGON_GROUP_HELP                             :{STRING}。撳實「Ctrl」掣並點擊嚟套用到冚唪唥子組別
 
 # Vehicle view
 STR_VEHICLE_VIEW_CAPTION                                        :{WHITE}{VEHICLE}
@@ -4556,7 +4556,7 @@ STR_VEHICLE_VIEW_SHIP_SEND_TO_DEPOT_TOOLTIP                     :{BLACK}將船�
 STR_VEHICLE_VIEW_AIRCRAFT_SEND_TO_DEPOT_TOOLTIP                 :{BLACK}將飛機送到機棚，撳實 <Ctrt> 點擊則只做維修
 
 ###length VEHICLE_TYPES
-STR_VEHICLE_VIEW_CLONE_TRAIN_INFO                               :{BLACK}購買一列相同嘅列車，包含全部車廂。撳實「Ctrl」掣點擊可共享柯打，撳實「Shift」掣點擊則可睇下預算成本
+STR_VEHICLE_VIEW_CLONE_TRAIN_INFO                               :{BLACK}購買一列相同嘅列車，包含冚唪唥車廂。撳實「Ctrl」掣點擊可共享柯打，撳實「Shift」掣點擊則可睇下預算成本
 STR_VEHICLE_VIEW_CLONE_ROAD_VEHICLE_INFO                        :{BLACK}購買一部相同嘅車輛。撳實「Ctrl」掣點擊可共享柯打。撳實「Shift」掣則可睇下預算成本
 STR_VEHICLE_VIEW_CLONE_SHIP_INFO                                :{BLACK}購買一艘相同嘅船隻。撳實「Ctrl」掣點擊可共享柯打。撳實「Shift」掣則可睇下預算成本
 STR_VEHICLE_VIEW_CLONE_AIRCRAFT_INFO                            :{BLACK}購買一架相同嘅飛機。撳實「Ctrl」掣點擊可共享柯打。撳實「Shift」掣則可睇下預算成本
@@ -4746,12 +4746,12 @@ STR_ORDER_TOOLTIP_NON_STOP                                      :{BLACK}修改�
 
 STR_ORDER_TOGGLE_FULL_LOAD                                      :{BLACK}載滿任一種類客貨
 STR_ORDER_DROP_LOAD_IF_POSSIBLE                                 :有則裝載
-STR_ORDER_DROP_FULL_LOAD_ALL                                    :載滿全部種類客貨
+STR_ORDER_DROP_FULL_LOAD_ALL                                    :載滿冚唪唥種類客貨
 STR_ORDER_DROP_FULL_LOAD_ANY                                    :載滿任一種類客貨
 STR_ORDER_DROP_NO_LOADING                                       :唔裝載
 STR_ORDER_TOOLTIP_FULL_LOAD                                     :{BLACK}修改選取柯打嘅裝載行為
 
-STR_ORDER_TOGGLE_UNLOAD                                         :{BLACK}強制全部卸載
+STR_ORDER_TOGGLE_UNLOAD                                         :{BLACK}強制冚唪唥卸載
 STR_ORDER_DROP_UNLOAD_IF_ACCEPTED                               :若需要則卸客貨
 STR_ORDER_DROP_UNLOAD                                           :強制卸載即使唔需要
 STR_ORDER_DROP_TRANSFER                                         :轉運
@@ -4810,11 +4810,11 @@ STR_ORDERS_SKIP_BUTTON                                          :{BLACK}跳過
 STR_ORDERS_SKIP_TOOLTIP                                         :{BLACK}跳過而家嘅柯打並喺下個柯打開始。 撳實「Ctrl」掣點擊可直接跳去揀選嘅柯打
 
 STR_ORDERS_DELETE_BUTTON                                        :{BLACK}刪除
-STR_ORDERS_DELETE_ALL_BUTTON                                    :{BLACK}全部刪除
+STR_ORDERS_DELETE_ALL_BUTTON                                    :{BLACK}冚唪唥刪除
 STR_ORDERS_DELETE_TOOLTIP                                       :{BLACK}刪除揀選柯打
-STR_ORDERS_DELETE_ALL_TOOLTIP                                   :{BLACK}刪除全部柯打
+STR_ORDERS_DELETE_ALL_TOOLTIP                                   :{BLACK}刪除冚唪唥柯打
 STR_ORDERS_STOP_SHARING_BUTTON                                  :{BLACK}停止共享
-STR_ORDERS_STOP_SHARING_TOOLTIP                                 :{BLACK}停止共享柯打單。撳實「Ctrl」掣可同時刪除該車輛嘅全部柯打
+STR_ORDERS_STOP_SHARING_TOOLTIP                                 :{BLACK}停止共享柯打單。撳實「Ctrl」掣可同時刪除該車輛嘅冚唪唥柯打
 
 STR_ORDERS_GO_TO_BUTTON                                         :{BLACK}前往
 STR_ORDER_GO_TO_NEAREST_DEPOT                                   :前往最近嘅機廠
@@ -4823,7 +4823,7 @@ STR_ORDER_CONDITIONAL                                           :條件式跳躍
 STR_ORDER_SHARE                                                 :共享柯打單
 STR_ORDERS_GO_TO_TOOLTIP                                        :{BLACK}喺揀選嘅柯打前插入新柯打，或在柯打單嘅末端新增柯打。撳實「Ctrl」掣點擊車站會新增「載滿任一種類客貨」柯打、點擊路標會新增「直達」柯打，而點擊機廠則會新增「自動調節班次」柯打。點擊其他車輛嚟複製其柯打單，或撳實「Ctrl」掣點擊嚟共享柯打單。如柯打單上有任何柯打涉及機廠，則該車輛唔受自動維修功能影響
 
-STR_ORDERS_VEH_WITH_SHARED_ORDERS_LIST_TOOLTIP                  :{BLACK}顯示全部共享此柯打單嘅車輛
+STR_ORDERS_VEH_WITH_SHARED_ORDERS_LIST_TOOLTIP                  :{BLACK}顯示冚唪唥共享此柯打單嘅車輛
 
 # String parts to build the order string
 STR_ORDER_GO_TO_WAYPOINT                                        :途經 {WAYPOINT}
@@ -4929,22 +4929,22 @@ STR_TIMETABLE_STATUS_START_AT_DATE                              :{BLACK}本時�
 STR_TIMETABLE_STATUS_START_IN_SECONDS                           :{BLACK}本時間表將會在{COMMA}秒後開始
 
 STR_TIMETABLE_START                                             :{BLACK}開始時間表
-STR_TIMETABLE_START_TOOLTIP                                     :{BLACK}揀選此時間表嘅開始時間。如果已完成排定時間表嘅調度柯打，則撳實「Ctrl」掣點擊會依照這些相應嘅次序均勻分配共享此調度柯打嘅全部車輛嘅出發時間
+STR_TIMETABLE_START_TOOLTIP                                     :{BLACK}揀選此時間表嘅開始時間。如果已完成排定時間表嘅調度柯打，則撳實「Ctrl」掣點擊會依照這些相應嘅次序均勻分配共享此調度柯打嘅冚唪唥車輛嘅出發時間
 STR_TIMETABLE_START_SECONDS_QUERY                               :距離時間表開始還有嘅秒數
 
 STR_TIMETABLE_CHANGE_TIME                                       :{BLACK}修改時間
-STR_TIMETABLE_WAIT_TIME_TOOLTIP                                 :{BLACK}修改選取柯打所需嘅時間。撳實「Ctrl」掣點擊可設定全部柯打嘅時間
+STR_TIMETABLE_WAIT_TIME_TOOLTIP                                 :{BLACK}修改選取柯打所需嘅時間。撳實「Ctrl」掣點擊可設定冚唪唥柯打嘅時間
 STR_TIMETABLE_CHANGE_TIME_QUERY                                 :修改時間
 
 STR_TIMETABLE_CLEAR_TIME                                        :{BLACK}清除時間表
-STR_TIMETABLE_CLEAR_TIME_TOOLTIP                                :{BLACK}移除目前揀選柯打所設定嘅時間。撳實「Ctrl」掣點擊可移除全部柯打嘅時間
+STR_TIMETABLE_CLEAR_TIME_TOOLTIP                                :{BLACK}移除目前揀選柯打所設定嘅時間。撳實「Ctrl」掣點擊可移除冚唪唥柯打嘅時間
 
 STR_TIMETABLE_CHANGE_SPEED                                      :{BLACK}修改速度限制
-STR_TIMETABLE_CHANGE_SPEED_TOOLTIP                              :{BLACK}修改選取柯打所設定嘅最高速度。撳實「Ctrl」掣點擊可設定全部柯打嘅速度
+STR_TIMETABLE_CHANGE_SPEED_TOOLTIP                              :{BLACK}修改選取柯打所設定嘅最高速度。撳實「Ctrl」掣點擊可設定冚唪唥柯打嘅速度
 STR_TIMETABLE_CHANGE_SPEED_QUERY                                :修改速度限制
 
 STR_TIMETABLE_CLEAR_SPEED                                       :{BLACK}清除速度限制
-STR_TIMETABLE_CLEAR_SPEED_TOOLTIP                               :{BLACK}移除選取柯打所設定嘅最高速度。撳實「Ctrl」掣點擊可移除全部柯打嘅速度
+STR_TIMETABLE_CLEAR_SPEED_TOOLTIP                               :{BLACK}移除選取柯打所設定嘅最高速度。撳實「Ctrl」掣點擊可移除冚唪唥柯打嘅速度
 
 STR_TIMETABLE_RESET_LATENESS                                    :{BLACK}歸零誤點／慢分
 STR_TIMETABLE_RESET_LATENESS_TOOLTIP                            :{BLACK}將記錄上嘅誤點值歸零，使該車輛被視為準時。撳實「Ctrl」掣點擊可重置整個組別，使最遲抵達嘅車輛視為準時抵達，而其他嘅車輛將被視為提前抵達
@@ -5018,7 +5018,7 @@ STR_AI_CONFIG_AI                                                :{SILVER}AI
 
 STR_AI_CONFIG_CHANGE_AI                                         :{BLACK}揀選 AI
 STR_AI_CONFIG_CHANGE_GAMESCRIPT                                 :{BLACK}揀選遊戲腳本
-STR_AI_CONFIG_CHANGE_TOOLTIP                                    :{BLACK}載入另一腳本。撳實「Ctrl」掣點擊可顯示全部啱使版本
+STR_AI_CONFIG_CHANGE_TOOLTIP                                    :{BLACK}載入另一腳本。撳實「Ctrl」掣點擊可顯示冚唪唥啱使版本
 STR_AI_CONFIG_CONFIGURE                                         :{BLACK}組態設定
 STR_AI_CONFIG_CONFIGURE_TOOLTIP                                 :{BLACK}設定腳本嘅參數
 
@@ -5107,7 +5107,7 @@ STR_GAME_SAVELOAD_ERROR_FILE_NOT_WRITEABLE                      :檔案寫入唔
 STR_GAME_SAVELOAD_ERROR_DATA_INTEGRITY_CHECK_FAILED             :資料齊全度檢驗衰咗
 STR_GAME_SAVELOAD_ERROR_PATCHPACK                               :該存檔是由被修改過嘅遊戲所產生
 STR_GAME_SAVELOAD_NOT_AVAILABLE                                 :<唔用得>
-STR_WARNING_LOADGAME_REMOVED_TRAMS                              :{WHITE}此存檔版本唔支援路面電車，已移除全部路面電車
+STR_WARNING_LOADGAME_REMOVED_TRAMS                              :{WHITE}此存檔版本唔支援路面電車，已移除冚唪唥路面電車
 
 # Map generation messages
 STR_ERROR_COULD_NOT_CREATE_TOWN                                 :地圖生成衰咗……{}{}……冇啱嘅地方去起市鎮
@@ -5429,7 +5429,7 @@ STR_ERROR_GROUP_CAN_T_DELETE                                    :移除唔到組
 STR_ERROR_GROUP_CAN_T_RENAME                                    :改唔到組別名……
 STR_ERROR_GROUP_CAN_T_SET_PARENT                                :指定唔到主組別
 STR_ERROR_GROUP_CAN_T_SET_PARENT_RECURSION                      :多層組別結構嗰度唔畀出現循環
-STR_ERROR_GROUP_CAN_T_REMOVE_ALL_VEHICLES                       :呢個組別移除唔到全部車輛……
+STR_ERROR_GROUP_CAN_T_REMOVE_ALL_VEHICLES                       :呢個組別移除唔到冚唪唥車輛……
 STR_ERROR_GROUP_CAN_T_ADD_VEHICLE                               :加入唔到呢架車輛去呢個組別……
 STR_ERROR_GROUP_CAN_T_ADD_SHARED_VEHICLE                        :加入唔到共享柯打嘅車輛去呢個組別……
 
@@ -5490,10 +5490,10 @@ STR_ERROR_CAN_T_SELL_SHIP                                       :賣唔到船隻
 STR_ERROR_CAN_T_SELL_AIRCRAFT                                   :賣唔到飛機……
 
 ###length VEHICLE_TYPES
-STR_ERROR_CAN_T_SELL_ALL_TRAIN                                  :賣唔到全部列車……
-STR_ERROR_CAN_T_SELL_ALL_ROAD_VEHICLE                           :賣唔到全部車輛……
-STR_ERROR_CAN_T_SELL_ALL_SHIP                                   :賣唔到全部船隻……
-STR_ERROR_CAN_T_SELL_ALL_AIRCRAFT                               :賣唔到全部飛機……
+STR_ERROR_CAN_T_SELL_ALL_TRAIN                                  :賣唔到冚唪唥列車……
+STR_ERROR_CAN_T_SELL_ALL_ROAD_VEHICLE                           :賣唔到冚唪唥車輛……
+STR_ERROR_CAN_T_SELL_ALL_SHIP                                   :賣唔到冚唪唥船隻……
+STR_ERROR_CAN_T_SELL_ALL_AIRCRAFT                               :賣唔到冚唪唥飛機……
 
 ###length VEHICLE_TYPES
 STR_ERROR_CAN_T_AUTOREPLACE_TRAIN                               :自動更換唔到列車……
@@ -5506,7 +5506,7 @@ STR_ERROR_CAN_T_CHANGE_SERVICING                                :唔畀改修理
 
 STR_ERROR_VEHICLE_IS_DESTROYED                                  :車輛被撞爛咗
 
-STR_ERROR_CAN_T_CLONE_VEHICLE_LIST                              :車輛並唔係全部一樣
+STR_ERROR_CAN_T_CLONE_VEHICLE_LIST                              :車輛並唔係冚唪唥一樣
 
 STR_ERROR_NO_VEHICLES_AVAILABLE_AT_ALL                          :冇用得嘅車輛
 STR_ERROR_NO_VEHICLES_AVAILABLE_AT_ALL_EXPLANATION              :請改你嘅 NewGRF 設定
@@ -5536,11 +5536,11 @@ STR_ERROR_CAN_T_MODIFY_THIS_ORDER                               :改唔到呢個
 STR_ERROR_CAN_T_MOVE_THIS_ORDER                                 :搬唔到呢個柯打……
 STR_ERROR_CAN_T_SKIP_ORDER                                      :飛唔到而家嘅柯打……
 STR_ERROR_CAN_T_SKIP_TO_ORDER                                   :飛唔到揀好嘅柯打……
-STR_ERROR_CAN_T_COPY_SHARE_ORDER                                :車輛去唔到全部車站
+STR_ERROR_CAN_T_COPY_SHARE_ORDER                                :車輛去唔到冚唪唥車站
 STR_ERROR_CAN_T_ADD_ORDER                                       :車輛去唔到呢個站
 STR_ERROR_CAN_T_ADD_ORDER_SHARED                                :一架共用呢個柯打單嘅車輛去唔到呢個站
-STR_ERROR_CAN_T_COPY_ORDER_VEHICLE_LIST                         :車輛嘅柯打唔係全部一樣
-STR_ERROR_CAN_T_SHARE_ORDER_VEHICLE_LIST                        :車輛唔係全部用同一共享柯打
+STR_ERROR_CAN_T_COPY_ORDER_VEHICLE_LIST                         :車輛嘅柯打唔係冚唪唥一樣
+STR_ERROR_CAN_T_SHARE_ORDER_VEHICLE_LIST                        :車輛唔係冚唪唥用同一共享柯打
 
 STR_ERROR_CAN_T_SHARE_ORDER_LIST                                :共享唔到柯打單……
 STR_ERROR_CAN_T_STOP_SHARING_ORDER_LIST                         :停唔到共享柯打單……
