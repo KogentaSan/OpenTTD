@@ -1746,7 +1746,7 @@ STR_CONFIG_SETTING_LIVERIES_NONE                                :唔顯示
 STR_CONFIG_SETTING_LIVERIES_OWN                                 :自家公司
 STR_CONFIG_SETTING_LIVERIES_ALL                                 :冚唪唥公司
 
-STR_CONFIG_SETTING_PREFER_TEAMCHAT                              :如果得嘅話就唔使撳熱鍵直接開組隊傾計功能：{STRING}
+STR_CONFIG_SETTING_PREFER_TEAMCHAT                              :優先用組隊傾計功能：{STRING}
 STR_CONFIG_SETTING_PREFER_TEAMCHAT_HELPTEXT                     :設定撳「傾計」掣嗰陣先開公司內部頻道，而唔係公開頻道（即係唔係觀眾模式，而嗰間公司有多個玩家一齊玩先得）
 
 STR_CONFIG_SETTING_SCROLLWHEEL_MULTIPLIER                       :滾輪地圖捲動速度：{STRING}
