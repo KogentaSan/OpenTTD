@@ -3954,7 +3954,7 @@ STR_STATION_VIEW_SUPPLY_RATINGS_TITLE_MONTH                     :{BLACK}每月�
 STR_STATION_VIEW_SUPPLY_RATINGS_TITLE_MINUTE                    :{BLACK}每分鐘供應量和本地評價︰
 STR_STATION_VIEW_CARGO_SUPPLY_RATING                            :{WHITE}{STRING}：{YELLOW}{COMMA} / {STRING}（{COMMA}%）
 
-STR_STATION_VIEW_GRAPH                                          :圖表
+STR_STATION_VIEW_GRAPH                                          :貨物圖表
 STR_STATION_VIEW_GRAPH_TOOLTIP                                  :睇下車站貨物記錄圖表
 
 STR_STATION_VIEW_GROUP                                          :{BLACK}組別方式
