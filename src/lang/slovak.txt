@@ -689,6 +689,14 @@ STR_GRAPH_CARGO_TOOLTIP_DISABLE_ALL                             :{BLACK}Nezobraz
 STR_GRAPH_CARGO_PAYMENT_TOGGLE_CARGO                            :{BLACK}Graf pre typ nákladu zap./vyp.
 STR_GRAPH_CARGO_PAYMENT_CARGO                                   :{TINY_FONT}{BLACK}{STRING}
 
+STR_GRAPH_INDUSTRY_RANGE_PRODUCED                               :Vyprodkované
+STR_GRAPH_INDUSTRY_RANGE_PRODUCED_TOOLTIP                       :Graf vyprodukovaného nákladu týmto priemyslom zap./vyp.
+STR_GRAPH_INDUSTRY_RANGE_TRANSPORTED                            :Prepravené
+STR_GRAPH_INDUSTRY_RANGE_TRANSPORTED_TOOLTIP                    :Graf prepraveného nákladu z tohoto priemyslu zap./vyp.
+STR_GRAPH_INDUSTRY_RANGE_DELIVERED                              :Doručené
+STR_GRAPH_INDUSTRY_RANGE_DELIVERED_TOOLTIP                      :Graf dopraveného nákladu do tohoto priemyslu zap./vyp.
+STR_GRAPH_INDUSTRY_RANGE_WAITING                                :Čaká
+STR_GRAPH_INDUSTRY_RANGE_WAITING_TOOLTIP                        :Graf čakajúceho nákladu v tomto priemysle zap./vyp.
 
 
 
@@ -748,23 +756,6 @@ STR_PERFORMANCE_DETAIL_TOTAL_TOOLTIP                            :{BLACK}Celkové
 
 # Music window
 STR_MUSIC_JAZZ_JUKEBOX_CAPTION                                  :{WHITE}Jukebox
-STR_MUSIC_PLAYLIST_ALL                                          :{TINY_FONT}{BLACK}Všetko
-STR_MUSIC_PLAYLIST_OLD_STYLE                                    :{TINY_FONT}{BLACK}Starý štýl
-STR_MUSIC_PLAYLIST_NEW_STYLE                                    :{TINY_FONT}{BLACK}Nový štýl
-STR_MUSIC_PLAYLIST_EZY_STREET                                   :{TINY_FONT}{BLACK}Ezy Street
-STR_MUSIC_PLAYLIST_CUSTOM_1                                     :{TINY_FONT}{BLACK}Vlastný1
-STR_MUSIC_PLAYLIST_CUSTOM_2                                     :{TINY_FONT}{BLACK}Vlastný2
-STR_MUSIC_MUSIC_VOLUME                                          :{TINY_FONT}{BLACK}Hlasitosť hudby
-STR_MUSIC_EFFECTS_VOLUME                                        :{TINY_FONT}{BLACK}Hlasitosť zvuk. efektov
-STR_MUSIC_TRACK_NONE                                            :{TINY_FONT}{DKGREEN}--
-STR_MUSIC_TRACK_DIGIT                                           :{TINY_FONT}{DKGREEN}{ZEROFILL_NUM}
-STR_MUSIC_TITLE_NONE                                            :{TINY_FONT}{DKGREEN}------
-STR_MUSIC_TITLE_NOMUSIC                                         :{TINY_FONT}{DKGREEN}Hudba nieje dostupná
-STR_MUSIC_TITLE_NAME                                            :{TINY_FONT}{DKGREEN}"{STRING}"
-STR_MUSIC_TRACK                                                 :{TINY_FONT}{BLACK}Skladba
-STR_MUSIC_XTITLE                                                :{TINY_FONT}{BLACK}Názov
-STR_MUSIC_SHUFFLE                                               :{TINY_FONT}{BLACK}Náhodne
-STR_MUSIC_PROGRAM                                               :{TINY_FONT}{BLACK}Program
 STR_MUSIC_TOOLTIP_SKIP_TO_PREVIOUS_TRACK                        :{BLACK}Predchádzajúca skladba
 STR_MUSIC_TOOLTIP_SKIP_TO_NEXT_TRACK_IN_SELECTION               :{BLACK}Nasledujúca skladba
 STR_MUSIC_TOOLTIP_STOP_PLAYING_MUSIC                            :{BLACK}Zastaviť prehrávanie hudby
@@ -781,10 +772,6 @@ STR_MUSIC_TOOLTIP_SHOW_MUSIC_TRACK_SELECTION                    :{BLACK}Zobrazi�
 
 # Playlist window
 STR_PLAYLIST_MUSIC_SELECTION_SETNAME                            :{WHITE}Hudobný program - '{STRING}'
-STR_PLAYLIST_TRACK_NAME                                         :{TINY_FONT}{LTBLUE}{ZEROFILL_NUM} "{STRING}"
-STR_PLAYLIST_TRACK_INDEX                                        :{TINY_FONT}{BLACK}Zoznam skladieb
-STR_PLAYLIST_PROGRAM                                            :{TINY_FONT}{BLACK}Program - '{STRING}'
-STR_PLAYLIST_CLEAR                                              :{TINY_FONT}{BLACK}Vymazať
 STR_PLAYLIST_CHANGE_SET                                         :{BLACK}Zmeniť sadu
 STR_PLAYLIST_TOOLTIP_CLEAR_CURRENT_PROGRAM_CUSTOM1              :{BLACK}Vymazať aktuálny program (len program Vlastný1 alebo Vlastný2)
 STR_PLAYLIST_TOOLTIP_CHANGE_SET                                 :{BLACK}Zmeniť sadu hudby na inú nainštalovanú sadu
@@ -2843,8 +2830,12 @@ STR_PICKER_MODE_USED                                            :Použité
 STR_PICKER_MODE_SAVED                                           :Uložené.
 
 
+STR_PICKER_COLLECTION_DELETE                                    :Odstrániť
 
 
+STR_PICKER_STATION_CLASS_TOOLTIP                                :Zvoľ triedu stanice na zobrazenie
+STR_PICKER_STATION_TYPE_TOOLTIP                                 :Vyber typ stanice pre stavbu
+STR_PICKER_STATION_COLLECTION_TOOLTIP                           :Vyber kolekciu staníc pre zobrazenie
 STR_PICKER_HOUSE_CLASS_TOOLTIP                                  :Zvoľ veľkosť zóny mesta na zobrazenie
 
 
@@ -4270,8 +4261,12 @@ STR_DEPOT_SELL_CONFIRMATION_TEXT                                :{YELLOW}Chystá
 
 # Engine preview window
 STR_ENGINE_PREVIEW_CAPTION                                      :{WHITE}Správa od výrobcu dopravných prostriedkov
+STR_ENGINE_PREVIEW_CAPTION_COUNT                                :{WHITE}Správa od výrobcu dopravných prostriedkov ({COMMA} z {COMMA})
 STR_ENGINE_PREVIEW_MESSAGE                                      :{GOLD}Práve sme navrhli nov{G "ý" "ú" "é"} {STRING} - máte záujem o právo exkluzívneho používania na 1 rok? Chceme otestovať vlastnosti tohto modelu pred jeho uvedením na trh.
 
+STR_ENGINE_PREVIEW_PREVIOUS                                     :Predchádzajúce
+STR_ENGINE_PREVIEW_ENGINE_LIST                                  :{COMMA}: {ENGINE}
+STR_ENGINE_PREVIEW_ENGINE_LIST_TOOLTIP                          :Klikni pre skok na nové vozidlo
 
 STR_ENGINE_PREVIEW_RAILROAD_LOCOMOTIVE                          :{G=z}železničná lokomotíva
 STR_ENGINE_PREVIEW_ELRAIL_LOCOMOTIVE                            :{G=z}elektrická lokomotíva
