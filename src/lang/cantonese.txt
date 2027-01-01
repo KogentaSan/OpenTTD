@@ -5148,7 +5148,7 @@ STR_ERROR_NOT_ENOUGH_CASH_REQUIRES_CURRENCY                     :唔夠錢 - 需
 STR_ERROR_FLAT_LAND_REQUIRED                                    :需要平地
 STR_ERROR_LAND_SLOPED_IN_WRONG_DIRECTION                        :地面斜坡方向唔啱
 STR_ERROR_CAN_T_DO_THIS                                         :唔畀咁做……
-STR_ERROR_BUILDING_MUST_BE_DEMOLISHED                           :必須先拆毀建築物
+STR_ERROR_BUILDING_MUST_BE_DEMOLISHED                           :應該先拆毀建築物
 STR_ERROR_BUILDING_IS_PROTECTED                                 :建築物被保護
 STR_ERROR_CAN_T_CLEAR_THIS_AREA                                 :清除唔到呢個地段……
 STR_ERROR_SITE_UNSUITABLE                                       :地點唔係咁啱
@@ -5177,7 +5177,7 @@ STR_ERROR_ALREADY_AT_SEA_LEVEL                                  :已達海平面
 STR_ERROR_TOO_HIGH                                              :太高
 STR_ERROR_ALREADY_LEVELLED                                      :經已平整
 STR_ERROR_BRIDGE_TOO_HIGH_AFTER_LOWER_LAND                      :在此地形上嘅橋會太高
-STR_ERROR_MUST_DEMOLISH_RIVER_FIRST                             :必須先拆毀河流
+STR_ERROR_MUST_DEMOLISH_RIVER_FIRST                             :應該先拆毀河流
 
 # Company related errors
 STR_ERROR_CAN_T_CHANGE_COMPANY_NAME                             :改唔到公司名……
@@ -5259,21 +5259,21 @@ STR_ERROR_DRIVE_THROUGH_JUNCTION                                :路邊巴士站
 
 # Station destruction related errors
 STR_ERROR_CAN_T_REMOVE_PART_OF_STATION                          :拆唔到車站附屬建築物……
-STR_ERROR_MUST_REMOVE_RAILWAY_STATION_FIRST                     :必須先拆毀鐵路站
+STR_ERROR_MUST_REMOVE_RAILWAY_STATION_FIRST                     :應該先拆毀鐵路站
 STR_ERROR_CAN_T_REMOVE_BUS_STATION                              :拆唔到巴士站……
 STR_ERROR_CAN_T_REMOVE_TRUCK_STATION                            :拆唔到貨車場……
 STR_ERROR_CAN_T_REMOVE_PASSENGER_TRAM_STATION                   :拆唔到載客電車站……
 STR_ERROR_CAN_T_REMOVE_CARGO_TRAM_STATION                       :拆唔到載貨電車站……
-STR_ERROR_MUST_REMOVE_ROAD_STOP_FIRST                           :必須先拆毀巴士站
+STR_ERROR_MUST_REMOVE_ROAD_STOP_FIRST                           :應該先拆毀巴士站
 STR_ERROR_THERE_IS_NO_STATION                                   :呢度冇車站
 
-STR_ERROR_MUST_DEMOLISH_RAILROAD                                :必須先拆毀鐵路站
-STR_ERROR_MUST_DEMOLISH_BUS_STATION_FIRST                       :必須先拆毀巴士站
-STR_ERROR_MUST_DEMOLISH_TRUCK_STATION_FIRST                     :必須先拆毀貨車場
-STR_ERROR_MUST_DEMOLISH_PASSENGER_TRAM_STATION_FIRST            :必須先拆毀載客電車站
-STR_ERROR_MUST_DEMOLISH_CARGO_TRAM_STATION_FIRST                :必須先拆毀載貨電車站
-STR_ERROR_MUST_DEMOLISH_DOCK_FIRST                              :必須先拆毀碼頭
-STR_ERROR_MUST_DEMOLISH_AIRPORT_FIRST                           :必須先拆毀機場
+STR_ERROR_MUST_DEMOLISH_RAILROAD                                :應該先拆毀鐵路站
+STR_ERROR_MUST_DEMOLISH_BUS_STATION_FIRST                       :應該先拆毀巴士站
+STR_ERROR_MUST_DEMOLISH_TRUCK_STATION_FIRST                     :應該先拆毀貨車場
+STR_ERROR_MUST_DEMOLISH_PASSENGER_TRAM_STATION_FIRST            :應該先拆毀載客電車站
+STR_ERROR_MUST_DEMOLISH_CARGO_TRAM_STATION_FIRST                :應該先拆毀載貨電車站
+STR_ERROR_MUST_DEMOLISH_DOCK_FIRST                              :應該先拆毀碼頭
+STR_ERROR_MUST_DEMOLISH_AIRPORT_FIRST                           :應該先拆毀機場
 
 # Waypoint related errors
 STR_ERROR_WAYPOINT_ADJOINS_MORE_THAN_ONE_EXISTING               :距離多個路標太近
@@ -5287,8 +5287,8 @@ STR_ERROR_CAN_T_MOVE_WAYPOINT_NAME                              :搬唔到路標
 
 STR_ERROR_CAN_T_REMOVE_RAIL_WAYPOINT                            :拆唔到呢條鐵路嘅路標……
 STR_ERROR_CAN_T_REMOVE_ROAD_WAYPOINT                            :拆唔到呢條馬路嘅路標……
-STR_ERROR_MUST_REMOVE_RAILWAYPOINT_FIRST                        :必須先拆毀鐵路路標
-STR_ERROR_MUST_REMOVE_ROADWAYPOINT_FIRST                        :必須先拆毀路面路標
+STR_ERROR_MUST_REMOVE_RAILWAYPOINT_FIRST                        :應該先拆毀鐵路路標
+STR_ERROR_MUST_REMOVE_ROADWAYPOINT_FIRST                        :應該先拆毀路面路標
 STR_ERROR_BUOY_IN_THE_WAY                                       :被浮標阻住
 STR_ERROR_BUOY_IS_IN_USE                                        :浮標畀其他公司用緊！
 
@@ -5335,9 +5335,9 @@ STR_ERROR_AUTOREPLACE_INCOMPATIBLE_REFIT                        :新載具喺調
 
 # Rail construction errors
 STR_ERROR_IMPOSSIBLE_TRACK_COMBINATION                          :冇可能嘅路軌組合
-STR_ERROR_MUST_REMOVE_SIGNALS_FIRST                             :必須先拆毀燈號
+STR_ERROR_MUST_REMOVE_SIGNALS_FIRST                             :應該先拆毀燈號
 STR_ERROR_NO_SUITABLE_RAILROAD_TRACK                            :冇啱使嘅路軌
-STR_ERROR_MUST_REMOVE_RAILROAD_TRACK                            :必須先拆毀鐵路
+STR_ERROR_MUST_REMOVE_RAILROAD_TRACK                            :應該先拆毀鐵路
 STR_ERROR_CROSSING_ON_ONEWAY_ROAD                               :條路係單程路又或者封咗
 STR_ERROR_CROSSING_DISALLOWED_RAIL                              :呢種路軌整唔到交匯處
 STR_ERROR_CROSSING_DISALLOWED_ROAD                              :呢種馬路整唔到交匯處
@@ -5352,7 +5352,7 @@ STR_ERROR_THERE_ARE_NO_SIGNALS                                  :呢度冇燈號
 STR_ERROR_CAN_T_CONVERT_RAIL                                    :喺度轉唔到路軌種類……
 
 # Road construction errors
-STR_ERROR_MUST_REMOVE_ROAD_FIRST                                :必須先拆毀馬路
+STR_ERROR_MUST_REMOVE_ROAD_FIRST                                :應該先拆毀馬路
 STR_ERROR_ONEWAY_ROADS_CAN_T_HAVE_JUNCTION                      :單程路唔能夠有交叉路口
 STR_ERROR_CAN_T_BUILD_ROAD_HERE                                 :呢度鋪唔到馬路……
 STR_ERROR_CAN_T_BUILD_TRAMWAY_HERE                              :呢度鋪唔到電車路軌……
@@ -5374,17 +5374,19 @@ STR_ERROR_CAN_T_BUILD_ON_WATER                                  :唔畀整喺水
 STR_ERROR_CAN_T_BUILD_ON_SEA                                    :唔畀整喺海上
 STR_ERROR_CAN_T_BUILD_ON_CANAL                                  :唔畀整喺運河上
 STR_ERROR_CAN_T_BUILD_ON_RIVER                                  :唔畀整喺河流上
-STR_ERROR_MUST_DEMOLISH_CANAL_FIRST                             :必須先拆毀運河
+STR_ERROR_MUST_DEMOLISH_CANAL_FIRST                             :應該先拆毀運河
 STR_ERROR_CAN_T_BUILD_AQUEDUCT_HERE                             :呢度整唔到水道橋……
 
 # Tree related errors
 STR_ERROR_TREE_ALREADY_HERE                                     :呢度已經有樹
 STR_ERROR_TREE_WRONG_TERRAIN_FOR_TREE_TYPE                      :樹木品種同呢個地形唔符合
 STR_ERROR_CAN_T_PLANT_TREE_HERE                                 :喺度種唔到樹……
+STR_ERROR_MUST_DEMOLISH_FIELDS_FIRST                            :應該先拆毀田地
+STR_ERROR_MUST_DEMOLISH_ROCKS_FIRST                             :應該先清理石頭
 
 # Bridge related errors
 STR_ERROR_CAN_T_BUILD_BRIDGE_HERE                               :呢度起唔到橋……
-STR_ERROR_MUST_DEMOLISH_BRIDGE_FIRST                            :必須先拆咗條橋
+STR_ERROR_MUST_DEMOLISH_BRIDGE_FIRST                            :應該先拆咗條橋
 STR_ERROR_CAN_T_START_AND_END_ON                                :開頭同結尾嘅位置必須唔同
 STR_ERROR_BRIDGEHEADS_NOT_SAME_HEIGHT                           :橋嘅兩邊唔喺同一水平高度
 STR_ERROR_BRIDGE_TOO_LOW_FOR_TERRAIN                            :條橋太近地面
